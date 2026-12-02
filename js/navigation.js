@@ -9,12 +9,11 @@ window.PortfolioNavigation = (() => {
     'skills',
     'education',
     'experience',
-    'career',
+    'tech',
     'projects',
     'research',
     'achievements',
-    'academy',
-    'contact'
+    'academy'
   ];
 
   let lastActiveId = 'home';
@@ -53,7 +52,11 @@ window.PortfolioNavigation = (() => {
         if (isMatch) activePill = pill;
       });
       if (activePill && quickTrack.offsetParent !== null) {
-        activePill.scrollIntoView({ behavior: 'smooth', inline: 'center', block: 'nearest' });
+        const targetLeft = Math.max(
+          0,
+          activePill.offsetLeft - (quickTrack.clientWidth - activePill.offsetWidth) / 2
+        );
+        quickTrack.scrollTo({ left: targetLeft, behavior: 'smooth' });
       }
     }
   }

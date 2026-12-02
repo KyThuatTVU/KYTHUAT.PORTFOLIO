@@ -17,16 +17,15 @@ window.SITE_CONFIG = Object.freeze({
   },
   domain: 'https://yourdomain.com',
   contact: {
-    // Thay chuỗi rỗng bằng địa chỉ email thật (ví dụ: 'contact@yourdomain.com') trước khi publish
-    email: '',
-    emailStatusVi: 'Chờ cập nhật',
-    emailStatusEn: 'Pending update',
+    email: 'nguyenhuynhkithuat84tv@gmail.com',
+    emailStatusVi: 'nguyenhuynhkithuat84tv@gmail.com',
+    emailStatusEn: 'nguyenhuynhkithuat84tv@gmail.com',
     githubUsername: 'KyThuatTVU',
     githubUrl: 'https://github.com/KyThuatTVU',
-    // Thay chuỗi rỗng bằng link TikTok chính thức khi sẵn sàng
-    tiktokUrl: '',
-    tiktokStatusVi: 'Chờ cập nhật',
-    tiktokStatusEn: 'Pending update'
+    tiktokHandle: '@techcungan',
+    tiktokUrl: 'https://www.tiktok.com/@techcungan',
+    tiktokStatusVi: '@techcungan',
+    tiktokStatusEn: '@techcungan'
   },
   cv: {
     // Có thể thay bằng đường dẫn file PDF chính thức: 'assets/documents/cv/Nguyen-Huynh-Ky-Thuat-CV.pdf'

@@ -6,7 +6,7 @@
   width: 100%;
   max-width: var(--container-max);
   margin: 0 auto;
-  padding: 0 20px;
+  padding: 0 28px;
 }
 
 /* Reading Progress Bar (10% Green) */
@@ -54,28 +54,23 @@
 }
 
 .brand-mark {
-  width: 36px;
-  height: 36px;
+  height: 40px;
+  padding: 4px 8px;
   border-radius: 10px;
-  background: var(--blue-800);
-  color: var(--white);
-  display: grid;
-  place-items: center;
-  font-family: var(--font-heading);
-  font-weight: 800;
-  font-size: 0.92rem;
-  position: relative;
+  background: var(--white);
+  border: 1px solid var(--border-on-surface);
+  box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
 }
 
-.brand-mark::after {
-  content: "";
-  position: absolute;
-  top: 4px;
-  right: 4px;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: var(--accent);
+.brand-logo-img {
+  height: 100%;
+  width: auto;
+  object-fit: contain;
+  display: block;
 }
 
 .brand-text {
@@ -163,6 +158,10 @@
 .control-btn:hover {
   border-color: var(--blue-700);
   background: var(--blue-50);
+}
+
+.control-btn svg {
+  color: var(--green-600);
 }
 
 .mobile-menu-toggle {
@@ -285,44 +284,42 @@
 }
 
 .section-header {
-  max-width: 660px;
+  max-width: 860px;
   margin-bottom: 28px;
 }
 
 .section-eyebrow {
   display: inline-flex;
   align-items: center;
-  gap: 7px;
-  padding: 5px 12px;
-  border-radius: var(--radius-pill);
-  background: var(--blue-50);
-  border: 1px solid var(--blue-100);
-  color: var(--blue-800);
-  font-size: 0.74rem;
+  gap: 8px;
+  color: var(--blue-700);
+  font-size: 0.78rem;
   font-weight: 700;
-  letter-spacing: 0.05em;
+  letter-spacing: 0.08em;
   text-transform: uppercase;
-  margin-bottom: 10px;
-}
-
-.section-alt .section-eyebrow {
-  background: var(--white);
+  margin-bottom: 8px;
 }
 
 .section-eyebrow-dot {
   width: 6px;
   height: 6px;
   border-radius: 50%;
-  background: var(--blue-700);
+  background: var(--green-500);
 }
 
 .section-title {
-  font-size: clamp(1.45rem, 2.8vw, 2rem);
+  font-size: clamp(1.65rem, 3.1vw, 2.3rem);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.015em;
+  line-height: 1.22;
+  text-wrap: balance;
   color: var(--text-on-bg);
-  margin-bottom: 8px;
+  margin-bottom: 10px;
 }
 
 .section-lead {
+  max-width: 680px;
   color: var(--text-on-bg-muted);
   font-size: 0.95rem;
 }
@@ -346,50 +343,19 @@
   gap: 16px;
 }
 
-/* Footer (Part of 30% Brand Blue) */
+/* Footer (Compact Blue Bar) */
 .site-footer {
   background: var(--bg-footer);
   color: var(--white);
-  padding: 40px 0 26px;
-}
-
-.footer-grid {
-  display: grid;
-  grid-template-columns: 1.4fr 1fr 1fr;
-  gap: 24px;
-  padding-bottom: 24px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.14);
-}
-
-.footer-heading {
-  font-size: 0.9rem;
-  margin-bottom: 10px;
-  color: var(--white);
-}
-
-.footer-links {
-  display: flex;
-  flex-direction: column;
-  gap: 6px;
-}
-
-.footer-links a {
-  font-size: 0.86rem;
-  color: #CFE2F8;
-  transition: color var(--transition-fast);
-}
-
-.footer-links a:hover {
-  color: var(--green-400);
+  padding: 20px 0;
 }
 
 .footer-bottom {
-  padding-top: 18px;
   display: flex;
   justify-content: space-between;
   align-items: center;
   gap: 12px;
   flex-wrap: wrap;
-  font-size: 0.82rem;
-  color: #BCD6F4;
+  font-size: 0.84rem;
+  color: #CFE2F8;
 }

@@ -1,6 +1,7 @@
 /* ==========================================================================
-   Design Tokens — 60% White | 30% Blue | 10% Green (Buttons & CTAs)
-   Mobile-First Personal Portfolio — Quicksand / Be Vietnam Pro / Plus Jakarta Sans
+   Editorial Design Tokens — 60% Clean White | 30% Ink Slate-Blue | 10% Botanical Green
+   Refined, desaturated, non-template palette crafted for readability & restraint.
+   Typography: Quicksand, Be Vietnam Pro, Plus Jakarta Sans
    ========================================================================== */
 
 :root {
@@ -8,68 +9,69 @@
   --font-body: 'Quicksand', 'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, sans-serif;
   --font-heading: 'Quicksand', 'Plus Jakarta Sans', 'Be Vietnam Pro', system-ui, sans-serif;
 
-  /* 60% Trắng (Primary Dominant Clean White) */
+  /* 60% Trắng & Nền trung tính sạch (Architectural White / Off-White) */
   --white: #FFFFFF;
-  --white-soft: #F8FBFF;
-  --gray-border: #E2ECF7;
+  --white-soft: #F8FAFC;
+  --surface-muted: #F3F6F9;
+  --gray-border: #E2E8F0;
 
-  /* 30% Xanh dương (Secondary Brand Blue) */
-  --blue-950: #0A2342;
-  --blue-900: #0F3460;
-  --blue-800: #164B8A;
-  --blue-700: #1D5FB0;
-  --blue-600: #2563EB;
-  --blue-200: #BFDBFE;
-  --blue-100: #DBEAFE;
-  --blue-50: #EEF5FF;
+  /* 30% Xanh dương trầm / Xanh mực (Desaturated Prussian & Slate Blue — không chói) */
+  --blue-950: #0C1A2B;
+  --blue-900: #12263F;
+  --blue-800: #1C3D63;
+  --blue-700: #28527A;
+  --blue-600: #356694;
+  --blue-200: #CBD8E6;
+  --blue-100: #E2EAF2;
+  --blue-50: #F4F7FA;
 
-  /* 10% Xanh lá (Accent Strictly for Buttons, Active Pills & Key Indicators) */
-  --green-700: #047857;
-  --green-600: #059669;
-  --green-500: #10B981;
-  --green-400: #34D399;
-  --green-100: #D1FAE5;
-  --green-50: #ECFDF5;
+  /* 10% Xanh lá trầm thanh lịch (Muted Botanical / Forest Green cho nút & icon — không neon) */
+  --green-700: #115E49;
+  --green-600: #157359;
+  --green-500: #1B8A6B;
+  --green-400: #34A383;
+  --green-100: #D6ECE5;
+  --green-50: #ECF6F3;
 
-  /* Semantic Default Theme (60% White | 30% Blue | 10% Green) */
+  /* Semantic Light Theme (Default: 60% White | 30% Slate-Blue | 10% Muted Green) */
   --bg-page: var(--white);
-  --bg-section-alt: var(--blue-50);
-  --bg-header: rgba(255, 255, 255, 0.96);
-  --bg-footer: var(--blue-900);
+  --bg-section-alt: #F7F9FB;
+  --bg-header: rgba(255, 255, 255, 0.92);
+  --bg-footer: var(--blue-950);
   --bg-surface: var(--white);
   --bg-surface-soft: var(--blue-50);
 
-  --text-on-bg: #0F2948;
-  --text-on-bg-muted: #4A6583;
-  --text-on-surface: #0F2948;
-  --text-on-surface-muted: #4A6583;
-  --text-brand: var(--blue-800);
+  --text-on-bg: #102033;
+  --text-on-bg-muted: #52657A;
+  --text-on-surface: #102033;
+  --text-on-surface-muted: #52657A;
+  --text-brand: var(--blue-700);
 
-  --accent: var(--green-500);
-  --accent-hover: var(--green-600);
+  --accent: var(--green-600);
+  --accent-hover: var(--green-700);
   --accent-soft: var(--green-50);
-  --accent-border: rgba(16, 185, 129, 0.35);
+  --accent-border: var(--green-100);
   --accent-text: var(--green-700);
 
-  --border-on-bg: #D8E6F6;
-  --border-on-surface: #DCE8F7;
+  --border-on-bg: #E5EBF2;
+  --border-on-surface: #E3EAF2;
 
-  /* Spacing & Layout (Mobile-First Friendly) */
-  --container-max: 1100px;
-  --header-height: 64px;
-  --section-py: 64px;
-  --radius-sm: 10px;
-  --radius-md: 16px;
-  --radius-lg: 20px;
+  /* Spacing & Layout */
+  --container-max: 1280px;
+  --header-height: 68px;
+  --section-py: 76px;
+  --radius-sm: 8px;
+  --radius-md: 14px;
+  --radius-lg: 18px;
   --radius-pill: 999px;
 
-  /* Elevation */
-  --shadow-card: 0 6px 20px rgba(15, 52, 96, 0.06);
-  --shadow-card-hover: 0 12px 28px rgba(15, 52, 96, 0.11);
-  --shadow-header: 0 4px 16px rgba(15, 52, 96, 0.07);
+  /* Restrained Real-World Elevation (No Colored Glows) */
+  --shadow-card: 0 1px 2px rgba(15, 23, 42, 0.04);
+  --shadow-card-hover: 0 8px 24px rgba(15, 23, 42, 0.07);
+  --shadow-header: 0 1px 0 rgba(15, 23, 42, 0.06);
 
   /* Motion */
   --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
-  --transition-fast: 0.18s var(--ease-standard);
-  --transition-base: 0.28s var(--ease-standard);
+  --transition-fast: 0.16s var(--ease-standard);
+  --transition-base: 0.24s var(--ease-standard);
 }

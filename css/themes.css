@@ -1,83 +1,181 @@
 /* ==========================================================================
-   Theme Toggle — Default Light (60% White - 30% Blue - 10% Green)
-   Optional Dark Mode keeps Blue-White-Green Harmony
+   Theme Toggle — Restrained Dark Slate-Navy Mode (Zero Neon Glow)
    ========================================================================== */
 
 [data-theme="dark"] {
-  --bg-page: #0B213E;
-  --bg-section-alt: #0F2B50;
-  --bg-header: rgba(11, 33, 62, 0.94);
-  --bg-footer: #07182E;
-  --bg-surface: #12335E;
-  --bg-surface-soft: #173D6E;
+  --bg-page: #0B1320;
+  --bg-section-alt: #0F1929;
+  --bg-header: rgba(11, 19, 32, 0.92);
+  --bg-footer: #080E18;
+  --bg-surface: #132033;
+  --bg-surface-soft: #18273D;
 
-  --text-on-bg: #F8FBFF;
-  --text-on-bg-muted: #BDD6F2;
-  --text-on-surface: #F8FBFF;
-  --text-on-surface-muted: #C6DCF5;
-  --text-brand: #93C5FD;
+  --text-on-bg: #F1F5F9;
+  --text-on-bg-muted: #9FB1C5;
+  --text-on-surface: #F1F5F9;
+  --text-on-surface-muted: #A6B8CC;
+  --text-brand: #8FB8DE;
 
-  --accent: #10B981;
-  --accent-hover: #059669;
-  --accent-soft: rgba(16, 185, 129, 0.16);
-  --accent-border: rgba(52, 211, 153, 0.38);
-  --accent-text: #6EE7B7;
+  --accent: #1B8A6B;
+  --accent-hover: #157359;
+  --accent-soft: rgba(27, 138, 107, 0.14);
+  --accent-border: rgba(52, 163, 131, 0.28);
+  --accent-text: #74CBB0;
 
-  --border-on-bg: rgba(191, 219, 254, 0.16);
-  --border-on-surface: rgba(191, 219, 254, 0.18);
+  --border-on-bg: rgba(148, 163, 184, 0.14);
+  --border-on-surface: rgba(148, 163, 184, 0.15);
 
-  --shadow-card: 0 10px 26px rgba(4, 15, 32, 0.28);
-  --shadow-card-hover: 0 14px 32px rgba(4, 15, 32, 0.38);
-  --shadow-header: 0 6px 20px rgba(4, 15, 32, 0.32);
+  --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-card-hover: 0 10px 24px rgba(0, 0, 0, 0.35);
+  --shadow-header: 0 1px 0 rgba(148, 163, 184, 0.12);
 }
 
 [data-theme="dark"] .card-title,
-[data-theme="dark"] .metric-value,
 [data-theme="dark"] .info-val,
-[data-theme="dark"] .channel-value,
-[data-theme="dark"] .form-label,
 [data-theme="dark"] .academy-pillar h3,
-[data-theme="dark"] .career-card h3,
 [data-theme="dark"] .modal-section h4,
-[data-theme="dark"] .skill-note-text {
-  color: #FFFFFF;
+[data-theme="dark"] .skill-note-text,
+[data-theme="dark"] .project-group-title,
+[data-theme="dark"] .project-card-title,
+[data-theme="dark"] .tech-card-title {
+  color: #F8FAFC;
+}
+
+[data-theme="dark"] .hero-eyebrow-line {
+  background: #4AD0A7;
+}
+
+[data-theme="dark"] .hero-eyebrow-text {
+  color: #5EDAB4;
+}
+
+[data-theme="dark"] .hero-name {
+  color: #5EDAB4;
+  background: linear-gradient(110deg, #74E8C5 0%, #3AC89E 52%, #90F3D5 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+[data-theme="dark"] .hero-subtitle {
+  color: #F1F5F9;
 }
 
 [data-theme="dark"] .timeline-org,
 [data-theme="dark"] .section-eyebrow,
-[data-theme="dark"] .hero-subtitle {
-  color: #93C5FD;
+[data-theme="dark"] .academy-slogan {
+  color: #8FB8DE;
+}
+
+[data-theme="dark"] .soft-skills-title {
+  color: #8FB8DE;
+}
+
+[data-theme="dark"] .soft-skill-item,
+[data-theme="dark"] .academic-item {
+  background: rgba(143, 184, 222, 0.08);
+  border-color: rgba(143, 184, 222, 0.16);
+  color: #F1F5F9;
+}
+
+[data-theme="dark"] .academic-item-title {
+  color: #F8FAFC;
+}
+
+[data-theme="dark"] .soft-skill-dot,
+[data-theme="dark"] .project-tech-pill {
+  background: rgba(27, 138, 107, 0.18);
+  color: #6CC7AC;
+}
+
+[data-theme="dark"] .project-eyebrow {
+  color: #6CC7AC;
+}
+
+[data-theme="dark"] .project-num {
+  color: rgba(148, 163, 184, 0.55);
+}
+
+[data-theme="dark"] .skill-note {
+  background: #142236;
+  border-color: rgba(143, 184, 222, 0.2);
+}
+
+[data-theme="dark"] .skill-note-badge,
+[data-theme="dark"] .skill-note-badge svg {
+  color: #6CC7AC;
 }
 
 [data-theme="dark"] .badge-blue,
 [data-theme="dark"] .skill-tag,
-[data-theme="dark"] .icon-box,
-[data-theme="dark"] .channel-row,
 [data-theme="dark"] .academy-pillar {
-  background: rgba(37, 99, 235, 0.18);
-  color: #E0EEFF;
-  border-color: rgba(147, 197, 253, 0.25);
+  background: rgba(143, 184, 222, 0.1);
+  color: #DCE9F7;
+  border-color: rgba(143, 184, 222, 0.2);
 }
 
-[data-theme="dark"] .badge-green,
-[data-theme="dark"] .edu-score-box,
-[data-theme="dark"] .icon-box-green {
-  background: rgba(16, 185, 129, 0.16);
-  color: #A7F3D0;
-  border-color: rgba(52, 211, 153, 0.3);
+[data-theme="dark"] .edu-card {
+  background: linear-gradient(120deg, #132033 0%, #132436 62%, #112A30 100%);
+  border-color: rgba(74, 208, 167, 0.24);
+  border-left-color: #4AD0A7;
+}
+
+[data-theme="dark"] .edu-icon {
+  background: rgba(74, 208, 167, 0.14);
+  color: #5EDAB4;
+}
+
+[data-theme="dark"] .edu-school-title {
+  color: #F8FAFC;
+}
+
+[data-theme="dark"] .edu-degree-text,
+[data-theme="dark"] .edu-score-label {
+  color: #5EDAB4;
+}
+
+[data-theme="dark"] .edu-score-box {
+  background: rgba(11, 19, 32, 0.55);
+  border-color: rgba(74, 208, 167, 0.26);
+  box-shadow: none;
 }
 
 [data-theme="dark"] .edu-score-num {
-  color: #34D399;
+  color: #74E8C5;
+}
+
+[data-theme="dark"] .edu-score-den {
+  color: #9FB1C5;
+}
+
+[data-theme="dark"] .icon-box {
+  background: rgba(27, 138, 107, 0.16);
+  color: #6CC7AC;
+}
+
+[data-theme="dark"] .tech-card-muted {
+  background: rgba(255, 255, 255, 0.03);
+  border-color: rgba(148, 163, 184, 0.12);
+}
+
+[data-theme="dark"] .icon-box-muted {
+  background: rgba(148, 163, 184, 0.12);
+  color: #9FB1C5;
 }
 
 [data-theme="dark"] .btn-outline-blue,
 [data-theme="dark"] .filter-btn,
 [data-theme="dark"] .control-btn,
 [data-theme="dark"] .mobile-pill {
-  background: rgba(255, 255, 255, 0.06);
-  color: #F8FBFF;
-  border-color: rgba(191, 219, 254, 0.24);
+  background: rgba(255, 255, 255, 0.04);
+  color: #F1F5F9;
+  border-color: rgba(148, 163, 184, 0.22);
+}
+
+[data-theme="dark"] .btn-outline-blue svg,
+[data-theme="dark"] .control-btn svg,
+[data-theme="dark"] .hero-meta-item svg {
+  color: #6CC7AC;
 }
 
 [data-theme="dark"] .filter-btn.active,
@@ -87,36 +185,39 @@
   border-color: var(--accent);
 }
 
-[data-theme="dark"] .form-control {
-  background: #0D2749;
-  color: #FFFFFF;
-  border-color: rgba(191, 219, 254, 0.24);
+[data-theme="dark"] .achievement-card.featured {
+  background: #17273E;
+  border-color: rgba(143, 184, 222, 0.28);
 }
 
 [data-theme="dark"] .modal-dialog {
-  background: #102F56;
-  color: #F8FBFF;
+  background: #121E30;
+  color: #F1F5F9;
 }
 
 [data-theme="dark"] .modal-close {
-  background: rgba(255, 255, 255, 0.1);
-  color: #FFFFFF;
+  background: rgba(255, 255, 255, 0.08);
+  color: #F8FAFC;
 }
 
 [data-theme="dark"] .mobile-nav-drawer,
 [data-theme="dark"] .mobile-quick-nav {
-  background: rgba(11, 33, 62, 0.98);
+  background: rgba(11, 19, 32, 0.98);
 }
 
 [data-theme="dark"] .hero-section {
-  background: linear-gradient(180deg, #0D294D 0%, #0B213E 100%);
+  background: linear-gradient(125deg, #0B1320 0%, #0D1928 58%, #0F232A 100%);
+  border-bottom-color: rgba(74, 208, 167, 0.14);
 }
 
-[data-theme="dark"] .hero-name {
-  color: #FFFFFF;
+[data-theme="dark"] .hero-card {
+  background: linear-gradient(125deg, #132033 0%, #142437 60%, #122B31 100%);
+  border-color: rgba(74, 208, 167, 0.22);
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.32);
 }
 
 [data-theme="dark"] .portrait-frame {
-  background: #173D6E;
-  border-color: rgba(147, 197, 253, 0.35);
+  background: #18273D;
+  border-color: rgba(74, 208, 167, 0.3);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.35);
 }

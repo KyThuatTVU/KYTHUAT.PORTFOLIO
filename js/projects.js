@@ -1,237 +1,222 @@
 /**
  * Projects Module
- * Dữ liệu 6 dự án thực tế (song ngữ VI/EN), bộ lọc danh mục và hộp thoại xem chi tiết.
+ * Bố cục thẻ ngang tối giản kiểu kỹ sư (không dùng ảnh minh họa giả),
+ * phân tách rõ: Đồ án tốt nghiệp (1) & Dự án thực hiện cho khách hàng (5).
  */
 window.PortfolioProjects = (() => {
+  const GROUPS = [
+    {
+      key: 'thesis',
+      vi: 'Đồ án tốt nghiệp',
+      en: 'Graduation Thesis'
+    },
+    {
+      key: 'client',
+      vi: 'Dự án thực hiện cho khách hàng',
+      en: 'Client Projects'
+    }
+  ];
+
   const PROJECTS = [
+    // 01. ĐỒ ÁN TỐT NGHIỆP
     {
       id: 'restaurant-ai',
-      category: 'ai',
-      image: 'assets/images/projects/restaurant-ai.svg',
+      number: '01',
+      category: 'thesis',
+      featured: true,
       github: 'https://github.com/KyThuatTVU',
-      techs: ['System Design', 'Web App', 'Database', 'AI Recommendation'],
+      techs: ['Node.js', 'Express.js', 'React', 'MySQL', 'RESTful API', 'Recommendation'],
       vi: {
-        categoryLabel: 'AI & Quản lý',
+        categoryLabel: 'Đồ án tốt nghiệp • 9.8/10',
         title: 'Hệ thống quản lý nhà hàng kết hợp gợi ý sản phẩm cá nhân hóa',
-        summary: 'Hệ thống quản lý vận hành nhà hàng toàn diện tích hợp thuật toán gợi ý món ăn cá nhân hóa theo hành vi và sở thích khách hàng.',
-        role: 'Phân tích yêu cầu, Thiết kế hệ thống & Phát triển phần mềm',
-        problem: 'Nhà hàng thường gặp khó khăn trong đồng bộ đơn hàng, quản lý bàn và nâng cao giá trị đơn hàng do thiếu gợi ý phù hợp cho từng thực khách.',
-        solution: 'Xây dựng hệ thống quản lý thực đơn, bàn, hóa đơn và kho kết hợp mô-đun gợi ý món ăn cá nhân hóa dựa trên lịch sử gọi món và đặc trưng sản phẩm.',
+        summary: 'Ứng dụng web quản lý vận hành nhà hàng tích hợp gợi ý món ăn cá nhân hóa cho khách hàng.',
+        role: 'Đồ án tốt nghiệp (9.8/10) — Phân tích yêu cầu, Thiết kế hệ thống & Phát triển phần mềm',
+        problem: 'Nhà hàng thường gặp khó khăn trong đồng bộ đơn hàng, quản lý bàn và nâng cao trải nghiệm gọi món do thiếu gợi ý phù hợp cho từng thực khách.',
+        solution: 'Xây dựng hệ thống quản lý thực đơn, bàn, hóa đơn và doanh thu kết hợp mô-đun gợi ý món ăn cá nhân hóa dựa trên lịch sử gọi món và đặc trưng sản phẩm.',
         highlights: [
-          'Quản lý quy trình đặt bàn, gọi món, thanh toán và báo cáo doanh thu tập trung.',
-          'Gợi ý món ăn cá nhân hóa giúp tối ưu trải nghiệm khách hàng.',
-          'Cơ sở dữ liệu chuẩn hóa đảm bảo truy vấn nhanh và minh bạch số liệu.'
+          'Quản lý thực đơn, bàn ăn, đặt món, hóa đơn và thống kê doanh thu tập trung.',
+          'Tích hợp mô-đun gợi ý món ăn cá nhân hóa dựa trên lịch sử gọi món và đặc trưng sản phẩm.',
+          'Thiết kế cơ sở dữ liệu quan hệ chuẩn hóa, xây dựng RESTful API xử lý CRUD và phân quyền vai trò.'
         ]
       },
       en: {
-        categoryLabel: 'AI & Management',
+        categoryLabel: 'Graduation Thesis • 9.8/10',
         title: 'Restaurant Management System with Personalized Product Recommendations',
-        summary: 'Comprehensive restaurant operations platform integrated with a personalized dish recommendation module tailored to customer preferences.',
-        role: 'Requirement Analysis, System Design & Software Development',
+        summary: 'Web application managing restaurant operations integrated with personalized dish recommendations.',
+        role: 'Graduation Thesis (9.8/10) — Requirement Analysis, System Design & Software Development',
         problem: 'Restaurants often struggle to synchronize table orders, billing, and tailored menu recommendations for returning guests.',
-        solution: 'Engineered a unified management system for menus, tables, invoices, and analytics combined with a personalized recommendation engine.',
+        solution: 'Engineered a unified system for menus, tables, invoices, and analytics combined with a personalized dish recommendation module.',
         highlights: [
-          'Centralized management of table booking, ordering, billing, and revenue reporting.',
-          'Personalized menu recommendations enhancing customer experience.',
-          'Normalized relational database schema for fast, reliable operational queries.'
+          'Centralized management of menus, tables, orders, invoices, and revenue summaries.',
+          'Personalized dish recommendations powered by order history and item attributes.',
+          'Normalized relational database schema with CRUD RESTful APIs and role-based access.'
+        ]
+      }
+    },
+
+    // 02. DỰ ÁN KHÁCH HÀNG
+    {
+      id: 'celras-chatbot',
+      number: '02',
+      category: 'client',
+      github: 'https://github.com/KyThuatTVU',
+      techs: ['AI Chatbot', 'RAG', 'NLP', 'JavaScript', 'RESTful API'],
+      vi: {
+        categoryLabel: 'Dự án khách hàng',
+        title: 'CELRAS TVU – Chatbot AI',
+        summary: 'Trợ lý hỏi đáp tự động ứng dụng AI hỗ trợ sinh viên và bạn đọc tra cứu thông tin nhanh chóng 24/7.',
+        role: 'Thiết kế luồng hội thoại AI & Tích hợp hệ thống',
+        problem: 'Số lượng câu hỏi lặp lại lớn khiến đội ngũ hỗ trợ mất nhiều thời gian phản hồi và người dùng phải chờ đợi ngoài giờ hành chính.',
+        solution: 'Xây dựng Chatbot AI kết hợp cơ sở tri thức chuẩn hóa (RAG), hiểu ngữ cảnh câu hỏi tiếng Việt và phản hồi tức thì.',
+        highlights: [
+          'Xây dựng luồng hỏi đáp tiếng Việt tự nhiên kết hợp cơ sở tri thức chuẩn hóa (RAG).',
+          'Giảm tải công tác giải đáp các câu hỏi lặp lại về quy trình, học liệu và dịch vụ hỗ trợ.',
+          'Tích hợp giao diện hội thoại trực quan, dễ sử dụng trên cả máy tính và điện thoại.'
+        ]
+      },
+      en: {
+        categoryLabel: 'Client Project',
+        title: 'CELRAS TVU – AI Chatbot',
+        summary: 'AI-powered Q&A virtual assistant providing 24/7 automated information lookup for students and readers.',
+        role: 'AI Conversation Flow Design & System Integration',
+        problem: 'High volumes of repetitive inquiries slowed down manual support teams and delayed answers outside office hours.',
+        solution: 'Built a RAG-backed Vietnamese AI Chatbot with a structured knowledge base for accurate, real-time responses.',
+        highlights: [
+          'Natural Vietnamese Q&A pipeline powered by a structured RAG knowledge base.',
+          'Reduces repetitive inquiries covering procedures, learning resources, and support services.',
+          'Clean conversational interface responsive across desktop and mobile devices.'
         ]
       }
     },
     {
       id: 'tvu-it-faculty',
-      category: 'web',
-      image: 'assets/images/projects/tvu-it-faculty.svg',
+      number: '03',
+      category: 'client',
       github: 'https://github.com/KyThuatTVU',
-      techs: ['Web System', 'Information Architecture', 'Database', 'Responsive UI'],
+      techs: ['PHP', 'MVC', 'MySQL', 'HTML5 / CSS3', 'JavaScript'],
       vi: {
-        categoryLabel: 'Hệ thống Web',
+        categoryLabel: 'Dự án khách hàng',
         title: 'Website Quản lý Khoa CNTT – TVU',
-        summary: 'Nền tảng web phục vụ quản lý thông tin, thông báo học thuật, giảng viên và hoạt động chuyên môn tại Khoa Công nghệ thông tin – Đại học Trà Vinh.',
+        summary: 'Cổng thông tin và quản lý hoạt động học thuật, thông báo, giảng viên và chương trình đào tạo cấp khoa.',
         role: 'Thiết kế kiến trúc thông tin & Phát triển ứng dụng web',
         problem: 'Thông tin học thuật, lịch trình và tài nguyên khoa cần một cổng quản trị thống nhất, dễ tra cứu cho giảng viên và sinh viên.',
-        solution: 'Thiết kế hệ thống quản trị nội dung và hiển thị thông tin khoa có phân quyền rõ ràng, giao diện chuẩn mực và tương thích mọi thiết bị.',
+        solution: 'Thiết kế hệ thống quản trị nội dung theo mô hình MVC có phân quyền rõ ràng, giao diện chuẩn mực và tương thích mọi thiết bị.',
         highlights: [
-          'Tổ chức danh mục tin tức, thông báo, chương trình đào tạo và đội ngũ khoa học.',
-          'Cấu trúc quản trị phân quyền giúp cập nhật nội dung thuận tiện và an toàn.',
-          'Tối ưu trải nghiệm tra cứu nhanh trên cả máy tính và điện thoại.'
+          'Xây dựng trang quản trị nội dung có phân quyền cho quản trị viên và biên tập nội dung.',
+          'Tổ chức danh mục tin tức, thông báo học thuật, đội ngũ giảng viên và tài nguyên tra cứu rõ ràng.',
+          'Thiết kế giao diện tương thích đa thiết bị, tối ưu tốc độ tải trang và trải nghiệm tra cứu.'
         ]
       },
       en: {
-        categoryLabel: 'Web System',
+        categoryLabel: 'Client Project',
         title: 'IT Faculty Management Website – TVU',
-        summary: 'Academic web portal managing announcements, faculty profiles, and departmental operations for the Faculty of Information Technology at Tra Vinh University.',
+        summary: 'Departmental web portal managing announcements, faculty profiles, and academic programs.',
         role: 'Information Architecture & Web Application Development',
-        problem: 'Academic announcements, schedules, and faculty resources needed a unified, easy-to-navigate management portal for staff and students.',
-        solution: 'Built a role-based departmental web platform with structured content management and responsive access across devices.',
+        problem: 'Academic announcements, schedules, and departmental resources needed a unified, searchable management portal.',
+        solution: 'Implemented an MVC content management web portal with role-based permissions and responsive design.',
         highlights: [
-          'Structured directories for academic news, programs, and faculty information.',
-          'Role-based administration streamlining content publishing and maintenance.',
-          'Fast, responsive interface across desktop and mobile devices.'
-        ]
-      }
-    },
-    {
-      id: 'celras-chatbot',
-      category: 'ai',
-      image: 'assets/images/projects/celras-chatbot.svg',
-      github: 'https://github.com/KyThuatTVU',
-      techs: ['AI Chatbot', 'NLP', 'Knowledge Base', 'Web Integration'],
-      vi: {
-        categoryLabel: 'AI & Chatbot',
-        title: 'CELRAS TVU – Chatbot AI',
-        summary: 'Trợ lý ảo ứng dụng trí tuệ nhân tạo hỗ trợ giải đáp câu hỏi tự động 24/7, giảm tải công tác tư vấn thủ công cho đơn vị đào tạo.',
-        role: 'Thiết kế luồng hội thoại AI & Tích hợp hệ thống',
-        problem: 'Số lượng câu hỏi lặp lại lớn khiến đội ngũ hỗ trợ mất nhiều thời gian phản hồi và người dùng phải chờ đợi ngoài giờ hành chính.',
-        solution: 'Xây dựng Chatbot AI kết hợp cơ sở tri thức chuẩn hóa, hiểu ngữ cảnh câu hỏi tiếng Việt và phản hồi tức thì, chính xác.',
-        highlights: [
-          'Xử lý câu hỏi ngôn ngữ tự nhiên tiếng Việt mạch lạc, phản hồi nhanh.',
-          'Cơ sở tri thức dễ mở rộng và cập nhật theo từng giai đoạn vận hành.',
-          'Giao diện hội thoại trực quan, dễ dàng tích hợp lên nền tảng web.'
-        ]
-      },
-      en: {
-        categoryLabel: 'AI & Chatbot',
-        title: 'CELRAS TVU – AI Chatbot',
-        summary: 'AI-powered virtual assistant providing 24/7 automated Q&A support, significantly reducing repetitive manual inquiries.',
-        role: 'AI Conversation Flow Design & System Integration',
-        problem: 'High volumes of repetitive questions created bottlenecks for support teams and delayed responses outside office hours.',
-        solution: 'Developed an AI Chatbot backed by a structured knowledge base capable of understanding Vietnamese queries and answering accurately in real time.',
-        highlights: [
-          'Natural Vietnamese query understanding with rapid response times.',
-          'Maintainable knowledge base easy to expand as policies evolve.',
-          'Clean conversational widget ready for seamless web embedding.'
+          'Role-based admin dashboard for content managers and faculty staff.',
+          'Structured directories for academic announcements, curriculum details, and faculty profiles.',
+          'Fast, responsive web layout optimized for quick lookup on any screen.'
         ]
       }
     },
     {
       id: 'happykids-students',
-      category: 'management',
-      image: 'assets/images/projects/happykids-mgmt.svg',
+      number: '04',
+      category: 'client',
       github: 'https://github.com/KyThuatTVU',
-      techs: ['Software Engineering', 'Student Records', 'Database', 'Digitization'],
+      techs: ['Node.js', 'Express.js', 'MySQL', 'CRUD', 'RESTful API'],
       vi: {
-        categoryLabel: 'Quản lý',
+        categoryLabel: 'Dự án khách hàng',
         title: 'Phần mềm quản lý học viên HappyKidsCK',
-        summary: 'Giải pháp số hóa quản lý hồ sơ học viên, phân lớp, lịch học và theo dõi thông tin phụ huynh tập trung tại HappyKidsCK.',
-        role: 'Phân tích nghiệp vụ HR/IT & Phát triển phần mềm',
+        summary: 'Phần mềm số hóa quản lý hồ sơ học viên, phân lớp, lịch học và thông tin phụ huynh tại trung tâm.',
+        role: 'Phân tích nghiệp vụ & Phát triển phần mềm',
         problem: 'Lưu trữ hồ sơ học viên rời rạc trên sổ sách và bảng tính dễ phát sinh trùng lặp, khó tra cứu nhanh khi vận hành nhiều lớp.',
-        solution: 'Xây dựng phần mềm quản lý học viên tập trung giúp chuẩn hóa hồ sơ, phân lớp linh hoạt và tra cứu thông tin học viên tức thì.',
+        solution: 'Xây dựng phần mềm quản lý học viên tập trung giúp chuẩn hóa hồ sơ, phân lớp linh hoạt và tra cứu thông tin tức thì.',
         highlights: [
-          'Quản lý tập trung hồ sơ học viên, thông tin phụ huynh và lịch sử học tập.',
-          'Phân lớp, sắp xếp lịch học và cập nhật trạng thái học viên nhanh chóng.',
-          'Chuẩn hóa cơ sở dữ liệu phục vụ báo cáo vận hành tại HappyKidsCK.'
+          'Chuẩn hóa lưu trữ hồ sơ học viên tập trung thay thế quản lý rời rạc trên sổ sách và bảng tính.',
+          'Hỗ trợ phân lớp, cập nhật trạng thái học tập và tra cứu nhanh thông tin phụ huynh.',
+          'Thiết kế cơ sở dữ liệu rõ ràng phục vụ quản lý vận hành hằng ngày tại đơn vị.'
         ]
       },
       en: {
-        categoryLabel: 'Management',
+        categoryLabel: 'Client Project',
         title: 'HappyKidsCK Student Management Software',
-        summary: 'Centralized platform digitizing student profiles, class assignments, schedules, and parent contacts at HappyKidsCK.',
-        role: 'HR/IT Business Analysis & Software Development',
-        problem: 'Scattered student files across notebooks and spreadsheets caused duplicates and slow lookup across multiple classes.',
-        solution: 'Built a unified student management system standardizing profiles, class rosters, and rapid record search.',
+        summary: 'Operational software digitizing student records, class assignments, schedules, and parent contacts.',
+        role: 'Business Analysis & Software Development',
+        problem: 'Scattered student files across notebooks and spreadsheets caused duplicates and slow lookup across classes.',
+        solution: 'Built a centralized student management system standardizing profiles, class rosters, and rapid search.',
         highlights: [
-          'Centralized management of student profiles, parent details, and learning history.',
-          'Streamlined class grouping, scheduling, and enrollment status updates.',
-          'Clean relational data structure supporting daily operations at HappyKidsCK.'
+          'Centralized digital student profiles replacing fragmented paper logs and spreadsheets.',
+          'Streamlined class grouping, enrollment updates, and quick parent contact lookup.',
+          'Clean relational MySQL schema supporting daily center operations.'
         ]
       }
     },
     {
       id: 'happykids-attendance',
-      category: 'management',
-      image: 'assets/images/projects/happykids-attendance.svg',
+      number: '05',
+      category: 'client',
       github: 'https://github.com/KyThuatTVU',
-      techs: ['Attendance System', 'Reporting', 'Database', 'Process Automation'],
+      techs: ['Node.js', 'Express.js', 'MySQL', 'CRUD', 'Reporting'],
       vi: {
-        categoryLabel: 'Quản lý',
+        categoryLabel: 'Dự án khách hàng',
         title: 'Phần mềm điểm danh HappyKidsCK',
-        summary: 'Ứng dụng chuyên biệt phục vụ điểm danh học viên theo từng buổi học, theo dõi chuyên cần và tự động tổng hợp báo cáo định kỳ.',
+        summary: 'Ứng dụng điểm danh học viên theo từng buổi học, theo dõi chuyên cần và tự động tổng hợp báo cáo.',
         role: 'Phân tích quy trình & Phát triển phần mềm',
         problem: 'Điểm danh thủ công trên giấy tốn thời gian kiểm đếm, dễ sai sót khi tổng hợp số buổi học vào cuối tháng.',
-        solution: 'Phát triển phần mềm điểm danh nhanh theo ca học, ghi nhận trạng thái có mặt/vắng/trễ theo thời gian thực và tự động xuất thống kê.',
+        solution: 'Phát triển phần mềm điểm danh nhanh theo ca học, ghi nhận trạng thái theo thời gian thực và tự động xuất thống kê định kỳ.',
         highlights: [
-          'Điểm danh nhanh theo từng lớp và từng buổi học ngay trên thiết bị.',
-          'Theo dõi tỷ lệ chuyên cần và lịch sử vắng/có mặt minh bạch.',
-          'Tự động tổng hợp báo cáo định kỳ, giảm sai sót nhập liệu thủ công.'
+          'Ghi nhận trạng thái điểm danh (có mặt, vắng, trễ) theo từng lớp và từng ca học nhanh chóng.',
+          'Lưu trữ lịch sử chuyên cần minh bạch, hỗ trợ tra cứu theo ngày và theo học viên.',
+          'Tự động tổng hợp dữ liệu điểm danh định kỳ, giảm sai sót kiểm đếm thủ công.'
         ]
       },
       en: {
-        categoryLabel: 'Management',
+        categoryLabel: 'Client Project',
         title: 'HappyKidsCK Attendance Software',
-        summary: 'Dedicated attendance tracking application for session check-ins, real-time status monitoring, and automated periodic reports.',
+        summary: 'Dedicated session check-in software tracking student attendance and generating periodic reports.',
         role: 'Workflow Analysis & Software Development',
-        problem: 'Paper-based attendance tracking was slow and prone to errors during end-of-month reconciliation.',
-        solution: 'Developed a dedicated session check-in application logging present/absent/late statuses in real time with automated summaries.',
+        problem: 'Manual paper attendance sheets were slow to tally and prone to end-of-month reconciliation errors.',
+        solution: 'Developed a dedicated session attendance tool logging statuses in real time with automated summaries.',
         highlights: [
-          'Fast per-class and per-session attendance check-in.',
-          'Transparent attendance rate tracking and session history.',
-          'Automated periodic reporting reducing manual reconciliation effort.'
+          'Fast per-class and per-session attendance check-in (present, absent, late).',
+          'Transparent attendance history searchable by date and student.',
+          'Automated periodic reporting reducing manual tallying errors.'
         ]
       }
     },
     {
       id: 'thaovy-bus',
-      category: 'web',
-      image: 'assets/images/projects/thaovy-bus.svg',
+      number: '06',
+      category: 'client',
       github: 'https://github.com/KyThuatTVU',
-      techs: ['Web Application', 'Booking Flow', 'Database Design', 'UX/UI'],
+      techs: ['React', 'Tailwind CSS', 'JavaScript', 'RESTful API', 'Responsive UI'],
       vi: {
-        categoryLabel: 'Hệ thống Web',
+        categoryLabel: 'Dự án khách hàng',
         title: 'Website Nhà xe Thảo Vy',
-        summary: 'Website giới thiệu dịch vụ vận tải hành khách, tra cứu tuyến đường, giờ xuất bến và hỗ trợ đặt vé trực tuyến thuận tiện.',
+        summary: 'Website giới thiệu dịch vụ vận tải hành khách, tra cứu tuyến đường, lịch xuất bến và hỗ trợ đặt vé trực tuyến.',
         role: 'Thiết kế hệ thống & Phát triển ứng dụng web',
         problem: 'Hành khách cần kênh tra cứu lịch trình minh bạch và đặt chỗ nhanh chóng thay vì chỉ liên hệ qua điện thoại truyền thống.',
-        solution: 'Xây dựng ứng dụng web với luồng tìm chuyến, xem giá vé, chọn lộ trình và gửi yêu cầu đặt vé rõ ràng, thân thiện trên thiết bị di động.',
+        solution: 'Xây dựng ứng dụng web với luồng tìm chuyến, xem lộ trình và gửi yêu cầu đặt vé tinh gọn, thân thiện trên thiết bị di động.',
         highlights: [
-          'Tra cứu tuyến xe, lịch trình và thông tin điểm đón/trả trực quan.',
-          'Quy trình đặt vé tinh gọn, tối ưu trải nghiệm người dùng trên di động.',
-          'Bố cục rõ ràng giúp tăng độ tin cậy cho thương hiệu vận tải.'
+          'Hiển thị rõ ràng danh sách tuyến xe, giờ khởi hành, điểm đón/trả và thông tin liên hệ nhà xe.',
+          'Xây dựng luồng tìm chuyến và gửi yêu cầu đặt vé tinh gọn, dễ thao tác trên điện thoại.',
+          'Thiết kế giao diện trực quan, tốc độ tải nhanh giúp nâng cao độ tin cậy thương hiệu.'
         ]
       },
       en: {
-        categoryLabel: 'Web System',
+        categoryLabel: 'Client Project',
         title: 'Thao Vy Coach Lines Website',
-        summary: 'Passenger transport web application for browsing routes, departure schedules, and convenient online ticket booking.',
+        summary: 'Passenger transport website for browsing routes, departure times, and submitting online ticket bookings.',
         role: 'System Design & Web Application Development',
-        problem: 'Passengers needed a transparent digital channel to inspect schedules and book seats rather than relying solely on phone calls.',
-        solution: 'Created a mobile-friendly web platform with route lookup, fare transparency, and a streamlined booking workflow.',
+        problem: 'Passengers needed a transparent digital channel to check schedules and reserve seats beyond phone calls.',
+        solution: 'Built a mobile-friendly booking website with clear route timetables and a streamlined reservation flow.',
         highlights: [
-          'Clear route, timetable, and pickup/drop-off lookup.',
-          'Streamlined mobile-first ticket booking experience.',
-          'Trustworthy, clean interface elevating brand credibility.'
-        ]
-      }
-    },
-    {
-      id: 'tvu-library-bot',
-      category: 'ai',
-      image: 'assets/images/projects/tvu-library-bot.svg',
-      github: 'https://github.com/KyThuatTVU',
-      techs: ['AI Chatbot', 'Information Retrieval', 'Library Services', 'Automation'],
-      vi: {
-        categoryLabel: 'AI & Chatbot',
-        title: 'Chatbot tư vấn bạn đọc – Thư viện TVU',
-        summary: 'Hệ thống trợ lý AI hỗ trợ sinh viên và bạn đọc tra cứu hướng dẫn mượn/trả tài liệu, nội quy và dịch vụ tại Thư viện Đại học Trà Vinh.',
-        role: 'Nghiên cứu giải pháp AI & Phát triển hệ thống',
-        problem: 'Bạn đọc mới thường gặp nhiều thắc mắc về quy trình làm thẻ, tra cứu giáo trình, mượn trả sách và thời gian hoạt động thư viện.',
-        solution: 'Phát triển Chatbot tư vấn chuyên biệt cho nghiệp vụ thư viện, cung cấp hướng dẫn từng bước nhanh chóng và chính xác.',
-        highlights: [
-          'Giải đáp tự động các quy trình mượn/trả tài liệu và dịch vụ thư viện.',
-          'Hỗ trợ bạn đọc tra cứu thông tin nhanh mà không cần xếp hàng chờ đợi.',
-          'Giảm áp lực tư vấn cơ bản cho cán bộ thư viện trong mùa cao điểm.'
-        ]
-      },
-      en: {
-        categoryLabel: 'AI & Chatbot',
-        title: 'Reader Advisory Chatbot – TVU Library',
-        summary: 'AI assistant helping students and readers navigate borrowing rules, library services, and resource lookup at Tra Vinh University Library.',
-        role: 'AI Solution Research & Software Development',
-        problem: 'New students frequently had questions about library cards, borrowing policies, book lookup, and operating hours.',
-        solution: 'Engineered a domain-specific library advisory chatbot delivering step-by-step guidance instantaneously.',
-        highlights: [
-          'Automated guidance for borrowing/returning procedures and library rules.',
-          'Instant self-service lookup reducing wait times for students.',
-          'Relieves repetitive front-desk inquiries during peak academic periods.'
+          'Clear listing of bus routes, departure schedules, pickup/drop-off points, and contact info.',
+          'Mobile-first trip lookup and streamlined ticket reservation flow.',
+          'Fast, clean interface strengthening brand credibility.'
         ]
       }
     }
@@ -240,39 +225,64 @@ window.PortfolioProjects = (() => {
   let activeFilter = 'all';
   let activeModalId = null;
 
-  function renderGrid() {
-    const grid = document.getElementById('projectsGrid');
-    if (!grid) return;
-
-    const lang = window.PortfolioLanguage.getLang();
-    const filtered = activeFilter === 'all'
-      ? PROJECTS
-      : PROJECTS.filter((item) => item.category === activeFilter);
-
+  function renderCard(project, lang) {
+    const content = project[lang];
     const { escapeHtml } = window.PortfolioUtils;
 
-    grid.innerHTML = filtered.map((project) => {
-      const content = project[lang];
-      const techsHtml = project.techs
-        .map((tech) => `<span class="badge badge-blue">${escapeHtml(tech)}</span>`)
-        .join('');
+    const highlightsHtml = content.highlights
+      .map((item) => `<li>${escapeHtml(item)}</li>`)
+      .join('');
+
+    const techsHtml = project.techs
+      .map((tech) => `<span class="project-tech-pill">${escapeHtml(tech)}</span>`)
+      .join('');
+
+    const featuredClass = project.featured ? ' thesis-featured' : '';
+
+    return `
+      <article class="card project-card${featuredClass} reveal is-visible" data-project-id="${escapeHtml(project.id)}" tabindex="0" role="button" aria-label="${escapeHtml(content.title)}">
+        <div class="project-card-top">
+          <span class="project-eyebrow">${escapeHtml(content.categoryLabel)}</span>
+          <span class="project-num">${escapeHtml(project.number)}</span>
+        </div>
+        <h3 class="project-card-title">${escapeHtml(content.title)}</h3>
+        <p class="project-summary">${escapeHtml(content.summary)}</p>
+        <ul class="project-bullets">${highlightsHtml}</ul>
+        <div class="project-techs">${techsHtml}</div>
+      </article>
+    `;
+  }
+
+  function renderGrid() {
+    const container = document.getElementById('projectsGrid');
+    if (!container) return;
+
+    const lang = window.PortfolioLanguage.getLang();
+    const { escapeHtml } = window.PortfolioUtils;
+    const groupsToShow = activeFilter === 'all'
+      ? GROUPS
+      : GROUPS.filter((g) => g.key === activeFilter);
+
+    container.innerHTML = groupsToShow.map((group) => {
+      const items = PROJECTS.filter((p) => p.category === group.key);
+      const countLabel = lang === 'en'
+        ? `${items.length} ${items.length > 1 ? 'projects' : 'project'}`
+        : `${items.length} dự án`;
 
       return `
-        <article class="card project-card reveal is-visible" data-project-id="${escapeHtml(project.id)}" tabindex="0" role="button" aria-label="${escapeHtml(content.title)}">
-          <div class="project-thumb">
-            <img src="${escapeHtml(project.image)}" alt="${escapeHtml(content.title)}" width="640" height="360" loading="lazy" decoding="async">
-            <span class="badge badge-solid-blue project-cat-badge">${escapeHtml(content.categoryLabel)}</span>
+        <div class="project-group">
+          <div class="project-group-head">
+            <h3 class="project-group-title">${escapeHtml(group[lang])}</h3>
+            <span class="badge badge-blue">${escapeHtml(countLabel)}</span>
           </div>
-          <div class="project-body">
-            <h3 class="card-title">${escapeHtml(content.title)}</h3>
-            <p class="project-summary">${escapeHtml(content.summary)}</p>
-            <div class="project-techs" style="margin-bottom:0;">${techsHtml}</div>
+          <div class="projects-list">
+            ${items.map((p) => renderCard(p, lang)).join('')}
           </div>
-        </article>
+        </div>
       `;
     }).join('');
 
-    grid.querySelectorAll('.project-card').forEach((card) => {
+    container.querySelectorAll('.project-card').forEach((card) => {
       const id = card.getAttribute('data-project-id');
       card.addEventListener('click', () => openModal(id));
       card.addEventListener('keydown', (event) => {
@@ -305,16 +315,16 @@ window.PortfolioProjects = (() => {
           role: 'Role & Scope',
           problem: 'Problem Context',
           solution: 'Engineering Solution',
-          highlights: 'Key Highlights',
-          tech: 'Core Technologies & Focus',
+          highlights: 'Key Deliverables',
+          tech: 'Technologies Used',
           github: 'View Repositories on GitHub'
         }
       : {
           role: 'Vai trò triển khai',
           problem: 'Bài toán thực tế',
           solution: 'Giải pháp kỹ thuật',
-          highlights: 'Điểm nổi bật chính',
-          tech: 'Công nghệ & Trọng tâm',
+          highlights: 'Hạng mục chính đã thực hiện',
+          tech: 'Công nghệ sử dụng',
           github: 'Xem mã nguồn trên GitHub'
         };
 
@@ -323,11 +333,10 @@ window.PortfolioProjects = (() => {
       .join('');
 
     const techsHtml = project.techs
-      .map((tech) => `<span class="badge badge-blue">${escapeHtml(tech)}</span>`)
+      .map((tech) => `<span class="project-tech-pill">${escapeHtml(tech)}</span>`)
       .join('');
 
     modalBody.innerHTML = `
-      <img class="modal-image" src="${escapeHtml(project.image)}" alt="${escapeHtml(content.title)}" width="640" height="360">
       <div class="modal-section">
         <h4>${escapeHtml(labels.role)}</h4>
         <p class="card-text"><strong>${escapeHtml(content.role)}</strong></p>
@@ -342,13 +351,13 @@ window.PortfolioProjects = (() => {
       </div>
       <div class="modal-section">
         <h4>${escapeHtml(labels.highlights)}</h4>
-        <ul class="bullet-list">${highlightsHtml}</ul>
+        <ul class="project-bullets" style="margin-bottom:0;">${highlightsHtml}</ul>
       </div>
       <div class="modal-section">
         <h4>${escapeHtml(labels.tech)}</h4>
-        <div class="tag-cloud">${techsHtml}</div>
+        <div class="project-techs" style="margin-top:8px;">${techsHtml}</div>
       </div>
-      <div style="display:flex; justify-content:flex-end; gap:10px; margin-top:22px; flex-wrap:wrap;">
+      <div style="display:flex; justify-content:flex-end; gap:10px; margin-top:20px; flex-wrap:wrap;">
         <a href="${escapeHtml(project.github)}" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
           ${escapeHtml(labels.github)} &nearr;
         </a>
