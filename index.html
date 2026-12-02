@@ -86,7 +86,7 @@
 
       <nav class="primary-nav" aria-label="Điều hướng chính">
         <a href="#home" class="nav-link active" data-section="home" data-i18n="nav.home">Trang chủ</a>
-        <a href="#skills" class="nav-link" data-section="skills" data-i18n="nav.skills">Kỹ năng</a>
+        <a href="#about" class="nav-link" data-section="about" data-i18n="nav.about">Giới thiệu</a>
         <a href="#education" class="nav-link" data-section="education" data-i18n="nav.eduExp">Học vấn &amp; Kinh nghiệm</a>
         <a href="#tech" class="nav-link" data-section="tech" data-i18n="nav.tech">Công nghệ</a>
         <a href="#projects" class="nav-link" data-section="projects" data-i18n="nav.projects">Dự án</a>
@@ -124,7 +124,7 @@
   <nav class="mobile-quick-nav" aria-label="Chuyển nhanh chuyên mục trên di động">
     <div class="mobile-quick-track" id="mobileQuickTrack">
       <a href="#home" class="mobile-pill active" data-section="home" data-i18n="nav.home">Trang chủ</a>
-      <a href="#skills" class="mobile-pill" data-section="skills" data-i18n="nav.skills">Kỹ năng</a>
+      <a href="#about" class="mobile-pill" data-section="about" data-i18n="nav.about">Giới thiệu</a>
       <a href="#education" class="mobile-pill" data-section="education" data-i18n="nav.education">Học vấn</a>
       <a href="#experience" class="mobile-pill" data-section="experience" data-i18n="nav.experience">Kinh nghiệm</a>
       <a href="#tech" class="mobile-pill" data-section="tech" data-i18n="nav.tech">Công nghệ</a>
@@ -139,7 +139,7 @@
   <nav class="mobile-nav-drawer" id="mobileNavDrawer" aria-label="Menu đầy đủ trên di động">
     <div class="mobile-nav-list">
       <a href="#home" class="nav-link active" data-section="home" data-i18n="nav.home">Trang chủ</a>
-      <a href="#skills" class="nav-link" data-section="skills" data-i18n="nav.skills">Kỹ năng</a>
+      <a href="#about" class="nav-link" data-section="about" data-i18n="nav.about">Giới thiệu</a>
       <a href="#education" class="nav-link" data-section="education" data-i18n="nav.education">Học vấn</a>
       <a href="#experience" class="nav-link" data-section="experience" data-i18n="nav.experience">Kinh nghiệm</a>
       <a href="#tech" class="nav-link" data-section="tech" data-i18n="nav.tech">Công nghệ</a>
@@ -255,76 +255,105 @@
     </section>
 
     <!-- ================================================================
-         02. TECHNICAL SKILLS — NĂNG LỰC KỸ THUẬT (GIỚI THIỆU CHUYÊN MÔN)
+         02. ABOUT — HỒ SƠ KỸ THUẬT & GIỚI THIỆU
          ================================================================ -->
-    <section class="section section-alt" id="skills" aria-labelledby="skillsHeading">
+    <section class="section section-alt" id="about" aria-labelledby="aboutHeading">
       <div class="container">
         <div class="section-header reveal">
-          <span class="section-eyebrow"><span class="section-eyebrow-dot"></span><span data-i18n="skills.eyebrow">02 • Năng lực kỹ thuật</span></span>
-          <h2 class="section-title" id="skillsHeading" data-i18n="skills.title">Kỹ năng chuyên môn</h2>
+          <span class="section-eyebrow"><span class="section-eyebrow-dot"></span><span data-i18n="about.eyebrow">02 • Hồ sơ kỹ thuật</span></span>
+          <h2 class="section-title" id="aboutHeading" data-i18n="about.title">Giới thiệu</h2>
         </div>
 
-        <div class="skills-grid">
-          <article class="card reveal">
-            <div class="skill-card-head">
-              <div class="icon-box" aria-hidden="true">
-                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
-              </div>
-              <h3 class="card-title" style="margin-bottom:0;" data-i18n="skills.s1Title">01. Phát triển Web &amp; Backend</h3>
-            </div>
-            <p class="card-text" data-i18n="skills.s1Desc">
-              Thiết kế và phát triển ứng dụng Web &amp; Backend trên nền tảng JavaScript, Node.js, Express.js; xây dựng RESTful API, xử lý CRUD và thiết kế CSDL MySQL.
+        <div class="about-grid">
+          <div class="about-narrative reveal">
+            <p class="about-lead" data-i18n="about.p1">
+              Tôi là Kỹ sư Công nghệ thông tin tốt nghiệp Trường Đại học Trà Vinh (2026), tham gia phát triển các hệ thống Web &amp; Backend với tư duy giải quyết bài toán thực tế: API có cấu trúc rõ ràng, cơ sở dữ liệu thiết kế chuẩn hóa, luồng nghiệp vụ tin cậy cùng giao diện thân thiện với người dùng.
             </p>
-          </article>
-
-          <article class="card reveal reveal-delay-1">
-            <div class="skill-card-head">
-              <div class="icon-box" aria-hidden="true">
-                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M9 3v18M3 9h18"></path></svg>
-              </div>
-              <h3 class="card-title" style="margin-bottom:0;" data-i18n="skills.s2Title">02. Phân tích &amp; Thiết kế nghiệp vụ</h3>
-            </div>
-            <p class="card-text" data-i18n="skills.s2Desc">
-              Khảo sát yêu cầu, chuẩn hóa quy trình nghiệp vụ, mô hình hóa chức năng &amp; dữ liệu (ERD) để xây dựng giải pháp bám sát vận hành thực tế.
+            <p class="about-body" data-i18n="about.p2">
+              Công việc của tôi không chỉ dừng lại ở viết mã nguồn mà còn bao gồm khảo sát yêu cầu, phân tích &amp; thiết kế nghiệp vụ (ERD), kiểm thử API, tài liệu hóa phần mềm, triển khai lên Hosting/VPS và tích hợp Trí tuệ nhân tạo (AI Chatbot, RAG, AI Agent). Đồng thời, tôi duy trì thương hiệu AN TECH ACADEMY nhằm hệ thống hóa tri thức lập trình và tiếp tục củng cố nền tảng Software Engineering.
             </p>
-          </article>
 
-          <article class="card reveal">
-            <div class="skill-card-head">
-              <div class="icon-box" aria-hidden="true">
-                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"></path><path d="M4 14a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-4z"></path></svg>
-              </div>
-              <h3 class="card-title" style="margin-bottom:0;" data-i18n="skills.s3Title">03. Tích hợp Trí tuệ nhân tạo (AI)</h3>
-            </div>
-            <p class="card-text" data-i18n="skills.s3Desc">
-              Nghiên cứu và tích hợp AI Agent, Chatbot AI, RAG và thuật toán gợi ý cá nhân hóa vào các hệ thống quản lý và tự động hóa quy trình.
-            </p>
-          </article>
-
-          <article class="card reveal reveal-delay-1">
-            <div class="skill-card-head">
-              <div class="icon-box" aria-hidden="true">
-                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
-              </div>
-              <h3 class="card-title" style="margin-bottom:0;" data-i18n="skills.s4Title">04. Quy trình kiểm thử &amp; Triển khai</h3>
-            </div>
-            <p class="card-text" data-i18n="skills.s4Desc">
-              Quản lý phiên bản mã nguồn, kiểm thử API, kiểm soát chất lượng, tài liệu hóa phần mềm và triển khai vận hành ứng dụng lên môi trường Hosting/VPS.
-            </p>
-          </article>
-        </div>
-
-        <aside class="skill-note reveal" aria-label="Ghi chú đặc biệt về ứng dụng AI và nền tảng kỹ thuật">
-          <div class="skill-note-badge">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
-              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
-            </svg>
-            <span data-i18n="skills.noteLabel">Điểm đặc biệt</span>
+            <aside class="about-callout" aria-label="Điểm đặc biệt về ứng dụng AI và nền tảng kỹ thuật">
+              <span class="about-callout-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M15 4V2M15 16v-2M8 9h2M20 9h2M17.8 11.8L19 13M17.8 6.2L19 5M3 21l9-9M12.2 6.2L11 5"></path>
+                </svg>
+              </span>
+              <p class="about-callout-text" data-i18n="about.noteText">
+                Tôi ứng dụng AI để hỗ trợ nghiên cứu, phát triển và gỡ lỗi nhanh hơn, nhưng luôn ưu tiên nắm vững nền tảng kỹ thuật, kiểm soát chất lượng mã nguồn, kiểm thử và viết tài liệu rõ ràng.
+              </p>
+            </aside>
           </div>
-          <p class="skill-note-text" data-i18n="skills.noteText">
-            Tôi ứng dụng AI để hỗ trợ nghiên cứu, phát triển và tối ưu quy trình lập trình, đồng thời chú trọng nắm vững nền tảng kỹ thuật, kiểm soát chất lượng mã nguồn, kiểm thử và tài liệu hóa phần mềm.
-          </p>
-        </aside>
+
+          <div class="about-tiles reveal reveal-delay-1">
+            <div class="about-tile">
+              <span class="about-tile-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="2" y="3" width="20" height="7" rx="2"></rect>
+                  <rect x="2" y="14" width="20" height="7" rx="2"></rect>
+                  <line x1="6" y1="6.5" x2="6.01" y2="6.5"></line>
+                  <line x1="6" y1="17.5" x2="6.01" y2="17.5"></line>
+                </svg>
+              </span>
+              <span class="about-tile-label" data-i18n="about.t1">Web &amp; REST API</span>
+            </div>
+
+            <div class="about-tile">
+              <span class="about-tile-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
+                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
+                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
+                </svg>
+              </span>
+              <span class="about-tile-label" data-i18n="about.t2">Thiết kế cơ sở dữ liệu</span>
+            </div>
+
+            <div class="about-tile">
+              <span class="about-tile-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="3" width="18" height="18" rx="2"></rect>
+                  <path d="M9 3v18M3 9h18"></path>
+                </svg>
+              </span>
+              <span class="about-tile-label" data-i18n="about.t3">Phân tích nghiệp vụ</span>
+            </div>
+
+            <div class="about-tile">
+              <span class="about-tile-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"></path>
+                  <polyline points="12 12 12 17"></polyline>
+                  <polyline points="9.5 14.5 12 12 14.5 14.5"></polyline>
+                </svg>
+              </span>
+              <span class="about-tile-label" data-i18n="about.t4">Triển khai hệ thống</span>
+            </div>
+
+            <div class="about-tile">
+              <span class="about-tile-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M9 11l3 3L22 4"></path>
+                  <path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"></path>
+                </svg>
+              </span>
+              <span class="about-tile-label" data-i18n="about.t5">Kiểm thử &amp; Tài liệu</span>
+            </div>
+
+            <div class="about-tile">
+              <span class="about-tile-icon" aria-hidden="true">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                  <rect x="3" y="11" width="18" height="10" rx="2"></rect>
+                  <circle cx="12" cy="5" r="2"></circle>
+                  <path d="M12 7v4"></path>
+                  <line x1="8" y1="16" x2="8.01" y2="16"></line>
+                  <line x1="16" y1="16" x2="16.01" y2="16"></line>
+                </svg>
+              </span>
+              <span class="about-tile-label" data-i18n="about.t6">Tích hợp AI &amp; Agent</span>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 

@@ -101,6 +101,36 @@
   border-color: rgba(143, 184, 222, 0.2);
 }
 
+[data-theme="dark"] .about-callout {
+  background: rgba(27, 138, 107, 0.14);
+  border-left-color: #4AD0A7;
+}
+
+[data-theme="dark"] .about-callout-icon {
+  color: #5EDAB4;
+}
+
+[data-theme="dark"] .about-callout-text {
+  color: #DCEFE9;
+}
+
+[data-theme="dark"] .about-tile {
+  background: var(--bg-surface);
+  border-color: var(--border-on-surface);
+}
+
+[data-theme="dark"] .about-tile:hover {
+  border-color: rgba(74, 208, 167, 0.36);
+}
+
+[data-theme="dark"] .about-tile-icon {
+  color: #5EDAB4;
+}
+
+[data-theme="dark"] .about-tile-label {
+  color: #F1F5F9;
+}
+
 [data-theme="dark"] .skill-note-badge,
 [data-theme="dark"] .skill-note-badge svg {
   color: #6CC7AC;

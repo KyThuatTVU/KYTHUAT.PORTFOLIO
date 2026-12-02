@@ -6,7 +6,7 @@
 window.PortfolioNavigation = (() => {
   const SECTION_IDS = [
     'home',
-    'skills',
+    'about',
     'education',
     'experience',
     'tech',

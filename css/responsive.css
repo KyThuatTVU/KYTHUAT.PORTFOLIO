@@ -43,6 +43,7 @@
 
   .hero-eyebrow {
     justify-content: center;
+    margin-inline: auto;
   }
 
   .hero-desc {
@@ -57,6 +58,25 @@
     justify-content: center;
   }
 
+  .section-header {
+    text-align: center;
+    margin-inline: auto;
+  }
+
+  .section-eyebrow {
+    justify-content: center;
+  }
+
+  .section-lead {
+    margin-inline: auto;
+  }
+
+  .filter-bar {
+    justify-content: center;
+    flex-wrap: wrap;
+    overflow-x: visible;
+  }
+
   .about-grid,
   .skills-layout,
   .edu-exp-grid,
@@ -64,16 +84,58 @@
     grid-template-columns: 1fr;
   }
 
+  .about-grid {
+    gap: 24px;
+  }
+
   .edu-card {
     flex-direction: column;
-    align-items: stretch;
+    align-items: center;
+    text-align: center;
     gap: 16px;
-    padding: 20px;
+    padding: 22px 20px;
+  }
+
+  .edu-card-main {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+  }
+
+  .edu-badges {
+    justify-content: center;
   }
 
   .edu-score-box {
     width: 100%;
     min-width: 0;
+    text-align: left;
+  }
+
+  .academy-top {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .academy-brand-row {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+  }
+
+  .academy-top .card-text {
+    margin-inline: auto;
+  }
+
+  .academy-pillar {
+    text-align: center;
+  }
+
+  .mobile-nav-list .nav-link {
+    text-align: center;
   }
 
   .skills-grid,
@@ -226,18 +288,51 @@
     border-radius: 14px;
   }
 
+  .about-lead {
+    font-size: 1rem;
+    margin-bottom: 14px;
+  }
+
+  .about-body {
+    font-size: 0.92rem;
+    margin-bottom: 18px;
+  }
+
+  .about-callout {
+    padding: 14px 16px;
+    gap: 10px;
+  }
+
+  .about-callout-text {
+    font-size: 0.88rem;
+  }
+
+  .about-tiles {
+    gap: 10px;
+  }
+
+  .about-tile {
+    padding: 18px 12px;
+    min-height: 104px;
+    gap: 8px;
+  }
+
+  .about-tile-label {
+    font-size: 0.84rem;
+  }
+
   .edu-card {
     padding: 18px 16px;
   }
 
   .edu-card-main {
-    align-items: flex-start;
-    gap: 12px;
+    align-items: center;
+    gap: 10px;
   }
 
   .edu-icon {
-    width: 44px;
-    height: 44px;
+    width: 46px;
+    height: 46px;
     border-radius: 12px;
   }
 
@@ -247,10 +342,32 @@
 
   .edu-score-box {
     padding: 13px 16px;
+    text-align: left;
   }
 
   .edu-score-num {
     font-size: 1.6rem;
+  }
+
+  .timeline-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+  }
+
+  .tech-card,
+  .rd-card,
+  .achievement-card {
+    align-items: center;
+    text-align: center;
+  }
+
+  .soft-skills-title {
+    text-align: center;
+  }
+
+  .soft-skill-item {
+    justify-content: flex-start;
   }
 
   .skills-grid,
