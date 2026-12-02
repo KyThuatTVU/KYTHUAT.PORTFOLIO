@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#0D2E57"/>
+  <rect x="36" y="34" width="568" height="292" rx="18" fill="#FFFFFF"/>
+  <!-- Top browser bar -->
+  <rect x="36" y="34" width="568" height="46" rx="18" fill="#14427A"/>
+  <rect x="36" y="62" width="568" height="18" fill="#14427A"/>
+  <circle cx="64" cy="57" r="6" fill="#10B981"/>
+  <circle cx="84" cy="57" r="6" fill="#93C5FD"/>
+  <circle cx="104" cy="57" r="6" fill="#FFFFFF"/>
+  <rect x="136" y="47" width="230" height="20" rx="10" fill="rgba(255,255,255,0.16)"/>
+  <!-- Sidebar -->
+  <rect x="56" y="100" width="144" height="206" rx="12" fill="#EFF6FF"/>
+  <rect x="74" y="120" width="108" height="24" rx="8" fill="#0F3564"/>
+  <rect x="74" y="158" width="90" height="10" rx="5" fill="#1E5AA8"/>
+  <rect x="74" y="182" width="104" height="10" rx="5" fill="#93C5FD"/>
+  <rect x="74" y="206" width="84" height="10" rx="5" fill="#93C5FD"/>
+  <rect x="74" y="230" width="96" height="10" rx="5" fill="#93C5FD"/>
+  <rect x="74" y="266" width="108" height="24" rx="8" fill="#10B981"/>
+  <!-- Main Content -->
+  <rect x="220" y="100" width="364" height="72" rx="12" fill="#0F3564"/>
+  <text x="244" y="132" fill="#FFFFFF" font-family="Quicksand, sans-serif" font-size="16" font-weight="700">KHOA CÔNG NGHỆ THÔNG TIN – TVU</text>
+  <text x="244" y="155" fill="#A7F3D0" font-family="Quicksand, sans-serif" font-size="12" font-weight="600">Cổng thông tin &amp; Quản lý học thuật</text>
+  <!-- Stats cards -->
+  <rect x="220" y="190" width="112" height="116" rx="12" fill="#F8FAFC" stroke="#DBEAFE" stroke-width="1.5"/>
+  <rect x="346" y="190" width="112" height="116" rx="12" fill="#F8FAFC" stroke="#DBEAFE" stroke-width="1.5"/>
+  <rect x="472" y="190" width="112" height="116" rx="12" fill="#F8FAFC" stroke="#DBEAFE" stroke-width="1.5"/>
+  <rect x="236" y="210" width="44" height="10" rx="5" fill="#10B981"/>
+  <rect x="236" y="232" width="80" height="18" rx="6" fill="#0F3564"/>
+  <rect x="236" y="264" width="66" height="8" rx="4" fill="#93C5FD"/>
+  <rect x="362" y="210" width="44" height="10" rx="5" fill="#1E5AA8"/>
+  <rect x="362" y="232" width="80" height="18" rx="6" fill="#0F3564"/>
+  <rect x="362" y="264" width="72" height="8" rx="4" fill="#93C5FD"/>
+  <rect x="488" y="210" width="44" height="10" rx="5" fill="#10B981"/>
+  <rect x="488" y="232" width="80" height="18" rx="6" fill="#0F3564"/>
+  <rect x="488" y="264" width="60" height="8" rx="4" fill="#93C5FD"/>
+</svg>

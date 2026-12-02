@@ -1,0 +1,753 @@
+<!DOCTYPE html>
+<html lang="vi" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio cá nhân của Nguyễn Huỳnh Kỹ Thuật — Software Engineer (Kỹ sư Phần mềm), tốt nghiệp Kỹ sư CNTT Đại học Trà Vinh 2026, nghiên cứu AI Agent và sáng lập AN TECH ACADEMY.">
+  <meta name="keywords" content="Nguyễn Huỳnh Kỹ Thuật, Software Engineer, Kỹ sư Phần mềm, Đại học Trà Vinh, AN TECH ACADEMY, AI Agent, Portfolio">
+  <meta name="author" content="Nguyễn Huỳnh Kỹ Thuật">
+  <meta name="theme-color" content="#FFFFFF">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Nguyễn Huỳnh Kỹ Thuật — Software Engineer Portfolio">
+  <meta property="og:description" content="Kỹ sư Công nghệ thông tin tốt nghiệp Trường Đại học Trà Vinh 2026. Thiết kế hệ thống, phát triển phần mềm và nghiên cứu AI Agent.">
+  <meta property="og:url" content="https://yourdomain.com/">
+  <meta property="og:image" content="https://yourdomain.com/assets/images/og-cover.svg">
+  <meta property="og:locale" content="vi_VN">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Nguyễn Huỳnh Kỹ Thuật — Software Engineer">
+  <meta name="twitter:description" content="Portfolio cá nhân Kỹ sư Phần mềm — Thiết kế hệ thống, phát triển ứng dụng và nghiên cứu AI Agent.">
+
+  <link rel="canonical" href="https://yourdomain.com/">
+  <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
+  <link rel="manifest" href="manifest.json">
+
+  <!-- Typography: Quicksand, Be Vietnam Pro, Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Quicksand:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <title>Nguyễn Huỳnh Kỹ Thuật | Software Engineer – Kỹ sư Phần mềm</title>
+
+  <link rel="stylesheet" href="css/main.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Nguyễn Huỳnh Kỹ Thuật",
+    "jobTitle": "Software Engineer",
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "Trường Đại học Trà Vinh"
+    },
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Vĩnh Long",
+      "addressCountry": "VN"
+    },
+    "sameAs": [
+      "https://github.com/KyThuatTVU"
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Chuyển đến nội dung chính</a>
+
+  <!-- Loading Overlay -->
+  <div class="page-loader" id="pageLoader" role="status" aria-live="polite">
+    <div class="loader-spinner" aria-hidden="true"></div>
+    <span class="loader-text">Loading...</span>
+  </div>
+
+  <!-- Reading Progress Bar -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#home" class="brand-link" aria-label="Nguyễn Huỳnh Kỹ Thuật — Trang chủ">
+        <span class="brand-mark" aria-hidden="true">KT</span>
+        <span class="brand-text">
+          <span class="brand-text-name">Nguyễn Huỳnh Kỹ Thuật</span>
+          <span class="brand-text-sub" data-i18n="brand.roleShort">Software Engineer</span>
+        </span>
+      </a>
+
+      <nav class="primary-nav" aria-label="Điều hướng chính">
+        <a href="#home" class="nav-link active" data-section="home" data-i18n="nav.home">Trang chủ</a>
+        <a href="#skills" class="nav-link" data-section="skills" data-i18n="nav.skills">Kỹ năng</a>
+        <a href="#education" class="nav-link" data-section="education" data-i18n="nav.eduExp">Học vấn &amp; Kinh nghiệm</a>
+        <a href="#career" class="nav-link" data-section="career" data-i18n="nav.career">Định hướng</a>
+        <a href="#projects" class="nav-link" data-section="projects" data-i18n="nav.projects">Dự án</a>
+        <a href="#research" class="nav-link" data-section="research" data-i18n="nav.research">R&amp;D</a>
+        <a href="#achievements" class="nav-link" data-section="achievements" data-i18n="nav.achievements">Thành tích</a>
+        <a href="#academy" class="nav-link" data-section="academy" data-i18n="nav.academy">Academy</a>
+        <a href="#contact" class="nav-link" data-section="contact" data-i18n="nav.contact">Liên hệ</a>
+      </nav>
+
+      <div class="header-controls">
+        <button type="button" class="control-btn" id="langToggle" aria-label="Chuyển đổi ngôn ngữ Việt / Anh">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="10"></circle>
+            <path d="M2 12h20M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"></path>
+          </svg>
+          <span id="langLabel">VI</span>
+        </button>
+
+        <button type="button" class="control-btn" id="themeToggle" aria-label="Chuyển đổi chế độ Sáng / Tối">
+          <svg id="themeIcon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+          <span id="themeLabel" data-i18n="controls.dark">Tối</span>
+        </button>
+
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuToggle" aria-label="Mở menu điều hướng" aria-expanded="false" aria-controls="mobileNavDrawer">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Quick-Jump Horizontal Pill Bar (1-Thumb Fast Navigation) -->
+  <nav class="mobile-quick-nav" aria-label="Chuyển nhanh chuyên mục trên di động">
+    <div class="mobile-quick-track" id="mobileQuickTrack">
+      <a href="#home" class="mobile-pill active" data-section="home" data-i18n="nav.home">Trang chủ</a>
+      <a href="#skills" class="mobile-pill" data-section="skills" data-i18n="nav.skills">Kỹ năng</a>
+      <a href="#education" class="mobile-pill" data-section="education" data-i18n="nav.education">Học vấn</a>
+      <a href="#experience" class="mobile-pill" data-section="experience" data-i18n="nav.experience">Kinh nghiệm</a>
+      <a href="#career" class="mobile-pill" data-section="career" data-i18n="nav.career">Định hướng</a>
+      <a href="#projects" class="mobile-pill" data-section="projects" data-i18n="nav.projects">Dự án</a>
+      <a href="#research" class="mobile-pill" data-section="research" data-i18n="nav.research">R&amp;D</a>
+      <a href="#achievements" class="mobile-pill" data-section="achievements" data-i18n="nav.achievements">Thành tích</a>
+      <a href="#academy" class="mobile-pill" data-section="academy" data-i18n="nav.academy">Academy</a>
+      <a href="#contact" class="mobile-pill" data-section="contact" data-i18n="nav.contact">Liên hệ</a>
+    </div>
+  </nav>
+
+  <!-- Mobile Drawer -->
+  <nav class="mobile-nav-drawer" id="mobileNavDrawer" aria-label="Menu đầy đủ trên di động">
+    <div class="mobile-nav-list">
+      <a href="#home" class="nav-link active" data-section="home" data-i18n="nav.home">Trang chủ</a>
+      <a href="#skills" class="nav-link" data-section="skills" data-i18n="nav.skills">Kỹ năng</a>
+      <a href="#education" class="nav-link" data-section="education" data-i18n="nav.education">Học vấn</a>
+      <a href="#experience" class="nav-link" data-section="experience" data-i18n="nav.experience">Kinh nghiệm</a>
+      <a href="#career" class="nav-link" data-section="career" data-i18n="nav.career">Định hướng</a>
+      <a href="#projects" class="nav-link" data-section="projects" data-i18n="nav.projects">Dự án</a>
+      <a href="#research" class="nav-link" data-section="research" data-i18n="nav.research">R&amp;D</a>
+      <a href="#achievements" class="nav-link" data-section="achievements" data-i18n="nav.achievements">Thành tích</a>
+      <a href="#academy" class="nav-link" data-section="academy" data-i18n="nav.academy">AN TECH ACADEMY</a>
+      <a href="#contact" class="nav-link" data-section="contact" data-i18n="nav.contact">Liên hệ</a>
+    </div>
+  </nav>
+
+  <main id="main-content">
+    <!-- ================================================================
+         01. HOME — HÌNH ĐẠI DIỆN Ở ĐẦU TRANG + THÔNG TIN CHÍNH
+         ================================================================ -->
+    <section class="hero-section" id="home" aria-labelledby="heroHeading">
+      <div class="container">
+        <div class="hero-card reveal is-visible">
+          <!-- Ảnh đại diện luôn hiển thị đầu tiên ở đầu trang -->
+          <div class="hero-portrait-wrap">
+            <div class="portrait-frame">
+              <img
+                src="assets/images/profile/image.png"
+                alt="Ảnh chân dung Nguyễn Huỳnh Kỹ Thuật — Software Engineer"
+                width="360"
+                height="380"
+                decoding="async"
+                fetchpriority="high"
+              >
+            </div>
+          </div>
+
+          <div class="hero-content">
+            <h1 class="hero-name" id="heroHeading">NGUYỄN HUỲNH KỸ THUẬT</h1>
+            <p class="hero-subtitle" data-i18n="hero.role">SOFTWARE ENGINEER – KỸ SƯ PHẦN MỀM</p>
+
+            <p class="hero-desc" data-i18n="hero.desc1">
+              Kỹ sư Công nghệ thông tin tốt nghiệp Trường Đại học Trà Vinh năm 2026. Tập trung vào phân tích yêu cầu, thiết kế hệ thống, phát triển phần mềm, nghiên cứu AI và tự động hóa quy trình ứng dụng thực tế.
+            </p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <rect x="3" y="3" width="7" height="7" rx="1"></rect>
+                  <rect x="14" y="3" width="7" height="7" rx="1"></rect>
+                  <rect x="3" y="14" width="7" height="7" rx="1"></rect>
+                  <rect x="14" y="14" width="7" height="7" rx="1"></rect>
+                </svg>
+                <span data-i18n="hero.ctaProjects">Xem dự án</span>
+              </a>
+
+              <button type="button" class="btn btn-primary" id="downloadCvBtn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path>
+                  <polyline points="7 10 12 15 17 10"></polyline>
+                  <line x1="12" y1="15" x2="12" y2="3"></line>
+                </svg>
+                <span data-i18n="hero.ctaCv">Tải CV</span>
+              </button>
+
+              <a href="https://github.com/KyThuatTVU" target="_blank" rel="noopener noreferrer" class="btn btn-outline-blue">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.35 1.12 2.92.85.09-.66.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.27 10.27 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"/>
+                </svg>
+                <span>GitHub</span>
+              </a>
+
+              <a href="#contact" class="btn btn-outline-blue" data-i18n="hero.ctaContact">Liên hệ</a>
+            </div>
+
+            <div class="hero-meta">
+              <div class="hero-meta-item">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                  <circle cx="12" cy="10" r="3"></circle>
+                </svg>
+                <span data-i18n="hero.location">Vĩnh Long, Việt Nam</span>
+              </div>
+              <div class="hero-meta-item">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M22 10v6M2 10l10-5 10 5-10 5z"></path>
+                  <path d="M6 12v5c3 3 9 3 12 0v-5"></path>
+                </svg>
+                <span data-i18n="hero.university">Đại học Trà Vinh</span>
+              </div>
+              <div class="hero-meta-item">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true">
+                  <path d="M12 2L2 7l10 5 10-5-10-5z"></path>
+                  <path d="M2 17l10 5 10-5"></path>
+                </svg>
+                <span>AN TECH ACADEMY</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         02. TECHNICAL SKILLS — NĂNG LỰC KỸ THUẬT (GIỚI THIỆU CHUYÊN MÔN)
+         ================================================================ -->
+    <section class="section section-alt" id="skills" aria-labelledby="skillsHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow"><span class="section-eyebrow-dot"></span><span data-i18n="skills.eyebrow">02 • Năng lực kỹ thuật</span></span>
+          <h2 class="section-title" id="skillsHeading" data-i18n="skills.title">Kỹ năng chuyên môn</h2>
+        </div>
+
+        <div class="skills-grid">
+          <article class="card reveal">
+            <div class="skill-card-head">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="16 18 22 12 16 6"></polyline><polyline points="8 6 2 12 8 18"></polyline></svg>
+              </div>
+              <h3 class="card-title" style="margin-bottom:0;" data-i18n="skills.s1Title">01. Phát triển phần mềm</h3>
+            </div>
+            <p class="card-text" data-i18n="skills.s1Desc">
+              Có khả năng phân tích, thiết kế và phát triển giao diện người dùng, xử lý Backend, xây dựng API và phát triển các ứng dụng web.
+            </p>
+          </article>
+
+          <article class="card reveal reveal-delay-1">
+            <div class="skill-card-head">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="2"></rect><path d="M9 3v18M3 9h18"></path></svg>
+              </div>
+              <h3 class="card-title" style="margin-bottom:0;" data-i18n="skills.s2Title">02. Phân tích và thiết kế nghiệp vụ</h3>
+            </div>
+            <p class="card-text" data-i18n="skills.s2Desc">
+              Có kỹ năng khảo sát yêu cầu, phân tích quy trình nghiệp vụ, xây dựng mô hình hoạt động, xác định chức năng và thiết kế giải pháp phù hợp với nhu cầu thực tế.
+            </p>
+          </article>
+
+          <article class="card reveal reveal-delay-2">
+            <div class="skill-card-head">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"></path><path d="M4 14a4 4 0 0 1 4-4h8a4 4 0 0 1 4 4v4a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-4z"></path></svg>
+              </div>
+              <h3 class="card-title" style="margin-bottom:0;" data-i18n="skills.s3Title">03. Trí tuệ nhân tạo</h3>
+            </div>
+            <p class="card-text" data-i18n="skills.s3Desc">
+              Có khả năng nghiên cứu, phát triển và tích hợp AI Agent, Chatbot AI, RAG và các thuật toán gợi ý vào hệ thống phần mềm.
+            </p>
+          </article>
+
+          <article class="card reveal">
+            <div class="skill-card-head">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06A1.65 1.65 0 0 0 4.68 15a1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.68a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06A1.65 1.65 0 0 0 19.4 9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+              </div>
+              <h3 class="card-title" style="margin-bottom:0;" data-i18n="skills.s4Title">04. Ứng dụng AI Agent trong lập trình</h3>
+            </div>
+            <p class="card-text" data-i18n="skills.s4Desc">
+              Có khả năng ứng dụng AI Agent vào quy trình phát triển phần mềm, hỗ trợ phân tích yêu cầu, thiết kế hệ thống, viết mã nguồn, phát hiện lỗi, kiểm thử và tối ưu hóa quy trình lập trình.
+            </p>
+          </article>
+
+          <article class="card reveal reveal-delay-1">
+            <div class="skill-card-head">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><polyline points="9 15 11 17 15 13"></polyline></svg>
+              </div>
+              <h3 class="card-title" style="margin-bottom:0;" data-i18n="skills.s5Title">05. Kỹ thuật phần mềm và kiểm thử</h3>
+            </div>
+            <p class="card-text" data-i18n="skills.s5Desc">
+              Có kỹ năng mô hình hóa hệ thống, thiết kế phần mềm, kiểm thử và đảm bảo chất lượng sản phẩm.
+            </p>
+          </article>
+
+          <article class="card reveal reveal-delay-2">
+            <div class="skill-card-head">
+              <div class="icon-box" aria-hidden="true">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76z"></path></svg>
+              </div>
+              <h3 class="card-title" style="margin-bottom:0;" data-i18n="skills.s6Title">06. Công cụ phát triển và triển khai</h3>
+            </div>
+            <p class="card-text" data-i18n="skills.s6Desc">
+              Sử dụng Git, GitHub, Visual Studio Code, Postman và các công cụ hỗ trợ kiểm thử API, triển khai ứng dụng web.
+            </p>
+          </article>
+        </div>
+
+        <aside class="skill-note reveal" aria-label="Ghi chú đặc biệt về ứng dụng AI và nền tảng kỹ thuật">
+          <div class="skill-note-badge">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true">
+              <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+            </svg>
+            <span data-i18n="skills.noteLabel">Điểm đặc biệt</span>
+          </div>
+          <p class="skill-note-text" data-i18n="skills.noteText">
+            Tôi ứng dụng AI để hỗ trợ nghiên cứu, phát triển và tối ưu quy trình lập trình, đồng thời chú trọng nắm vững nền tảng kỹ thuật, kiểm soát chất lượng mã nguồn, kiểm thử và tài liệu hóa phần mềm.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         03. EDUCATION & EXPERIENCE — HỌC VẤN & KINH NGHIỆM THỰC TẾ
+         ================================================================ -->
+    <section class="section" id="education" aria-labelledby="eduExpHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow"><span class="section-eyebrow-dot"></span><span data-i18n="eduExp.eyebrow">03 • Học vấn &amp; Kinh nghiệm</span></span>
+          <h2 class="section-title" id="eduExpHeading" data-i18n="eduExp.title">Học vấn &amp; Kinh nghiệm thực tế</h2>
+        </div>
+
+        <div class="edu-exp-grid">
+          <!-- EDUCATION -->
+          <article class="card reveal">
+            <div style="display:flex; align-items:center; justify-content:space-between; gap:10px; margin-bottom:10px; flex-wrap:wrap;">
+              <span class="badge badge-solid-blue" data-i18n="edu.badge">Học vấn</span>
+              <span class="badge badge-blue">2022 – 2026</span>
+            </div>
+            <h3 class="card-title" data-i18n="edu.school">Đại học Trà Vinh</h3>
+            <p class="timeline-org" data-i18n="edu.degree">Kỹ sư Công nghệ thông tin</p>
+
+            <div class="edu-score-box">
+              <div>
+                <div style="font-size:0.78rem; font-weight:700; color:var(--blue-800); text-transform:uppercase;" data-i18n="edu.thesisLabel">Đồ án tốt nghiệp</div>
+                <div style="font-size:0.84rem; color:var(--text-on-surface-muted);" data-i18n="edu.thesisNote">Đánh giá xuất sắc</div>
+              </div>
+              <div class="edu-score-num">9.8/10</div>
+            </div>
+          </article>
+
+          <!-- EXPERIENCE -->
+          <div class="timeline" id="experience">
+            <article class="card timeline-card current reveal reveal-delay-1">
+              <div class="timeline-head">
+                <div>
+                  <h3 class="card-title" style="margin-bottom:2px;" data-i18n="exp.job1Title">Nhân viên Nhân sự &amp; CNTT (HR/IT)</h3>
+                  <p class="timeline-org">Trung tâm Phát triển & Giáo dục HappyKidsCK</p>
+                </div>
+                <span class="badge badge-solid-blue" data-i18n="exp.job1Time">09/2026 – Hiện tại</span>
+              </div>
+              <ul class="bullet-list">
+                <li data-i18n="exp.job1b1">Vận hành CNTT, quản lý dữ liệu nhân sự &amp; học viên.</li>
+                <li data-i18n="exp.job1b2">Phát triển phần mềm nghiệp vụ và số hóa quy trình vận hành.</li>
+              </ul>
+            </article>
+
+            <article class="card timeline-card reveal reveal-delay-2">
+              <div class="timeline-head">
+                <div>
+                  <h3 class="card-title" style="margin-bottom:2px;" data-i18n="exp.job2Title">Dự án phần mềm cá nhân &amp; thực tế</h3>
+                  <p class="timeline-org" data-i18n="exp.job2Org">Hợp đồng dịch vụ</p>
+                </div>
+                <span class="badge badge-blue" data-i18n="exp.job2Time">10/2024 – Hiện tại</span>
+              </div>
+              <ul class="bullet-list">
+                <li data-i18n="exp.job2b1">Thiết kế và triển khai website quản lý, Chatbot AI và hệ thống gợi ý sản phẩm.</li>
+                <li data-i18n="exp.job2b2">Nghiên cứu giải pháp tự động hóa nội dung và quy trình bằng AI Agent.</li>
+              </ul>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         04. CAREER DIRECTION — ĐỊNH HƯỚNG NGHỀ NGHIỆP
+         ================================================================ -->
+    <section class="section section-alt" id="career" aria-labelledby="careerHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow"><span class="section-eyebrow-dot"></span><span data-i18n="career.eyebrow">04 • Định hướng</span></span>
+          <h2 class="section-title" id="careerHeading" data-i18n="career.title">Định hướng nghề nghiệp</h2>
+        </div>
+
+        <div class="career-grid">
+          <article class="card career-card reveal">
+            <span class="career-num">01</span>
+            <h3>Software Engineering</h3>
+            <p class="card-text" data-i18n="career.c1">Phát triển phần mềm chuẩn quy trình, dễ bảo trì.</p>
+          </article>
+          <article class="card career-card reveal reveal-delay-1">
+            <span class="career-num">02</span>
+            <h3>System Design</h3>
+            <p class="card-text" data-i18n="career.c2">Thiết kế kiến trúc hệ thống tin cậy và tối ưu.</p>
+          </article>
+          <article class="card career-card reveal reveal-delay-1">
+            <span class="career-num">03</span>
+            <h3>Artificial Intelligence</h3>
+            <p class="card-text" data-i18n="career.c3">Ứng dụng AI Agent, Chatbot vào sản phẩm thực tế.</p>
+          </article>
+          <article class="card career-card reveal reveal-delay-2">
+            <span class="career-num">04</span>
+            <h3>Backend Engineering</h3>
+            <p class="card-text" data-i18n="career.c4">Xây dựng API an toàn và xử lý dữ liệu ổn định.</p>
+          </article>
+          <article class="card career-card reveal reveal-delay-2">
+            <span class="career-num">05</span>
+            <h3>Web Application Development</h3>
+            <p class="card-text" data-i18n="career.c5">Phát triển ứng dụng web mượt mà trên mọi thiết bị.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         06. PROJECTS — DỰ ÁN TIÊU BIỂU
+         ================================================================ -->
+    <section class="section" id="projects" aria-labelledby="projectsHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow"><span class="section-eyebrow-dot"></span><span data-i18n="projects.eyebrow">05 • Dự án</span></span>
+          <h2 class="section-title" id="projectsHeading" data-i18n="projects.title">Dự án phần mềm &amp; Hệ thống AI</h2>
+          <p class="section-lead" data-i18n="projects.lead">Chọn danh mục hoặc chạm vào từng dự án để xem chi tiết.</p>
+        </div>
+
+        <div class="filter-bar reveal" role="tablist" aria-label="Lọc danh mục dự án">
+          <button type="button" class="filter-btn active" data-filter="all" role="tab" aria-selected="true" data-i18n="projects.filterAll">Tất cả (7)</button>
+          <button type="button" class="filter-btn" data-filter="ai" role="tab" aria-selected="false" data-i18n="projects.filterAi">AI &amp; Chatbot</button>
+          <button type="button" class="filter-btn" data-filter="management" role="tab" aria-selected="false" data-i18n="projects.filterMgmt">Quản lý</button>
+          <button type="button" class="filter-btn" data-filter="web" role="tab" aria-selected="false" data-i18n="projects.filterWeb">Web</button>
+        </div>
+
+        <div class="projects-grid" id="projectsGrid" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         07. RESEARCH & DEVELOPMENT
+         ================================================================ -->
+    <section class="section section-alt" id="research" aria-labelledby="researchHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow"><span class="section-eyebrow-dot"></span><span data-i18n="research.eyebrow">06 • Research &amp; Development</span></span>
+          <h2 class="section-title" id="researchHeading" data-i18n="research.title">Nghiên cứu AI Agent &amp; Tự động hóa</h2>
+        </div>
+
+        <div class="grid-3">
+          <article class="card rd-card reveal">
+            <span class="rd-index">R&amp;D 01</span>
+            <h3 class="card-title" data-i18n="research.r1Title">Hệ thống xây dựng bài giảng IT bằng AI Agent</h3>
+            <p class="card-text" data-i18n="research.r1Desc">Tự động hóa phân tích đề cương, soạn nội dung chuyên môn và ví dụ mã nguồn cho môn học CNTT.</p>
+          </article>
+
+          <article class="card rd-card reveal reveal-delay-1">
+            <span class="rd-index">R&amp;D 02</span>
+            <h3 class="card-title" data-i18n="research.r2Title">Hệ thống thiết kế PowerPoint bằng AI Agent</h3>
+            <p class="card-text" data-i18n="research.r2Desc">Chuyển đổi giáo án và tài liệu kỹ thuật thành bộ slide trực quan, bố cục nhất quán.</p>
+          </article>
+
+          <article class="card rd-card reveal reveal-delay-2">
+            <span class="rd-index">R&amp;D 03</span>
+            <h3 class="card-title" data-i18n="research.r3Title">Phần mềm chấm công tự động</h3>
+            <p class="card-text" data-i18n="research.r3Desc">Tự động ghi nhận thời gian làm việc, tổng hợp dữ liệu công và xuất báo cáo nhân sự.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         08. ACHIEVEMENTS — THÀNH TÍCH
+         ================================================================ -->
+    <section class="section" id="achievements" aria-labelledby="achievementsHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow"><span class="section-eyebrow-dot"></span><span data-i18n="achievements.eyebrow">07 • Thành tích</span></span>
+          <h2 class="section-title" id="achievementsHeading" data-i18n="achievements.title">Thành tích &amp; Ghi nhận</h2>
+        </div>
+
+        <div class="grid-4">
+          <article class="card achievement-card featured reveal">
+            <span class="badge badge-solid-blue" style="width:fit-content;">9.8 / 10</span>
+            <h3 class="card-title" data-i18n="achievements.a1Title">Đồ án tốt nghiệp 9.8/10</h3>
+            <p class="card-text" data-i18n="achievements.a1Desc">Kết quả bảo vệ đồ án tốt nghiệp xuất sắc ngành CNTT — Đại học Trà Vinh.</p>
+          </article>
+
+          <article class="card achievement-card reveal reveal-delay-1">
+            <span class="badge badge-blue" style="width:fit-content;" data-i18n="achievements.a2Tag">Giải thưởng TVU</span>
+            <h3 class="card-title" data-i18n="achievements.a2Title">Giải Khuyến khích Thiết kế Poster Văn hóa đọc TVU</h3>
+            <p class="card-text" data-i18n="achievements.a2Desc">Ghi nhận năng lực thiết kế trực quan và truyền tải thông điệp sáng tạo.</p>
+          </article>
+
+          <article class="card achievement-card reveal reveal-delay-2">
+            <span class="badge badge-blue" style="width:fit-content;" data-i18n="achievements.a3Tag">Chứng nhận</span>
+            <h3 class="card-title" data-i18n="achievements.a3Title">Chứng nhận Tập huấn Tư duy sáng tạo</h3>
+            <p class="card-text" data-i18n="achievements.a3Desc">Ứng dụng tư duy thiết kế và giải quyết vấn đề sáng tạo trong kỹ thuật.</p>
+          </article>
+
+          <article class="card achievement-card reveal reveal-delay-3">
+            <span class="badge badge-blue" style="width:fit-content;" data-i18n="achievements.a4Tag">Lãnh đạo</span>
+            <h3 class="card-title" data-i18n="achievements.a4Title">Bí thư Chi đoàn DA22TTC – 3 nhiệm kỳ</h3>
+            <p class="card-text" data-i18n="achievements.a4Desc">Điều phối hoạt động tập thể và kết nối sinh viên xuyên suốt 3 nhiệm kỳ.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         09. AN TECH ACADEMY
+         ================================================================ -->
+    <section class="section section-alt" id="academy" aria-labelledby="academyHeading">
+      <div class="container">
+        <div class="academy-wrapper reveal">
+          <div class="academy-top">
+            <div>
+              <span class="badge badge-solid-blue" style="margin-bottom:8px;" data-i18n="academy.eyebrow">08 • Thương hiệu chuyên môn</span>
+              <h2 class="section-title" id="academyHeading" style="margin-bottom:2px;">AN TECH ACADEMY</h2>
+              <p class="academy-slogan" data-i18n="academy.slogan">“Học lập trình cùng An.”</p>
+            </div>
+            <p class="card-text" style="max-width:420px;" data-i18n="academy.lead">
+              Chia sẻ tri thức lập trình, biên soạn học liệu hệ thống và ứng dụng AI Agent trong giáo dục công nghệ.
+            </p>
+          </div>
+
+          <div class="grid-4">
+            <article class="academy-pillar">
+              <h3 data-i18n="academy.p1Title">Biên soạn giáo trình</h3>
+              <p data-i18n="academy.p1Desc">Hệ thống hóa kiến thức lập trình theo lộ trình chuẩn kỹ thuật.</p>
+            </article>
+            <article class="academy-pillar">
+              <h3 data-i18n="academy.p2Title">Bài giảng lập trình</h3>
+              <p data-i18n="academy.p2Desc">Nội dung trực quan kèm ví dụ thực hành dễ áp dụng.</p>
+            </article>
+            <article class="academy-pillar">
+              <h3 data-i18n="academy.p3Title">Video giáo dục công nghệ</h3>
+              <p data-i18n="academy.p3Desc">Sản xuất video hướng dẫn ngắn gọn, thực tế cho người học.</p>
+            </article>
+            <article class="academy-pillar">
+              <h3 data-i18n="academy.p4Title">AI Agent trong giáo dục</h3>
+              <p data-i18n="academy.p4Desc">Nghiên cứu ứng dụng AI Agent hỗ trợ soạn bài và trình chiếu.</p>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================================================================
+         10. CONTACT — LIÊN HỆ
+         ================================================================ -->
+    <section class="section" id="contact" aria-labelledby="contactHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow"><span class="section-eyebrow-dot"></span><span data-i18n="contact.eyebrow">09 • Liên hệ</span></span>
+          <h2 class="section-title" id="contactHeading" data-i18n="contact.title">Kết nối &amp; Hợp tác</h2>
+        </div>
+
+        <div class="contact-grid">
+          <aside class="card reveal">
+            <h3 class="card-title" data-i18n="contact.infoTitle">Kênh liên hệ</h3>
+            <div class="contact-channels">
+              <div class="channel-row">
+                <div class="icon-box" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C6.48 2 2 6.58 2 12.26c0 4.53 2.87 8.37 6.84 9.73.5.09.68-.22.68-.49 0-.24-.01-.88-.01-1.73-2.78.62-3.37-1.37-3.37-1.37-.45-1.18-1.11-1.49-1.11-1.49-.91-.64.07-.63.07-.63 1 .07 1.53 1.06 1.53 1.06.9 1.57 2.35 1.12 2.92.85.09-.66.35-1.12.63-1.38-2.22-.26-4.56-1.14-4.56-5.08 0-1.12.39-2.04 1.03-2.76-.1-.26-.45-1.3.1-2.71 0 0 .84-.28 2.75 1.05A9.38 9.38 0 0 1 12 6.84c.85 0 1.71.12 2.51.35 1.91-1.33 2.75-1.05 2.75-1.05.55 1.41.2 2.45.1 2.71.64.72 1.03 1.64 1.03 2.76 0 3.95-2.34 4.82-4.57 5.07.36.32.68.94.68 1.9 0 1.37-.01 2.48-.01 2.82 0 .27.18.59.69.49A10.27 10.27 0 0 0 22 12.26C22 6.58 17.52 2 12 2z"/></svg>
+                </div>
+                <div>
+                  <div class="channel-label">GitHub</div>
+                  <a href="https://github.com/KyThuatTVU" target="_blank" rel="noopener noreferrer" class="channel-value" style="color:var(--blue-700);">KyThuatTVU &nearr;</a>
+                </div>
+              </div>
+
+              <div class="channel-row">
+                <div class="icon-box" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                </div>
+                <div>
+                  <div class="channel-label">Email</div>
+                  <div class="channel-value" id="contactEmailDisplay" data-i18n="contact.pending">Chờ cập nhật</div>
+                </div>
+              </div>
+
+              <div class="channel-row">
+                <div class="icon-box" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path></svg>
+                </div>
+                <div>
+                  <div class="channel-label">TikTok</div>
+                  <div class="channel-value" id="contactTiktokDisplay" data-i18n="contact.pending">Chờ cập nhật</div>
+                </div>
+              </div>
+
+              <div class="channel-row">
+                <div class="icon-box" aria-hidden="true">
+                  <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                </div>
+                <div>
+                  <div class="channel-label" data-i18n="contact.locLabel">Địa điểm</div>
+                  <div class="channel-value" data-i18n="hero.location">Vĩnh Long, Việt Nam</div>
+                </div>
+              </div>
+            </div>
+
+            <div style="display:flex; flex-wrap:wrap; gap:8px; margin-top:16px;">
+              <button type="button" class="btn btn-primary btn-sm" id="emailActionBtn">
+                <span data-i18n="contact.emailBtn">Liên hệ qua Email</span>
+              </button>
+              <a href="https://github.com/KyThuatTVU" target="_blank" rel="noopener noreferrer" class="btn btn-outline-blue btn-sm" data-i18n="contact.githubBtn">Mở GitHub</a>
+            </div>
+          </aside>
+
+          <form class="card reveal reveal-delay-1" id="contactForm" novalidate>
+            <h3 class="card-title" data-i18n="contact.formTitle">Gửi lời nhắn</h3>
+
+            <div class="form-group">
+              <label class="form-label" for="senderName" data-i18n="contact.fName">Họ tên / Doanh nghiệp *</label>
+              <input class="form-control" type="text" id="senderName" name="senderName" required autocomplete="name" placeholder="Nhập họ tên...">
+              <div class="form-error" id="errName" aria-live="polite"></div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="senderEmail" data-i18n="contact.fEmail">Email phản hồi *</label>
+              <input class="form-control" type="email" id="senderEmail" name="senderEmail" required autocomplete="email" placeholder="example@company.com">
+              <div class="form-error" id="errEmail" aria-live="polite"></div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="senderSubject" data-i18n="contact.fSubject">Chủ đề *</label>
+              <input class="form-control" type="text" id="senderSubject" name="senderSubject" required placeholder="Tuyển dụng / Hợp tác dự án...">
+              <div class="form-error" id="errSubject" aria-live="polite"></div>
+            </div>
+
+            <div class="form-group">
+              <label class="form-label" for="senderMessage" data-i18n="contact.fMessage">Nội dung *</label>
+              <textarea class="form-control" id="senderMessage" name="senderMessage" rows="3" required placeholder="Nhập nội dung trao đổi..."></textarea>
+              <div class="form-error" id="errMessage" aria-live="polite"></div>
+            </div>
+
+            <button type="submit" class="btn btn-primary" style="width:100%;" data-i18n="contact.fSubmit">Gửi thông điệp</button>
+            <div class="form-status" id="formStatus" role="status" aria-live="polite"></div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="#home" class="brand-link" style="margin-bottom:10px;">
+            <span class="brand-mark" style="background:var(--white); color:var(--blue-900);" aria-hidden="true">KT</span>
+            <span class="brand-text">
+              <span class="brand-text-name" style="color:var(--white);">Nguyễn Huỳnh Kỹ Thuật</span>
+              <span class="brand-text-sub" style="color:#BFDBFE;">Software Engineer</span>
+            </span>
+          </a>
+          <p style="font-size:0.85rem; color:#CFE2F8; max-width:340px;" data-i18n="footer.desc">
+            Kỹ sư CNTT Đại học Trà Vinh (2026) • AN TECH ACADEMY — Học lập trình cùng An.
+          </p>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.quickLinks">Điều hướng</h3>
+          <div class="footer-links">
+            <a href="#skills" data-i18n="nav.skills">Kỹ năng</a>
+            <a href="#education" data-i18n="nav.education">Học vấn</a>
+            <a href="#experience" data-i18n="nav.experience">Kinh nghiệm</a>
+            <a href="#career" data-i18n="nav.career">Định hướng</a>
+            <a href="#projects" data-i18n="nav.projects">Dự án</a>
+          </div>
+        </div>
+
+        <div>
+          <h3 class="footer-heading" data-i18n="footer.moreLinks">Khác</h3>
+          <div class="footer-links">
+            <a href="#research" data-i18n="nav.research">R&amp;D</a>
+            <a href="#achievements" data-i18n="nav.achievements">Thành tích</a>
+            <a href="#academy">AN TECH ACADEMY</a>
+            <a href="#contact" data-i18n="nav.contact">Liên hệ</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span>&copy; <span id="currentYear">2026</span> Nguyễn Huỳnh Kỹ Thuật.</span>
+        <span>AN TECH ACADEMY — <span data-i18n="footer.slogan">Học lập trình cùng An.</span></span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Project Detail Modal -->
+  <div class="modal-backdrop" id="projectModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <span class="badge badge-solid-blue" id="modalCategory" style="margin-bottom:6px;"></span>
+          <h3 class="card-title" id="modalTitle" style="margin-bottom:0;"></h3>
+        </div>
+        <button type="button" class="modal-close" id="modalCloseBtn" aria-label="Đóng chi tiết dự án">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <!-- Back to Top -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Quay lại đầu trang">
+    <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true">
+      <polyline points="18 15 12 9 6 15"></polyline>
+    </svg>
+  </button>
+
+  <!-- Toast -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- Scripts -->
+  <script src="config/site-config.js" defer></script>
+  <script src="js/utilities.js" defer></script>
+  <script src="js/language.js" defer></script>
+  <script src="js/theme.js" defer></script>
+  <script src="js/projects.js" defer></script>
+  <script src="js/navigation.js" defer></script>
+  <script src="js/animations.js" defer></script>
+  <script src="js/contact.js" defer></script>
+  <script src="js/main.js" defer></script>
+</body>
+</html>

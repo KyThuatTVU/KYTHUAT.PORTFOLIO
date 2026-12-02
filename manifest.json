@@ -1,0 +1,18 @@
+{
+  "name": "Nguyễn Huỳnh Kỹ Thuật — Software Engineer Portfolio",
+  "short_name": "Kỹ Thuật Portfolio",
+  "description": "Portfolio cá nhân của Nguyễn Huỳnh Kỹ Thuật — Software Engineer, Kỹ sư Công nghệ thông tin tốt nghiệp Đại học Trà Vinh 2026, nhà sáng lập AN TECH ACADEMY.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#164B8A",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "assets/icons/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

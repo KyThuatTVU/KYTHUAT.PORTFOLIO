@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#0F3564"/>
+  <rect x="38" y="32" width="564" height="296" rx="18" fill="#FFFFFF"/>
+  <!-- Header -->
+  <rect x="62" y="54" width="240" height="16" rx="8" fill="#0F3564"/>
+  <rect x="448" y="48" width="130" height="28" rx="14" fill="#164B8A"/>
+  <text x="513" y="66" text-anchor="middle" fill="#FFFFFF" font-family="Quicksand, sans-serif" font-size="11" font-weight="700">ĐIỂM DANH</text>
+  <!-- Left Calendar / Session Card -->
+  <rect x="62" y="96" width="188" height="206" rx="14" fill="#EFF6FF" stroke="#DBEAFE"/>
+  <rect x="80" y="114" width="152" height="28" rx="8" fill="#164B8A"/>
+  <text x="156" y="132" text-anchor="middle" fill="#FFFFFF" font-family="Quicksand, sans-serif" font-size="11.5" font-weight="700">CA HỌC HÔM NAY</text>
+  <rect x="80" y="158" width="152" height="58" rx="10" fill="#FFFFFF"/>
+  <text x="156" y="185" text-anchor="middle" fill="#0F3564" font-family="Quicksand, sans-serif" font-size="22" font-weight="800">98%</text>
+  <text x="156" y="204" text-anchor="middle" fill="#059669" font-family="Quicksand, sans-serif" font-size="11" font-weight="700">Chuyên cần đúng giờ</text>
+  <rect x="80" y="232" width="152" height="50" rx="10" fill="#10B981"/>
+  <text x="156" y="261" text-anchor="middle" fill="#FFFFFF" font-family="Quicksand, sans-serif" font-size="12" font-weight="700">XÁC NHẬN ĐIỂM DANH</text>
+  <!-- Right Check-in Checklist -->
+  <g transform="translate(272, 96)">
+    <rect width="306" height="44" rx="10" fill="#F8FBFF" stroke="#DBEAFE"/>
+    <rect x="14" y="12" width="20" height="20" rx="6" fill="#10B981"/>
+    <path d="M19 22l3.5 3.5 6.5-7" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="46" y="16" width="144" height="11" rx="5.5" fill="#0F3564"/>
+    <rect x="224" y="13" width="68" height="18" rx="9" fill="#D1FAE5"/>
+  </g>
+  <g transform="translate(272, 150)">
+    <rect width="306" height="44" rx="10" fill="#F8FBFF" stroke="#DBEAFE"/>
+    <rect x="14" y="12" width="20" height="20" rx="6" fill="#10B981"/>
+    <path d="M19 22l3.5 3.5 6.5-7" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="46" y="16" width="160" height="11" rx="5.5" fill="#0F3564"/>
+    <rect x="224" y="13" width="68" height="18" rx="9" fill="#D1FAE5"/>
+  </g>
+  <g transform="translate(272, 204)">
+    <rect width="306" height="44" rx="10" fill="#F8FBFF" stroke="#DBEAFE"/>
+    <rect x="14" y="12" width="20" height="20" rx="6" fill="#10B981"/>
+    <path d="M19 22l3.5 3.5 6.5-7" fill="none" stroke="#FFFFFF" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="46" y="16" width="128" height="11" rx="5.5" fill="#0F3564"/>
+    <rect x="224" y="13" width="68" height="18" rx="9" fill="#D1FAE5"/>
+  </g>
+  <g transform="translate(272, 258)">
+    <rect width="306" height="44" rx="10" fill="#EFF6FF"/>
+    <rect x="14" y="12" width="20" height="20" rx="6" fill="#164B8A"/>
+    <rect x="46" y="16" width="150" height="11" rx="5.5" fill="#164B8A"/>
+    <rect x="224" y="13" width="68" height="18" rx="9" fill="#DBEAFE"/>
+  </g>
+</svg>

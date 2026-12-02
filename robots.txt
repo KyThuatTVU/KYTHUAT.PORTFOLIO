@@ -1,0 +1,13 @@
+# Robots.txt — Cập nhật tên miền chính thức trước khi triển khai
+User-agent: *
+Allow: /
+
+# Ẩn các thư mục và tài liệu nội bộ khỏi công cụ tìm kiếm
+Disallow: /config/
+Disallow: /deploy/
+Disallow: /security/
+Disallow: /README.md
+Disallow: /Prompt.md
+Disallow: /frontchu.md
+
+Sitemap: https://yourdomain.com/sitemap.xml

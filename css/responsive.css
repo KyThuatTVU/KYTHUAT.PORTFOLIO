@@ -1,0 +1,219 @@
+/* ==========================================================================
+   Responsive Configuration — Mobile-First Optimization (Primary Target)
+   ========================================================================== */
+
+@media (max-width: 1040px) {
+  .primary-nav {
+    display: none;
+  }
+
+  .mobile-menu-toggle {
+    display: inline-flex;
+  }
+
+  .mobile-quick-nav {
+    display: block;
+  }
+
+  html {
+    scroll-padding-top: calc(var(--header-height) + 58px);
+  }
+
+  .career-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 860px) {
+  :root {
+    --section-py: 48px;
+  }
+
+  .hero-card {
+    grid-template-columns: 1fr;
+    text-align: center;
+    padding: 22px 18px;
+    gap: 18px;
+  }
+
+  .hero-desc {
+    margin: 0 auto;
+  }
+
+  .hero-actions {
+    justify-content: center;
+  }
+
+  .hero-meta {
+    justify-content: center;
+  }
+
+  .about-grid,
+  .edu-exp-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .skills-grid,
+  .projects-grid,
+  .grid-3,
+  .grid-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Primary Mobile Phones (360px - 600px) */
+@media (max-width: 600px) {
+  :root {
+    --header-height: 58px;
+    --section-py: 38px;
+  }
+
+  .container {
+    padding: 0 14px;
+  }
+
+  .brand-text-sub {
+    display: none;
+  }
+
+  .brand-text-name {
+    font-size: 0.88rem;
+  }
+
+  .control-btn {
+    height: 34px;
+    padding: 0 8px;
+    font-size: 0.76rem;
+  }
+
+  #themeLabel {
+    display: none;
+  }
+
+  .mobile-menu-toggle {
+    width: 34px;
+    height: 34px;
+  }
+
+  .hero-section {
+    padding: 18px 0 30px;
+  }
+
+  .hero-card {
+    padding: 20px 16px;
+    border-radius: 18px;
+    gap: 14px;
+  }
+
+  /* Avatar compact and sharp right at the very top on phones */
+  .portrait-frame {
+    width: 148px;
+    height: 158px;
+    padding: 5px;
+    border-radius: 20px;
+  }
+
+  .portrait-frame img {
+    border-radius: 15px;
+  }
+
+  .hero-name {
+    font-size: 1.48rem;
+  }
+
+  .hero-subtitle {
+    font-size: 0.88rem;
+    margin-bottom: 10px;
+  }
+
+  .hero-desc {
+    font-size: 0.89rem;
+    line-height: 1.56;
+  }
+
+  /* Clean 2x2 Action Buttons Grid on Mobile (Easy thumb tap, never bloated) */
+  .hero-actions {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 8px;
+    margin-top: 14px;
+    margin-bottom: 14px;
+  }
+
+  .hero-actions .btn {
+    width: 100%;
+    padding: 10px 10px;
+    font-size: 0.84rem;
+  }
+
+  .hero-meta {
+    gap: 8px 14px;
+    padding-top: 12px;
+  }
+
+  .hero-meta-item {
+    font-size: 0.8rem;
+  }
+
+  .section-header {
+    margin-bottom: 20px;
+  }
+
+  .section-title {
+    font-size: 1.32rem;
+  }
+
+  .section-lead {
+    font-size: 0.88rem;
+  }
+
+  .card,
+  .academy-wrapper {
+    padding: 16px;
+    border-radius: 14px;
+  }
+
+  .skills-grid,
+  .projects-grid,
+  .grid-2,
+  .grid-3,
+  .grid-4,
+  .career-grid,
+  .footer-grid {
+    grid-template-columns: 1fr;
+    gap: 12px;
+  }
+
+  /* Keep Achievements & Academy Pillars compact 2-col or neat 1-col */
+  .academy-top {
+    padding-bottom: 14px;
+    margin-bottom: 14px;
+  }
+
+  .project-body {
+    padding: 15px;
+  }
+
+  .project-footer {
+    gap: 8px;
+  }
+
+  .project-footer .btn {
+    flex: 1;
+  }
+
+  .site-footer {
+    padding: 32px 0 22px;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+}

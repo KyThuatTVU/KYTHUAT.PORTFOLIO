@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#0B284C"/>
+  <!-- Subtle concentric rings -->
+  <circle cx="150" cy="180" r="110" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="2"/>
+  <circle cx="150" cy="180" r="72" fill="rgba(16,185,129,0.14)" stroke="#10B981" stroke-width="2"/>
+  <rect x="122" y="156" width="56" height="44" rx="12" fill="#FFFFFF"/>
+  <circle cx="139" cy="176" r="5" fill="#0F3564"/>
+  <circle cx="161" cy="176" r="5" fill="#0F3564"/>
+  <rect x="138" y="188" width="24" height="4" rx="2" fill="#10B981"/>
+  <text x="150" y="274" text-anchor="middle" fill="#FFFFFF" font-family="Quicksand, sans-serif" font-size="16" font-weight="700">CELRAS TVU</text>
+  <text x="150" y="296" text-anchor="middle" fill="#A7F3D0" font-family="Quicksand, sans-serif" font-size="12" font-weight="600">AI CHATBOT ENGINE</text>
+  <!-- Chat Window -->
+  <rect x="286" y="42" width="310" height="276" rx="18" fill="#FFFFFF"/>
+  <rect x="286" y="42" width="310" height="52" rx="18" fill="#14427A"/>
+  <rect x="286" y="76" width="310" height="18" fill="#14427A"/>
+  <circle cx="316" cy="68" r="8" fill="#10B981"/>
+  <rect x="334" y="62" width="128" height="12" rx="6" fill="#FFFFFF"/>
+  <!-- Messages -->
+  <rect x="360" y="114" width="214" height="38" rx="12" fill="#EFF6FF"/>
+  <rect x="378" y="128" width="150" height="10" rx="5" fill="#1E5AA8"/>
+  <rect x="308" y="168" width="228" height="58" rx="12" fill="#0F3564"/>
+  <rect x="326" y="184" width="176" height="9" rx="4.5" fill="#FFFFFF"/>
+  <rect x="326" y="202" width="130" height="9" rx="4.5" fill="#A7F3D0"/>
+  <!-- Input bar -->
+  <rect x="308" y="256" width="210" height="40" rx="12" fill="#F1F5F9" stroke="#CBD5E1"/>
+  <rect x="528" y="256" width="46" height="40" rx="12" fill="#10B981"/>
+  <path d="M544 276l14-7-14-7v5l9 2-9 2z" fill="#FFFFFF"/>
+</svg>

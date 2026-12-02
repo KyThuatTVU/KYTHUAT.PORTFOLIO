@@ -1,0 +1,66 @@
+# ==============================================================================
+# Apache Configuration (.htaccess) — Đổi tên thành .htaccess ở thư mục gốc web
+# Chức năng: HTTPS, URL sạch (Single-Page), chuyển hướng 301, ẩn file nội bộ,
+#            tắt Directory Listing và thiết lập Security Headers.
+# ==============================================================================
+
+Options -Indexes -MultiViews
+ServerSignature Off
+
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+
+  # 1. Bắt buộc sử dụng HTTPS (bỏ comment khi đã cài SSL trên Hosting)
+  # RewriteCond %{HTTPS} !=on
+  # RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+
+  # 2. Ẩn index.html khỏi URL (Redirect 301 về gốc /)
+  RewriteCond %{THE_REQUEST} \s/+index\.html[\s?] [NC]
+  RewriteRule ^index\.html$ / [R=301,L]
+
+  # 3. Chuyển hướng URL dạng chuyên mục cũ sang anchor tương ứng trên trang duy nhất
+  RewriteRule ^(about|education|experience|skills|projects|research|achievements|academy|career|contact)/?$ /#$1 [R=301,NE,L]
+
+  # 4. Chặn truy cập thư mục và tài liệu nội bộ
+  RewriteRule ^(deploy|security|\\.git)(/|$) - [F,L,NC]
+  RewriteRule ^(README|Prompt|frontchu)\\.md$ - [F,L,NC]
+</IfModule>
+
+# 5. Chặn truy cập tệp nhạy cảm (.env, .git, backup, log, config nội bộ)
+<FilesMatch "(^\.|README\.md|Prompt\.md|frontchu\.md|\.env|\.log|\.bak|\.sql|\.ini|\.sh)$">
+  <IfModule mod_authz_core.c>
+    Require all denied
+  </IfModule>
+  <IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+  </IfModule>
+</FilesMatch>
+
+# 6. Trang lỗi 404 tùy chỉnh
+ErrorDocument 404 /404.html
+
+# 7. Security Headers
+<IfModule mod_headers.c>
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set Permissions-Policy "geolocation=(), microphone=(), camera=(), payment=()"
+  Header always set Content-Security-Policy "default-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; script-src 'self' 'unsafe-inline'; object-src 'none'; base-uri 'self'; frame-ancestors 'self';"
+  # Bật HSTS sau khi xác nhận HTTPS hoạt động ổn định:
+  # Header always set Strict-Transport-Security "max-age=31536000; includeSubDomains; preload"
+</IfModule>
+
+# 8. Nén Gzip & Cache tĩnh để tối ưu Core Web Vitals
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml application/json
+</IfModule>
+
+<IfModule mod_expires.c>
+  ExpiresActive On
+  ExpiresByType text/css "access plus 1 month"
+  ExpiresByType application/javascript "access plus 1 month"
+  ExpiresByType image/svg+xml "access plus 6 months"
+  ExpiresByType image/webp "access plus 6 months"
+  ExpiresByType image/avif "access plus 6 months"
+</IfModule>

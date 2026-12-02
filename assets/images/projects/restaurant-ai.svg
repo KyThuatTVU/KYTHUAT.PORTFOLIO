@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#0F3564"/>
+  <rect x="28" y="28" width="584" height="304" rx="18" fill="#15447D" stroke="rgba(255,255,255,0.14)"/>
+  <!-- Dashboard mockup -->
+  <rect x="52" y="54" width="320" height="252" rx="14" fill="#FFFFFF"/>
+  <rect x="72" y="76" width="140" height="14" rx="7" fill="#0F3564"/>
+  <rect x="72" y="102" width="280" height="68" rx="10" fill="#EFF6FF"/>
+  <rect x="88" y="118" width="90" height="10" rx="5" fill="#1E5AA8"/>
+  <rect x="88" y="138" width="160" height="8" rx="4" fill="#93C5FD"/>
+  <rect x="276" y="116" width="60" height="36" rx="8" fill="#10B981"/>
+  <rect x="72" y="186" width="132" height="100" rx="10" fill="#F8FAFC" stroke="#DBEAFE"/>
+  <rect x="220" y="186" width="132" height="100" rx="10" fill="#F8FAFC" stroke="#DBEAFE"/>
+  <circle cx="138" cy="224" r="18" fill="#DBEAFE"/>
+  <circle cx="286" cy="224" r="18" fill="#D1FAE5"/>
+  <rect x="96" y="256" width="84" height="10" rx="5" fill="#0F3564"/>
+  <rect x="244" y="256" width="84" height="10" rx="5" fill="#059669"/>
+  <!-- AI Recommendation Panel -->
+  <rect x="394" y="54" width="194" height="252" rx="14" fill="#0B2545" stroke="rgba(255,255,255,0.18)"/>
+  <rect x="414" y="76" width="96" height="26" rx="13" fill="#10B981"/>
+  <text x="462" y="93" text-anchor="middle" fill="#FFFFFF" font-family="Quicksand, sans-serif" font-size="11" font-weight="700">AI RECOMMEND</text>
+  <rect x="414" y="120" width="154" height="46" rx="10" fill="rgba(255,255,255,0.12)"/>
+  <circle cx="436" cy="143" r="10" fill="#10B981"/>
+  <rect x="456" y="134" width="90" height="8" rx="4" fill="#FFFFFF"/>
+  <rect x="456" y="148" width="62" height="6" rx="3" fill="#93C5FD"/>
+  <rect x="414" y="180" width="154" height="46" rx="10" fill="rgba(255,255,255,0.12)"/>
+  <circle cx="436" cy="203" r="10" fill="#34D399"/>
+  <rect x="456" y="194" width="84" height="8" rx="4" fill="#FFFFFF"/>
+  <rect x="456" y="208" width="70" height="6" rx="3" fill="#93C5FD"/>
+  <rect x="414" y="240" width="154" height="46" rx="10" fill="rgba(255,255,255,0.08)"/>
+  <circle cx="436" cy="263" r="10" fill="#60A5FA"/>
+  <rect x="456" y="254" width="96" height="8" rx="4" fill="#FFFFFF"/>
+  <rect x="456" y="268" width="54" height="6" rx="3" fill="#93C5FD"/>
+</svg>

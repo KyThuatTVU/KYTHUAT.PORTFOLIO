@@ -1,0 +1,122 @@
+/* ==========================================================================
+   Theme Toggle — Default Light (60% White - 30% Blue - 10% Green)
+   Optional Dark Mode keeps Blue-White-Green Harmony
+   ========================================================================== */
+
+[data-theme="dark"] {
+  --bg-page: #0B213E;
+  --bg-section-alt: #0F2B50;
+  --bg-header: rgba(11, 33, 62, 0.94);
+  --bg-footer: #07182E;
+  --bg-surface: #12335E;
+  --bg-surface-soft: #173D6E;
+
+  --text-on-bg: #F8FBFF;
+  --text-on-bg-muted: #BDD6F2;
+  --text-on-surface: #F8FBFF;
+  --text-on-surface-muted: #C6DCF5;
+  --text-brand: #93C5FD;
+
+  --accent: #10B981;
+  --accent-hover: #059669;
+  --accent-soft: rgba(16, 185, 129, 0.16);
+  --accent-border: rgba(52, 211, 153, 0.38);
+  --accent-text: #6EE7B7;
+
+  --border-on-bg: rgba(191, 219, 254, 0.16);
+  --border-on-surface: rgba(191, 219, 254, 0.18);
+
+  --shadow-card: 0 10px 26px rgba(4, 15, 32, 0.28);
+  --shadow-card-hover: 0 14px 32px rgba(4, 15, 32, 0.38);
+  --shadow-header: 0 6px 20px rgba(4, 15, 32, 0.32);
+}
+
+[data-theme="dark"] .card-title,
+[data-theme="dark"] .metric-value,
+[data-theme="dark"] .info-val,
+[data-theme="dark"] .channel-value,
+[data-theme="dark"] .form-label,
+[data-theme="dark"] .academy-pillar h3,
+[data-theme="dark"] .career-card h3,
+[data-theme="dark"] .modal-section h4,
+[data-theme="dark"] .skill-note-text {
+  color: #FFFFFF;
+}
+
+[data-theme="dark"] .timeline-org,
+[data-theme="dark"] .section-eyebrow,
+[data-theme="dark"] .hero-subtitle {
+  color: #93C5FD;
+}
+
+[data-theme="dark"] .badge-blue,
+[data-theme="dark"] .skill-tag,
+[data-theme="dark"] .icon-box,
+[data-theme="dark"] .channel-row,
+[data-theme="dark"] .academy-pillar {
+  background: rgba(37, 99, 235, 0.18);
+  color: #E0EEFF;
+  border-color: rgba(147, 197, 253, 0.25);
+}
+
+[data-theme="dark"] .badge-green,
+[data-theme="dark"] .edu-score-box,
+[data-theme="dark"] .icon-box-green {
+  background: rgba(16, 185, 129, 0.16);
+  color: #A7F3D0;
+  border-color: rgba(52, 211, 153, 0.3);
+}
+
+[data-theme="dark"] .edu-score-num {
+  color: #34D399;
+}
+
+[data-theme="dark"] .btn-outline-blue,
+[data-theme="dark"] .filter-btn,
+[data-theme="dark"] .control-btn,
+[data-theme="dark"] .mobile-pill {
+  background: rgba(255, 255, 255, 0.06);
+  color: #F8FBFF;
+  border-color: rgba(191, 219, 254, 0.24);
+}
+
+[data-theme="dark"] .filter-btn.active,
+[data-theme="dark"] .mobile-pill.active {
+  background: var(--accent);
+  color: #FFFFFF;
+  border-color: var(--accent);
+}
+
+[data-theme="dark"] .form-control {
+  background: #0D2749;
+  color: #FFFFFF;
+  border-color: rgba(191, 219, 254, 0.24);
+}
+
+[data-theme="dark"] .modal-dialog {
+  background: #102F56;
+  color: #F8FBFF;
+}
+
+[data-theme="dark"] .modal-close {
+  background: rgba(255, 255, 255, 0.1);
+  color: #FFFFFF;
+}
+
+[data-theme="dark"] .mobile-nav-drawer,
+[data-theme="dark"] .mobile-quick-nav {
+  background: rgba(11, 33, 62, 0.98);
+}
+
+[data-theme="dark"] .hero-section {
+  background: linear-gradient(180deg, #0D294D 0%, #0B213E 100%);
+}
+
+[data-theme="dark"] .hero-name {
+  color: #FFFFFF;
+}
+
+[data-theme="dark"] .portrait-frame {
+  background: #173D6E;
+  border-color: rgba(147, 197, 253, 0.35);
+}

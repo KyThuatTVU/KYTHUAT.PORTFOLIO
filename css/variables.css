@@ -1,0 +1,75 @@
+/* ==========================================================================
+   Design Tokens — 60% White | 30% Blue | 10% Green (Buttons & CTAs)
+   Mobile-First Personal Portfolio — Quicksand / Be Vietnam Pro / Plus Jakarta Sans
+   ========================================================================== */
+
+:root {
+  /* Typography (theo cấu hình frontchu.md) */
+  --font-body: 'Quicksand', 'Be Vietnam Pro', 'Plus Jakarta Sans', system-ui, sans-serif;
+  --font-heading: 'Quicksand', 'Plus Jakarta Sans', 'Be Vietnam Pro', system-ui, sans-serif;
+
+  /* 60% Trắng (Primary Dominant Clean White) */
+  --white: #FFFFFF;
+  --white-soft: #F8FBFF;
+  --gray-border: #E2ECF7;
+
+  /* 30% Xanh dương (Secondary Brand Blue) */
+  --blue-950: #0A2342;
+  --blue-900: #0F3460;
+  --blue-800: #164B8A;
+  --blue-700: #1D5FB0;
+  --blue-600: #2563EB;
+  --blue-200: #BFDBFE;
+  --blue-100: #DBEAFE;
+  --blue-50: #EEF5FF;
+
+  /* 10% Xanh lá (Accent Strictly for Buttons, Active Pills & Key Indicators) */
+  --green-700: #047857;
+  --green-600: #059669;
+  --green-500: #10B981;
+  --green-400: #34D399;
+  --green-100: #D1FAE5;
+  --green-50: #ECFDF5;
+
+  /* Semantic Default Theme (60% White | 30% Blue | 10% Green) */
+  --bg-page: var(--white);
+  --bg-section-alt: var(--blue-50);
+  --bg-header: rgba(255, 255, 255, 0.96);
+  --bg-footer: var(--blue-900);
+  --bg-surface: var(--white);
+  --bg-surface-soft: var(--blue-50);
+
+  --text-on-bg: #0F2948;
+  --text-on-bg-muted: #4A6583;
+  --text-on-surface: #0F2948;
+  --text-on-surface-muted: #4A6583;
+  --text-brand: var(--blue-800);
+
+  --accent: var(--green-500);
+  --accent-hover: var(--green-600);
+  --accent-soft: var(--green-50);
+  --accent-border: rgba(16, 185, 129, 0.35);
+  --accent-text: var(--green-700);
+
+  --border-on-bg: #D8E6F6;
+  --border-on-surface: #DCE8F7;
+
+  /* Spacing & Layout (Mobile-First Friendly) */
+  --container-max: 1100px;
+  --header-height: 64px;
+  --section-py: 64px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+
+  /* Elevation */
+  --shadow-card: 0 6px 20px rgba(15, 52, 96, 0.06);
+  --shadow-card-hover: 0 12px 28px rgba(15, 52, 96, 0.11);
+  --shadow-header: 0 4px 16px rgba(15, 52, 96, 0.07);
+
+  /* Motion */
+  --ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 0.18s var(--ease-standard);
+  --transition-base: 0.28s var(--ease-standard);
+}

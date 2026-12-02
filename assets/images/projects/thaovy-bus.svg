@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 360" width="640" height="360">
+  <rect width="640" height="360" fill="#0D2C54"/>
+  <!-- Route Map Line -->
+  <path d="M90 250 C 200 110, 420 290, 550 120" fill="none" stroke="#10B981" stroke-width="5" stroke-dasharray="10 8"/>
+  <circle cx="90" cy="250" r="12" fill="#FFFFFF" stroke="#10B981" stroke-width="4"/>
+  <circle cx="550" cy="120" r="12" fill="#10B981" stroke="#FFFFFF" stroke-width="4"/>
+  <!-- Booking Card -->
+  <rect x="128" y="64" width="384" height="232" rx="18" fill="#FFFFFF"/>
+  <rect x="128" y="64" width="384" height="58" rx="18" fill="#15447D"/>
+  <rect x="128" y="104" width="384" height="18" fill="#15447D"/>
+  <text x="156" y="99" fill="#FFFFFF" font-family="Quicksand, sans-serif" font-size="16" font-weight="700">NHÀ XE THẢO VY — ĐẶT VÉ TRỰC TUYẾN</text>
+  <rect x="156" y="146" width="154" height="56" rx="10" fill="#EFF6FF"/>
+  <rect x="172" y="162" width="70" height="8" rx="4" fill="#1E5AA8"/>
+  <rect x="172" y="178" width="112" height="12" rx="6" fill="#0F3564"/>
+  <rect x="330" y="146" width="154" height="56" rx="10" fill="#EFF6FF"/>
+  <rect x="346" y="162" width="70" height="8" rx="4" fill="#1E5AA8"/>
+  <rect x="346" y="178" width="112" height="12" rx="6" fill="#0F3564"/>
+  <rect x="156" y="224" width="328" height="44" rx="12" fill="#10B981"/>
+  <text x="320" y="251" text-anchor="middle" fill="#FFFFFF" font-family="Quicksand, sans-serif" font-size="14" font-weight="700">TÌM CHUYẾN &amp; CHỌN GHẾ NGAY</text>
+</svg>
