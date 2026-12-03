@@ -5,6 +5,7 @@
 [data-theme="dark"] {
   --bg-page: #0B1320;
   --bg-section-alt: #0F1929;
+  --bg-section-alt-translucent: rgba(15, 25, 41, 0.46);
   --bg-header: rgba(11, 19, 32, 0.92);
   --bg-footer: #080E18;
   --bg-surface: #132033;
@@ -28,6 +29,18 @@
   --shadow-card: 0 1px 2px rgba(0, 0, 0, 0.25);
   --shadow-card-hover: 0 10px 24px rgba(0, 0, 0, 0.35);
   --shadow-header: 0 1px 0 rgba(148, 163, 184, 0.12);
+
+  --tech-spotlight: rgba(74, 208, 167, 0.16);
+  --tech-spotlight-edge: rgba(124, 183, 235, 0.08);
+  --tech-bracket: rgba(94, 218, 180, 0.72);
+  --tech-scan-line: rgba(94, 218, 180, 0.62);
+  --tech-scan-glow: rgba(74, 208, 167, 0.18);
+  --tech-border-active: rgba(94, 218, 180, 0.45);
+  --tech-icon-glow: 0 0 0 4px rgba(74, 208, 167, 0.16), 0 6px 18px rgba(74, 208, 167, 0.22);
+}
+
+[data-theme="dark"] .loader-text {
+  color: #8FB8DE;
 }
 
 [data-theme="dark"] .card-title,
@@ -236,12 +249,22 @@
 }
 
 [data-theme="dark"] .hero-section {
-  background: linear-gradient(125deg, #0B1320 0%, #0D1928 58%, #0F232A 100%);
+  background: linear-gradient(
+    125deg,
+    rgba(11, 19, 32, 0.24) 0%,
+    rgba(13, 25, 40, 0.18) 58%,
+    rgba(15, 35, 42, 0.30) 100%
+  );
   border-bottom-color: rgba(74, 208, 167, 0.14);
 }
 
 [data-theme="dark"] .hero-card {
-  background: linear-gradient(125deg, #132033 0%, #142437 60%, #122B31 100%);
+  background: linear-gradient(
+    125deg,
+    rgba(19, 32, 51, 0.82) 0%,
+    rgba(20, 36, 55, 0.80) 60%,
+    rgba(18, 43, 49, 0.82) 100%
+  );
   border-color: rgba(74, 208, 167, 0.22);
   box-shadow: 0 14px 36px rgba(0, 0, 0, 0.32);
 }

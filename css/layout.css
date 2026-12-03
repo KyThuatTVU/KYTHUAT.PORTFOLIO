@@ -272,13 +272,19 @@
 }
 
 /* Sections (Alternating Clean White 60% & Soft Blue 30%) */
+main,
+.site-footer {
+  position: relative;
+  z-index: 1;
+}
+
 .section {
   padding: var(--section-py) 0;
   position: relative;
 }
 
 .section-alt {
-  background-color: var(--bg-section-alt);
+  background-color: var(--bg-section-alt-translucent);
   border-top: 1px solid var(--border-on-bg);
   border-bottom: 1px solid var(--border-on-bg);
 }

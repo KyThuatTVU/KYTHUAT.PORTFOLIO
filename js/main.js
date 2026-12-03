@@ -16,5 +16,6 @@ document.addEventListener('DOMContentLoaded', () => {
   window.PortfolioProjects.init();
   window.PortfolioNavigation.init();
   window.PortfolioContact.init();
+  window.PortfolioTechGrid.init();
   window.PortfolioAnimations.init();
 });

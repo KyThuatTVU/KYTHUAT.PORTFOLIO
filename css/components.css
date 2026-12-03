@@ -146,7 +146,13 @@
    ========================================================================== */
 .hero-section {
   padding: 52px 0 60px;
-  background: linear-gradient(125deg, #FFFFFF 0%, #FFFFFF 55%, #F2FAF7 86%, #E8F5F0 100%);
+  background: linear-gradient(
+    125deg,
+    rgba(255, 255, 255, 0.22) 0%,
+    rgba(255, 255, 255, 0.12) 55%,
+    rgba(242, 250, 247, 0.30) 86%,
+    rgba(232, 245, 240, 0.38) 100%
+  );
   border-bottom: 1px solid rgba(17, 94, 73, 0.1);
 }
 
@@ -156,7 +162,15 @@
   grid-template-columns: 300px 1fr;
   align-items: center;
   gap: 44px;
-  background: linear-gradient(120deg, #FFFFFF 0%, #FFFFFF 58%, #F4FBF8 90%, #ECF8F4 100%);
+  background: linear-gradient(
+    120deg,
+    rgba(255, 255, 255, 0.84) 0%,
+    rgba(255, 255, 255, 0.82) 58%,
+    rgba(244, 251, 248, 0.82) 90%,
+    rgba(236, 248, 244, 0.85) 100%
+  );
+  backdrop-filter: blur(2.5px);
+  -webkit-backdrop-filter: blur(2.5px);
   border: 1px solid rgba(17, 94, 73, 0.16);
   border-radius: var(--radius-lg);
   padding: 46px 50px;
@@ -171,7 +185,9 @@
   left: 0;
   right: 0;
   height: 4px;
-  background: linear-gradient(90deg, #0C5F4E 0%, #147E67 52%, #24A186 100%);
+  background: linear-gradient(90deg, #0C5F4E 0%, #147E67 35%, #34C3A3 50%, #147E67 65%, #0C5F4E 100%);
+  background-size: 200% 100%;
+  animation: techBarSweep 5.5s ease-in-out infinite alternate;
 }
 
 .hero-portrait-wrap {

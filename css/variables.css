@@ -36,6 +36,7 @@
   /* Semantic Light Theme (Default: 60% White | 30% Slate-Blue | 10% Muted Green) */
   --bg-page: var(--white);
   --bg-section-alt: #F7F9FB;
+  --bg-section-alt-translucent: rgba(244, 247, 251, 0.48);
   --bg-header: rgba(255, 255, 255, 0.92);
   --bg-footer: var(--blue-950);
   --bg-surface: var(--white);

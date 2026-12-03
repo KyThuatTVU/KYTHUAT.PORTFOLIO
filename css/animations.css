@@ -1,12 +1,43 @@
 /* ==========================================================================
-   Subtle Motion & Scroll Reveal Animations
+   Tech Motion System — IT Grid, HUD Targeting, Cyber Scan & Decode Effects
    ========================================================================== */
 
+:root {
+  --tech-spotlight: rgba(21, 115, 89, 0.11);
+  --tech-spotlight-edge: rgba(40, 82, 122, 0.05);
+  --tech-bracket: rgba(21, 115, 89, 0.55);
+  --tech-scan-line: rgba(21, 115, 89, 0.48);
+  --tech-scan-glow: rgba(21, 115, 89, 0.14);
+  --tech-border-active: rgba(21, 115, 89, 0.38);
+  --tech-icon-glow: 0 0 0 4px rgba(21, 115, 89, 0.12), 0 6px 16px rgba(21, 115, 89, 0.16);
+}
+
+/* Tech Square Grid Background Layer (Chuyên IT — chạy qua lại) */
+.tech-grid-canvas {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 0;
+  pointer-events: none;
+  display: block;
+}
+
+@keyframes techBarSweep {
+  0% {
+    background-position: 0% 50%;
+  }
+  100% {
+    background-position: 100% 50%;
+  }
+}
+
+/* Page Loader (Tech Ring) */
 .page-loader {
   position: fixed;
   inset: 0;
   z-index: 2500;
-  background: var(--white);
+  background: var(--bg-page);
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -22,18 +53,19 @@
 }
 
 .loader-spinner {
-  width: 34px;
-  height: 34px;
+  width: 36px;
+  height: 36px;
   border-radius: 50%;
-  border: 3px solid var(--blue-100);
+  border: 2.5px solid var(--blue-100);
   border-top-color: var(--accent);
-  animation: spin 0.7s linear infinite;
+  border-right-color: var(--blue-600);
+  animation: spin 0.65s linear infinite;
 }
 
 .loader-text {
-  font-size: 0.8rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
   color: var(--blue-800);
   text-transform: uppercase;
 }
@@ -44,39 +76,673 @@
   }
 }
 
+/* ==========================================================================
+   1. Tech Entrance & System Boot Reveal (Hiệu ứng xuất hiện công nghệ IT)
+   - Lưu ý kỹ thuật: KHÔNG đặt clip-path diện tích 0 ở trạng thái chờ .reveal
+     để IntersectionObserver luôn đo đúng khung hình trên mọi trình duyệt.
+   - Khi .is-visible được gắn -> chạy @keyframes quét mở khung (clip-path)
+     đồng bộ cùng Tia Laser quét dọc + nháy khóa 4 góc HUD.
+   ========================================================================== */
 .reveal {
   opacity: 0;
-  transform: translateY(14px);
-  transition: opacity 0.45s var(--ease-standard), transform 0.45s var(--ease-standard);
+  transform: translateY(16px) scale(0.985);
 }
 
 .reveal.is-visible {
   opacity: 1;
-  transform: translateY(0);
+  transform: translateY(0) scale(1);
 }
 
-.reveal-delay-1 {
-  transition-delay: 0.06s;
+/* Quét mở khung từ trên xuống kiểu Holographic Scan khi thẻ xuất hiện */
+@keyframes techScanReveal {
+  0% {
+    opacity: 0;
+    transform: translateY(16px) scale(0.985);
+    clip-path: inset(0px 0px 100% 0px);
+  }
+  16% {
+    opacity: 1;
+  }
+  99% {
+    clip-path: inset(0px 0px 0px 0px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    clip-path: none;
+  }
 }
 
-.reveal-delay-2 {
-  transition-delay: 0.12s;
+/* Quét ngang từ trái sang phải kiểu Terminal cho tiêu đề & thanh lọc */
+@keyframes techHorizontalWipe {
+  0% {
+    opacity: 0;
+    transform: translateX(-16px);
+    clip-path: inset(-10px 100% -10px -8px);
+  }
+  18% {
+    opacity: 1;
+  }
+  99% {
+    clip-path: inset(-10px -12px -10px -8px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+    clip-path: none;
+  }
 }
 
-.reveal-delay-3 {
-  transition-delay: 0.18s;
+.reveal.tech-scan-in {
+  animation: techScanReveal 0.6s cubic-bezier(0.16, 1, 0.3, 1) both;
 }
 
+.section-header.reveal {
+  transform: translateX(-16px);
+}
+
+.section-header.reveal.tech-scan-in,
+.filter-bar.reveal.tech-scan-in {
+  animation: techHorizontalWipe 0.56s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.reveal-delay-1.tech-scan-in {
+  animation-delay: 0.08s;
+}
+
+.reveal-delay-2.tech-scan-in {
+  animation-delay: 0.16s;
+}
+
+.reveal-delay-3.tech-scan-in {
+  animation-delay: 0.24s;
+}
+
+/* Tia laser quét dọc chạy qua bề mặt thẻ ngay lúc thẻ xuất hiện */
+.tech-reveal-beam {
+  position: absolute;
+  left: 0;
+  right: 0;
+  top: 0;
+  height: 44px;
+  pointer-events: none;
+  z-index: 4;
+  background: linear-gradient(
+    to bottom,
+    transparent 0%,
+    var(--tech-scan-glow) 62%,
+    var(--tech-scan-line) 94%,
+    transparent 100%
+  );
+  box-shadow: 0 2px 14px var(--tech-scan-glow);
+  animation: techLaserSweep 0.68s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes techLaserSweep {
+  0% {
+    top: -44px;
+    opacity: 0;
+  }
+  14% {
+    opacity: 1;
+  }
+  82% {
+    opacity: 0.92;
+  }
+  100% {
+    top: 100%;
+    opacity: 0;
+  }
+}
+
+/* Nháy khóa 4 góc HUD & viền năng lượng khi thẻ vừa hiện ra */
+@keyframes techHudLock {
+  0% {
+    opacity: 0;
+    transform: scale(1.03);
+  }
+  30% {
+    opacity: 1;
+    transform: scale(0.995);
+  }
+  65% {
+    opacity: 0.85;
+    transform: scale(1);
+  }
+  100% {
+    opacity: 0;
+    transform: scale(0.985);
+  }
+}
+
+@keyframes techBorderFlash {
+  0% {
+    border-color: var(--tech-border-active);
+    box-shadow: 0 0 0 1px var(--tech-scan-glow), 0 10px 26px var(--tech-scan-glow);
+  }
+  100% {
+    border-color: var(--border-on-surface);
+    box-shadow: var(--shadow-card);
+  }
+}
+
+.card.tech-entering,
+.about-tile.tech-entering,
+.academy-wrapper.tech-entering,
+.soft-skills-box.tech-entering {
+  animation: techBorderFlash 0.78s var(--ease-standard) both;
+}
+
+.card.tech-entering::after,
+.about-tile.tech-entering::after,
+.academy-pillar.tech-entering::after {
+  animation: techHudLock 0.72s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Các mô-đun con bên trong (6 ô năng lực, 4 trụ cột Academy, 4 kỹ năng mềm) bật lên tuần tự */
+.about-tiles:not(.is-visible) .about-tile,
+.academy-wrapper:not(.is-visible) .academy-pillar,
+.soft-skills-box:not(.is-visible) .soft-skill-item {
+  opacity: 0;
+  transform: translateY(14px) scale(0.96);
+}
+
+@keyframes techModuleOnline {
+  0% {
+    opacity: 0;
+    transform: translateY(14px) scale(0.96);
+    clip-path: inset(0px 0px 100% 0px);
+  }
+  18% {
+    opacity: 1;
+  }
+  99% {
+    clip-path: inset(0px 0px 0px 0px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    clip-path: none;
+  }
+}
+
+.tech-module-boot {
+  animation: techModuleOnline 0.52s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* Staggered Tech Boot cho thẻ Dự án (khi cuộn tới lần đầu & khi bấm tab lọc) */
+@keyframes techCardBoot {
+  0% {
+    opacity: 0;
+    transform: translateY(16px) scale(0.985);
+    clip-path: inset(0px 0px 100% 0px);
+  }
+  15% {
+    opacity: 1;
+  }
+  99% {
+    clip-path: inset(0px 0px 0px 0px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    clip-path: none;
+  }
+}
+
+.project-card.tech-boot-pending {
+  opacity: 0;
+  transform: translateY(16px) scale(0.985);
+}
+
+.project-card.tech-boot {
+  animation: techCardBoot 0.56s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+/* ==========================================================================
+   1B. Hero System Boot Sequence (Khởi động khối Hero ngay khi vào trang)
+   ========================================================================== */
+@keyframes techHeroPanelIn {
+  0% {
+    opacity: 0;
+    transform: translateY(12px) scale(0.99);
+    clip-path: inset(0px 0px 100% 0px);
+  }
+  18% {
+    opacity: 1;
+  }
+  99% {
+    clip-path: inset(0px 0px 0px 0px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+    clip-path: none;
+  }
+}
+
+@keyframes techLineWipe {
+  0% {
+    opacity: 0;
+    transform: translateX(-14px);
+    clip-path: inset(-10px 100% -10px -8px);
+  }
+  99% {
+    clip-path: inset(-10px -12px -10px -8px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+    clip-path: none;
+  }
+}
+
+@keyframes techPortraitLock {
+  0% {
+    opacity: 0;
+    transform: scale(0.93);
+    filter: brightness(1.12);
+  }
+  65% {
+    opacity: 1;
+    transform: scale(1.01);
+    filter: brightness(1.03);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+    filter: brightness(1);
+  }
+}
+
+@keyframes techBtnBoot {
+  0% {
+    opacity: 0;
+    transform: translateY(10px) scale(0.95);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+.hero-card.tech-hero-boot {
+  animation: techHeroPanelIn 0.64s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.hero-card.tech-hero-boot .portrait-frame {
+  animation: techPortraitLock 0.62s cubic-bezier(0.16, 1, 0.3, 1) 0.1s both;
+}
+
+.hero-card.tech-hero-boot .hero-eyebrow {
+  animation: techLineWipe 0.46s cubic-bezier(0.16, 1, 0.3, 1) 0.14s both;
+}
+
+.hero-card.tech-hero-boot .hero-name {
+  animation: techLineWipe 0.56s cubic-bezier(0.16, 1, 0.3, 1) 0.22s both;
+}
+
+.hero-card.tech-hero-boot .hero-subtitle {
+  animation: techLineWipe 0.50s cubic-bezier(0.16, 1, 0.3, 1) 0.30s both;
+}
+
+.hero-card.tech-hero-boot .hero-desc {
+  animation: techLineWipe 0.50s cubic-bezier(0.16, 1, 0.3, 1) 0.38s both;
+}
+
+.hero-card.tech-hero-boot .hero-actions > * {
+  animation: techBtnBoot 0.38s cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.hero-card.tech-hero-boot .hero-actions > *:nth-child(1) { animation-delay: 0.42s; }
+.hero-card.tech-hero-boot .hero-actions > *:nth-child(2) { animation-delay: 0.47s; }
+.hero-card.tech-hero-boot .hero-actions > *:nth-child(3) { animation-delay: 0.52s; }
+.hero-card.tech-hero-boot .hero-actions > *:nth-child(4) { animation-delay: 0.57s; }
+.hero-card.tech-hero-boot .hero-actions > *:nth-child(5) { animation-delay: 0.62s; }
+
+.hero-card.tech-hero-boot .hero-meta {
+  animation: techLineWipe 0.48s cubic-bezier(0.16, 1, 0.3, 1) 0.56s both;
+}
+
+/* ==========================================================================
+   2. Hero Terminal Cursor & Portrait Cyber-Scanner Frame
+   ========================================================================== */
+.hero-eyebrow-text {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+}
+
+.hero-eyebrow-text::after {
+  content: "_";
+  display: inline-block;
+  margin-left: 4px;
+  font-weight: 800;
+  color: var(--accent);
+  animation: terminalBlink 1.05s steps(2, start) infinite;
+}
+
+@keyframes terminalBlink {
+  0%, 49% {
+    opacity: 1;
+  }
+  50%, 100% {
+    opacity: 0;
+  }
+}
+
+.portrait-frame {
+  position: relative;
+  transition: transform var(--transition-base), border-color var(--transition-base), box-shadow var(--transition-base);
+}
+
+.portrait-frame:hover {
+  transform: translateY(-2px);
+  border-color: var(--tech-border-active);
+  box-shadow: 0 16px 34px rgba(12, 74, 60, 0.16);
+}
+
+/* HUD 4-corner viewfinder brackets around Portrait */
+.portrait-frame::before {
+  content: "";
+  position: absolute;
+  inset: 10px;
+  border-radius: 12px;
+  pointer-events: none;
+  z-index: 2;
+  opacity: 0.72;
+  background:
+    linear-gradient(var(--tech-bracket), var(--tech-bracket)) top left / 14px 2px no-repeat,
+    linear-gradient(var(--tech-bracket), var(--tech-bracket)) top left / 2px 14px no-repeat,
+    linear-gradient(var(--tech-bracket), var(--tech-bracket)) top right / 14px 2px no-repeat,
+    linear-gradient(var(--tech-bracket), var(--tech-bracket)) top right / 2px 14px no-repeat,
+    linear-gradient(var(--tech-bracket), var(--tech-bracket)) bottom left / 14px 2px no-repeat,
+    linear-gradient(var(--tech-bracket), var(--tech-bracket)) bottom left / 2px 14px no-repeat,
+    linear-gradient(var(--tech-bracket), var(--tech-bracket)) bottom right / 14px 2px no-repeat,
+    linear-gradient(var(--tech-bracket), var(--tech-bracket)) bottom right / 2px 14px no-repeat;
+  transition: opacity var(--transition-base), inset var(--transition-base);
+}
+
+.portrait-frame:hover::before {
+  opacity: 1;
+  inset: 8px;
+}
+
+/* Thanh quét laser mờ chạy qua lại trên khung ảnh */
+.portrait-frame::after {
+  content: "";
+  position: absolute;
+  left: 7px;
+  right: 7px;
+  top: 7px;
+  height: 26px;
+  pointer-events: none;
+  z-index: 2;
+  background: linear-gradient(
+    to bottom,
+    transparent 0%,
+    var(--tech-scan-glow) 65%,
+    var(--tech-scan-line) 96%,
+    transparent 100%
+  );
+  opacity: 0.45;
+  animation: portraitScan 5.2s ease-in-out infinite alternate;
+}
+
+@keyframes portraitScan {
+  0% {
+    top: 7px;
+  }
+  100% {
+    top: calc(100% - 33px);
+  }
+}
+
+/* ==========================================================================
+   3. Live Radar Pulse Dot cho tiêu đề từng chuyên mục
+   ========================================================================== */
+.section-eyebrow-dot {
+  position: relative;
+}
+
+.section-eyebrow-dot::after {
+  content: "";
+  position: absolute;
+  inset: -4px;
+  border-radius: 50%;
+  border: 1.5px solid var(--accent);
+  opacity: 0;
+  animation: techRadarPulse 2.8s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+@keyframes techRadarPulse {
+  0% {
+    transform: scale(0.65);
+    opacity: 0.85;
+  }
+  70% {
+    transform: scale(2.15);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(2.15);
+    opacity: 0;
+  }
+}
+
+/* Hiệu ứng đang giải mã văn bản (Text Scramble) */
+.tech-decoding {
+  font-variant-numeric: tabular-nums;
+}
+
+.edu-score-num {
+  font-variant-numeric: tabular-nums;
+}
+
+/* ==========================================================================
+   4. Interactive Spotlight & HUD Corner Brackets cho Cards / Tiles / Panels
+   ========================================================================== */
+.card,
+.about-tile,
+.academy-wrapper,
+.academy-pillar,
+.soft-skill-item {
+  position: relative;
+  overflow: hidden;
+  --mx: 50%;
+  --my: 50%;
+}
+
+/* Lớp ánh sáng bám theo con trỏ chuột (Spotlight) */
+.card::before,
+.about-tile::before,
+.academy-wrapper::before,
+.academy-pillar::before,
+.soft-skill-item::before,
+.hero-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  z-index: 2;
+  opacity: 0;
+  background: radial-gradient(
+    300px circle at var(--mx, 50%) var(--my, 50%),
+    var(--tech-spotlight) 0%,
+    var(--tech-spotlight-edge) 45%,
+    transparent 74%
+  );
+  transition: opacity 0.28s var(--ease-standard);
+}
+
+.card:hover::before,
+.about-tile:hover::before,
+.academy-wrapper:hover::before,
+.academy-pillar:hover::before,
+.soft-skill-item:hover::before,
+.hero-card:hover::after {
+  opacity: 1;
+}
+
+/* 4 Góc ngắm kỹ thuật HUD (Corner Brackets) bật sáng khi di chuột */
+.card::after,
+.about-tile::after,
+.academy-pillar::after {
+  content: "";
+  position: absolute;
+  inset: 7px;
+  pointer-events: none;
+  z-index: 2;
+  opacity: 0;
+  transform: scale(0.985);
+  background:
+    linear-gradient(var(--tech-bracket), var(--tech-bracket)) top left / 11px 1.8px no-repeat,
+    linear-gradient(var(--tech-bracket), var(--tech-bracket)) top left / 1.8px 11px no-repeat,
+    linear-gradient(var(--tech-bracket), var(--tech-bracket)) top right / 11px 1.8px no-repeat,
+    linear-gradient(var(--tech-bracket), var(--tech-bracket)) top right / 1.8px 11px no-repeat,
+    linear-gradient(var(--tech-bracket), var(--tech-bracket)) bottom left / 11px 1.8px no-repeat,
+    linear-gradient(var(--tech-bracket), var(--tech-bracket)) bottom left / 1.8px 11px no-repeat,
+    linear-gradient(var(--tech-bracket), var(--tech-bracket)) bottom right / 11px 1.8px no-repeat,
+    linear-gradient(var(--tech-bracket), var(--tech-bracket)) bottom right / 1.8px 11px no-repeat;
+  transition: opacity 0.24s var(--ease-standard), transform 0.24s var(--ease-standard);
+}
+
+.card:hover::after,
+.about-tile:hover::after,
+.academy-pillar:hover::after {
+  opacity: 1;
+  transform: scale(1);
+}
+
+.card:hover,
+.academy-pillar:hover,
+.soft-skill-item:hover {
+  border-color: var(--tech-border-active);
+}
+
+.edu-card:hover,
+.timeline-card.current:hover {
+  border-left-color: var(--accent);
+}
+
+.academy-pillar,
+.soft-skill-item,
+.academic-item {
+  transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.academy-pillar:hover,
+.soft-skill-item:hover {
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-card-hover);
+}
+
+/* Đèn trạng thái mượt cho icon và nhãn công nghệ */
+.tech-card .icon-box,
+.about-tile-icon,
+.edu-icon,
+.soft-skill-dot {
+  transition: transform 0.25s var(--ease-standard), box-shadow 0.25s var(--ease-standard), color 0.2s ease, background-color 0.2s ease;
+}
+
+.tech-card:hover .icon-box,
+.edu-card:hover .edu-icon,
+.soft-skill-item:hover .soft-skill-dot {
+  transform: scale(1.06);
+  box-shadow: var(--tech-icon-glow);
+}
+
+.about-tile:hover .about-tile-icon {
+  transform: translateY(-2px) scale(1.08);
+}
+
+.project-tech-pill {
+  border: 1px solid transparent;
+  transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.project-card:hover .project-tech-pill:hover {
+  transform: translateY(-1px);
+  border-color: var(--tech-border-active);
+  box-shadow: 0 3px 10px rgba(21, 115, 89, 0.12);
+}
+
+/* Thanh biên trái sống động cho công việc hiện tại */
+.timeline-card.current {
+  border-left: 3px solid var(--accent);
+}
+
+/* ==========================================================================
+   5. Tech Sheen Sweep trên nút bấm (Button Light-Beam Hover)
+   ========================================================================== */
+.btn,
+.filter-btn {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn::after,
+.filter-btn::after {
+  content: "";
+  position: absolute;
+  top: -15%;
+  bottom: -15%;
+  left: 0;
+  width: 42%;
+  pointer-events: none;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.34) 50%,
+    transparent 100%
+  );
+  transform: translateX(-160%) skewX(-24deg);
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.btn-outline-blue::after,
+.filter-btn:not(.active)::after {
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    var(--tech-scan-glow) 50%,
+    transparent 100%
+  );
+}
+
+.btn:hover::after,
+.filter-btn:hover::after {
+  transform: translateX(340%) skewX(-24deg);
+}
+
+/* ==========================================================================
+   6. Accessibility — Tôn trọng prefers-reduced-motion
+   ========================================================================== */
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
   }
 
   .reveal,
-  .reveal.is-visible {
+  .reveal.is-visible,
+  .section-header.reveal,
+  .filter-bar.reveal,
+  .about-tiles:not(.is-visible) .about-tile,
+  .academy-wrapper:not(.is-visible) .academy-pillar,
+  .soft-skills-box:not(.is-visible) .soft-skill-item,
+  .project-card.tech-boot-pending {
     opacity: 1;
     transform: none;
+    filter: none;
+    clip-path: none;
     transition: none;
+  }
+
+  .tech-reveal-beam,
+  .portrait-frame::after,
+  .section-eyebrow-dot::after,
+  .hero-eyebrow-text::after {
+    display: none;
   }
 
   *,
