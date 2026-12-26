@@ -684,6 +684,85 @@
   line-height: 1.55;
 }
 
+/* Featured Major Coursework Grid inside Education Section */
+.coursework-card {
+  border-left: 3px solid var(--accent);
+}
+
+.coursework-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.coursework-head > div {
+  flex: 1;
+  min-width: 0;
+}
+
+.coursework-head .badge {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.coursework-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.coursework-item {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 14px 16px;
+  border-radius: 12px;
+  background: var(--blue-50);
+  border: 1px solid var(--blue-100);
+  transition: transform var(--transition-fast), border-color var(--transition-fast), box-shadow var(--transition-fast);
+}
+
+.coursework-item:hover {
+  transform: translateY(-2px);
+  border-color: var(--tech-border-active, var(--blue-200));
+  box-shadow: var(--shadow-card-hover);
+}
+
+.coursework-item-top {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.coursework-item-top .badge {
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.coursework-item-title {
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: var(--blue-900);
+  line-height: 1.35;
+}
+
+.coursework-item-desc {
+  font-size: 0.86rem;
+  color: var(--text-on-surface-muted);
+  line-height: 1.55;
+}
+
+.coursework-item-proj {
+  font-size: 0.84rem;
+  font-weight: 700;
+  color: var(--green-700);
+  line-height: 1.48;
+  margin-top: 2px;
+}
+
 /* Skills Grid (Spacious 2x2) */
 .skills-grid {
   display: grid;

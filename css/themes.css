@@ -85,14 +85,20 @@
 }
 
 [data-theme="dark"] .soft-skill-item,
-[data-theme="dark"] .academic-item {
+[data-theme="dark"] .academic-item,
+[data-theme="dark"] .coursework-item {
   background: rgba(143, 184, 222, 0.08);
   border-color: rgba(143, 184, 222, 0.16);
   color: #F1F5F9;
 }
 
-[data-theme="dark"] .academic-item-title {
+[data-theme="dark"] .academic-item-title,
+[data-theme="dark"] .coursework-item-title {
   color: #F8FAFC;
+}
+
+[data-theme="dark"] .coursework-item-proj {
+  color: #6CC7AC;
 }
 
 [data-theme="dark"] .soft-skill-dot,

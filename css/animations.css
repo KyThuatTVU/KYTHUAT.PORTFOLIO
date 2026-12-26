@@ -621,6 +621,7 @@
 }
 
 .edu-card:hover,
+.coursework-card:hover,
 .timeline-card.current:hover {
   border-left-color: var(--accent);
 }
