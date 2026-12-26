@@ -1,7 +1,7 @@
 /**
  * Projects Module
  * Bố cục thẻ ngang tối giản kiểu kỹ sư (không dùng ảnh minh họa giả),
- * phân tách rõ: Đồ án tốt nghiệp (1) & Dự án thực hiện cho khách hàng (5).
+ * phân tách rõ: Đồ án tốt nghiệp (1) & Dự án thực hiện cho khách hàng (7).
  */
 window.PortfolioProjects = (() => {
   const GROUPS = [
@@ -188,8 +188,41 @@ window.PortfolioProjects = (() => {
       }
     },
     {
-      id: 'thaovy-bus',
+      id: 'happykids-hr',
       number: '06',
+      category: 'client',
+      github: 'https://github.com/KyThuatTVU',
+      techs: ['Node.js', 'Express.js', 'MySQL', 'Multi-Branch', 'HR Management'],
+      vi: {
+        categoryLabel: 'Dự án khách hàng',
+        title: 'Phần mềm quản lý nhân viên HappyKidsCK (Cơ sở Tân Nhựt & Càng Long)',
+        summary: 'Hệ thống quản lý hồ sơ nhân sự, phân ca, theo dõi làm việc và tổng hợp dữ liệu tập trung cho 2 cơ sở Tân Nhựt và Càng Long của HappyKidsCK.',
+        role: 'Phân tích nghiệp vụ & Phát triển phần mềm (Giám sát: Bà Nguyễn Thị Kiều – Giám đốc HappyKidsCK)',
+        problem: 'Vận hành song song 2 cơ sở Tân Nhựt và Càng Long khiến việc tổng hợp hồ sơ nhân viên, phân công nhân sự và báo cáo gặp khó khăn khi quản lý rời rạc.',
+        solution: 'Xây dựng phần mềm quản lý nhân viên đa cơ sở tập trung, phân tách rõ dữ liệu từng chi nhánh và hỗ trợ ban giám đốc theo dõi, tổng hợp nhanh chóng.',
+        highlights: [
+          'Thực hiện dưới sự giám sát trực tiếp của Giám đốc: Bà Nguyễn Thị Kiều (Trung tâm HappyKidsCK).',
+          'Quản lý tập trung hồ sơ nhân viên, phân công công việc và theo dõi nhân sự tại 2 cơ sở Tân Nhựt và Càng Long.',
+          'Chuẩn hóa dữ liệu nhân sự liên cơ sở, giúp tra cứu nhanh và hỗ trợ tổng hợp báo cáo quản trị chính xác.'
+        ]
+      },
+      en: {
+        categoryLabel: 'Client Project',
+        title: 'HappyKidsCK Employee Management Software (Tan Nhut & Cang Long Branches)',
+        summary: 'Centralized HR management software handling staff profiles, scheduling, and cross-branch reporting for HappyKidsCK Tan Nhut and Cang Long branches.',
+        role: 'Business Analysis & Software Development (Supervisor: Ms. Nguyen Thi Kieu – Director, HappyKidsCK)',
+        problem: 'Operating two branches simultaneously (Tan Nhut and Cang Long) made staff tracking, scheduling, and consolidated HR reporting difficult across separate records.',
+        solution: 'Developed a centralized multi-branch employee management system separating branch records while providing unified director-level oversight and reporting.',
+        highlights: [
+          'Supervised directly by Director Ms. Nguyen Thi Kieu (HappyKidsCK Center).',
+          'Centralized employee records, shift assignments, and HR tracking across both Tan Nhut and Cang Long branches.',
+          'Standardized cross-branch HR data for rapid lookup and accurate management reporting.'
+        ]
+      }
+    },
+    {
+      id: 'thaovy-bus',
+      number: '07',
       category: 'client',
       github: 'https://github.com/KyThuatTVU',
       techs: ['React', 'Tailwind CSS', 'JavaScript', 'RESTful API', 'Responsive UI'],
@@ -217,6 +250,39 @@ window.PortfolioProjects = (() => {
           'Clear listing of bus routes, departure schedules, pickup/drop-off points, and contact info.',
           'Mobile-first trip lookup and streamlined ticket reservation flow.',
           'Fast, clean interface strengthening brand credibility.'
+        ]
+      }
+    },
+    {
+      id: 'ilingo-students',
+      number: '08',
+      category: 'client',
+      github: 'https://github.com/KyThuatTVU',
+      techs: ['Google Apps Script', 'Google Sheets', 'JavaScript', 'HTML5 / CSS3', 'Automation'],
+      vi: {
+        categoryLabel: 'Dự án khách hàng',
+        title: 'Phần mềm App Script Quản lý Học viên – Trung tâm Ngoại ngữ iLINGO',
+        summary: 'Phần mềm phát triển trên nền tảng Google Apps Script hỗ trợ quản lý hồ sơ học viên, lớp học và tự động hóa quy trình vận hành cho Trung tâm Ngoại ngữ iLINGO.',
+        role: 'Phân tích nghiệp vụ & Phát triển phần mềm (Giám sát: Ông Huỳnh Văn Diễn – Giám đốc Trung tâm Ngoại ngữ iLINGO)',
+        problem: 'Quản lý danh sách học viên, phân lớp và tổng hợp dữ liệu thủ công trên nhiều bảng tính rời rạc dễ phát sinh sai sót và tốn thời gian tra cứu.',
+        solution: 'Xây dựng ứng dụng web nội bộ bằng Google Apps Script kết nối trực tiếp Google Sheets giúp nhập liệu chuẩn hóa, tra cứu nhanh và tự động tổng hợp báo cáo.',
+        highlights: [
+          'Thực hiện dưới sự giám sát trực tiếp của Giám đốc: Ông Huỳnh Văn Diễn (Trung tâm Ngoại ngữ iLINGO).',
+          'Số hóa quản lý hồ sơ học viên, xếp lớp, lịch học và theo dõi trạng thái học tập tập trung.',
+          'Tự động hóa thao tác xử lý dữ liệu và xuất báo cáo ngay trên hệ sinh thái Google Workspace, tiết kiệm chi phí hạ tầng.'
+        ]
+      },
+      en: {
+        categoryLabel: 'Client Project',
+        title: 'Apps Script Student Management Software – iLINGO Foreign Language Center',
+        summary: 'Google Apps Script web application streamlining student records, class rosters, and automated operational workflows for iLINGO Foreign Language Center.',
+        role: 'Business Analysis & Software Development (Supervisor: Mr. Huynh Van Dien – Director, iLINGO Foreign Language Center)',
+        problem: 'Managing student profiles, class assignments, and summaries manually across disconnected spreadsheets led to errors and slow lookups.',
+        solution: 'Built an internal Google Apps Script web app integrated with Google Sheets for standardized data entry, fast search, and automated reporting.',
+        highlights: [
+          'Supervised by Director Mr. Huynh Van Dien at iLINGO Foreign Language Center.',
+          'Digitized student profiles, class grouping, schedules, and enrollment status tracking.',
+          'Automated data workflows and reporting directly on Google Workspace with zero extra server overhead.'
         ]
       }
     }
