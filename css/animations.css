@@ -32,47 +32,468 @@
   }
 }
 
-/* Page Loader (Tech Ring) */
-.page-loader {
+/* ==========================================================================
+   Cinematic 3D Human-Machine AI Technology Intro (Hollywood VFX Style)
+   - Deep midnight navy & black cinema space (#02050d)
+   - Ultra-photorealistic industrial robotic hand (left) & real human hand (right)
+   - Refined dark transparent smoked-glass "AI" interface (gradual illumination)
+   - Slow physically eased convergence, cinematic camera push-in & subtle blue flash
+   ========================================================================== */
+.page-loader.ai-loader {
   position: fixed;
   inset: 0;
   z-index: 2500;
-  background: var(--bg-page);
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  justify-content: center;
-  gap: 12px;
-  transition: opacity 0.3s ease, visibility 0.3s ease;
+  background: radial-gradient(ellipse 92% 68% at 50% 42%, #071d46 0%, #030d24 52%, #01040d 100%);
+  overflow: hidden;
+  transition:
+    opacity 0.68s cubic-bezier(0.22, 1, 0.36, 1),
+    visibility 0.68s ease;
 }
 
-.page-loader.hidden {
+.page-loader.ai-loader.hidden {
   opacity: 0;
   visibility: hidden;
   pointer-events: none;
 }
 
-.loader-spinner {
+/* Slow Cinematic Camera Push-In toward the central AI interface */
+.ai-cinema-camera {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transform-origin: 50% 44%;
+  will-change: transform;
+  animation: aiCameraPush 3.1s cubic-bezier(0.25, 0.1, 0.25, 1) forwards;
+}
+
+.page-loader.ai-loader.is-flashing .ai-cinema-camera {
+  transform: scale(1.135);
+  transition: transform 0.62s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@keyframes aiCameraPush {
+  0% {
+    transform: scale(1);
+  }
+  100% {
+    transform: scale(1.085);
+  }
+}
+
+.ai-space-canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+  pointer-events: none;
+  display: block;
+}
+
+/* Subtle Hollywood Anamorphic Vignette for Depth of Field */
+.ai-cinema-vignette {
+  position: absolute;
+  inset: 0;
+  z-index: 4;
+  pointer-events: none;
+  background: radial-gradient(
+    ellipse 74% 66% at 50% 45%,
+    rgba(2, 8, 20, 0) 48%,
+    rgba(1, 4, 11, 0.46) 82%,
+    rgba(0, 2, 7, 0.82) 100%
+  );
+}
+
+/* Ultra-Wide 21:9 Composition Stage — Forearms stay seamlessly anchored to screen edges */
+.ai-touch-stage {
+  position: relative;
+  z-index: 3;
+  width: 100vw;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  margin-top: -5vh;
+  pointer-events: none;
+}
+
+.ai-hand {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  position: relative;
+  z-index: 3;
+  will-change: transform, opacity;
+}
+
+.ai-hand-left {
+  justify-content: flex-end;
+  padding-right: clamp(12px, 2.2vw, 34px);
+  animation: aiHandLeftApproach 2.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.ai-hand-right {
+  justify-content: flex-start;
+  padding-left: clamp(12px, 2.2vw, 34px);
+  animation: aiHandRightApproach 2.35s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes aiHandLeftApproach {
+  0% {
+    opacity: 0;
+    transform: translate3d(-78px, 0, 0);
+  }
+  18% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+@keyframes aiHandRightApproach {
+  0% {
+    opacity: 0;
+    transform: translate3d(78px, 0, 0);
+  }
+  18% {
+    opacity: 1;
+  }
+  100% {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.ai-hand-img {
+  width: 100%;
+  height: auto;
+  display: block;
+  user-select: none;
+  pointer-events: none;
+}
+
+/* Exact vertical alignment from measured fingertip coordinates (Robot TipY=16.6%, Human TipY=27.1%) */
+.ai-hand-left .ai-hand-img {
+  transform: translateY(33.4%);
+  filter:
+    contrast(1.04)
+    saturate(0.96)
+    drop-shadow(10px 0 22px rgba(56, 189, 248, 0.14))
+    drop-shadow(0 26px 36px rgba(0, 3, 10, 0.72));
+}
+
+.ai-hand-right .ai-hand-img {
+  transform: translateY(22.9%);
+  filter:
+    contrast(1.03)
+    saturate(0.95)
+    drop-shadow(-10px 0 20px rgba(56, 189, 248, 0.13))
+    drop-shadow(0 26px 36px rgba(0, 3, 10, 0.72));
+}
+
+/* Central Refined Dark Transparent Holographic Glass "AI" Interface */
+.ai-glass-core {
+  position: relative;
+  z-index: 5;
+  width: clamp(82px, 8.8vw, 126px);
+  aspect-ratio: 1 / 1;
+  display: grid;
+  place-items: center;
+  animation: aiGlassActivate 2.45s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes aiGlassActivate {
+  0% {
+    opacity: 0.24;
+    transform: scale(0.92);
+  }
+  42% {
+    opacity: 0.68;
+    transform: scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.ai-glass-aura {
+  position: absolute;
+  inset: -44%;
+  border-radius: 50%;
+  background: radial-gradient(
+    circle,
+    rgba(56, 189, 248, 0.34) 0%,
+    rgba(14, 116, 204, 0.14) 42%,
+    rgba(2, 12, 32, 0) 72%
+  );
+  filter: blur(12px);
+  pointer-events: none;
+  animation: aiAuraBreathe 2.4s ease-in-out infinite alternate;
+}
+
+@keyframes aiAuraBreathe {
+  0% {
+    opacity: 0.62;
+    transform: scale(0.94);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+}
+
+/* Restrained Anamorphic Horizontal Specular Reflection */
+.ai-glass-beam-h {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: clamp(220px, 34vw, 520px);
+  height: 2px;
+  transform: translate(-50%, -50%);
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(56, 189, 248, 0.14) 24%,
+    rgba(186, 230, 253, 0.68) 50%,
+    rgba(56, 189, 248, 0.14) 76%,
+    transparent 100%
+  );
+  filter: blur(1.2px);
+  pointer-events: none;
+  opacity: 0.78;
+}
+
+.ai-glass-panel {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: 14px;
+  display: grid;
+  place-items: center;
+  background: linear-gradient(
+    145deg,
+    rgba(10, 26, 54, 0.62) 0%,
+    rgba(4, 12, 28, 0.78) 56%,
+    rgba(7, 22, 46, 0.68) 100%
+  );
+  border: 1px solid rgba(148, 218, 255, 0.36);
+  box-shadow:
+    inset 0 1px 0 rgba(224, 247, 255, 0.28),
+    inset 0 -1px 0 rgba(56, 189, 248, 0.18),
+    inset 0 0 26px rgba(14, 165, 233, 0.14),
+    0 0 28px rgba(14, 165, 233, 0.24),
+    0 14px 36px rgba(0, 4, 12, 0.68);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  overflow: hidden;
+}
+
+/* Precision Micro-Etched Optical Corner Ticks */
+.ai-glass-corner {
+  position: absolute;
+  width: 9px;
+  height: 9px;
+  border-color: rgba(186, 230, 253, 0.72);
+  border-style: solid;
+  pointer-events: none;
+}
+
+.ai-gc-tl {
+  top: 6px;
+  left: 6px;
+  border-width: 1.5px 0 0 1.5px;
+  border-top-left-radius: 3px;
+}
+
+.ai-gc-tr {
+  top: 6px;
+  right: 6px;
+  border-width: 1.5px 1.5px 0 0;
+  border-top-right-radius: 3px;
+}
+
+.ai-gc-bl {
+  bottom: 6px;
+  left: 6px;
+  border-width: 0 0 1.5px 1.5px;
+  border-bottom-left-radius: 3px;
+}
+
+.ai-gc-br {
+  bottom: 6px;
+  right: 6px;
+  border-width: 0 1.5px 1.5px 0;
+  border-bottom-right-radius: 3px;
+}
+
+/* Subtle Diagonal Glass Specular Reflection */
+.ai-glass-sheen {
+  position: absolute;
+  inset: -35%;
+  background: linear-gradient(
+    128deg,
+    transparent 34%,
+    rgba(224, 247, 255, 0.13) 47%,
+    rgba(255, 255, 255, 0.04) 53%,
+    transparent 64%
+  );
+  transform: translateX(-18%);
+  animation: aiGlassSheenSweep 2.6s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+  pointer-events: none;
+}
+
+@keyframes aiGlassSheenSweep {
+  0% {
+    transform: translateX(-42%);
+    opacity: 0.35;
+  }
+  100% {
+    transform: translateX(28%);
+    opacity: 0.9;
+  }
+}
+
+.ai-glass-text {
+  position: relative;
+  z-index: 2;
+  font-family: var(--font-heading);
+  font-size: clamp(1.75rem, 3.1vw, 2.75rem);
+  font-weight: 700;
+  letter-spacing: 0.09em;
+  text-indent: 0.09em;
+  color: #EBF8FF;
+  text-shadow:
+    0 0 10px rgba(186, 230, 253, 0.82),
+    0 0 24px rgba(56, 189, 248, 0.52),
+    0 0 42px rgba(2, 132, 199, 0.32);
+  animation: aiTextIlluminate 2.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+@keyframes aiTextIlluminate {
+  0% {
+    opacity: 0.32;
+    text-shadow:
+      0 0 4px rgba(125, 211, 252, 0.3),
+      0 0 12px rgba(14, 165, 233, 0.2);
+  }
+  100% {
+    opacity: 1;
+    text-shadow:
+      0 0 10px rgba(224, 247, 255, 0.9),
+      0 0 26px rgba(56, 189, 248, 0.62),
+      0 0 48px rgba(2, 132, 199, 0.36);
+  }
+}
+
+/* Subtle Optical Blue Transition Flash before revealing Portfolio */
+.ai-transition-flash {
+  position: absolute;
+  inset: 0;
+  z-index: 6;
+  pointer-events: none;
+  opacity: 0;
+  background: radial-gradient(
+    circle at 50% 44%,
+    rgba(224, 247, 255, 0.72) 0%,
+    rgba(56, 189, 248, 0.36) 34%,
+    rgba(6, 28, 66, 0.18) 70%,
+    rgba(2, 8, 22, 0) 100%
+  );
+  transition: opacity 0.36s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.page-loader.ai-loader.is-flashing .ai-transition-flash {
+  opacity: 0.64;
+}
+
+/* Minimal Icon-Only Skip Button (No Extra Text Inside Cinematic Frame) */
+.ai-loader-skip {
+  position: absolute;
+  top: 20px;
+  right: 22px;
+  z-index: 8;
   width: 36px;
   height: 36px;
-  border-radius: 50%;
-  border: 2.5px solid var(--blue-100);
-  border-top-color: var(--accent);
-  border-right-color: var(--blue-600);
-  animation: spin 0.65s linear infinite;
+  border-radius: 999px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(6, 18, 38, 0.42);
+  border: 1px solid rgba(148, 218, 255, 0.22);
+  color: rgba(186, 230, 253, 0.72);
+  cursor: pointer;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease, transform 0.2s ease;
 }
 
-.loader-text {
-  font-size: 0.78rem;
-  font-weight: 800;
-  letter-spacing: 0.14em;
-  color: var(--blue-800);
-  text-transform: uppercase;
+.ai-loader-skip svg {
+  width: 16px;
+  height: 16px;
 }
 
-@keyframes spin {
-  to {
-    transform: rotate(360deg);
+.ai-loader-skip:hover {
+  background: rgba(14, 165, 233, 0.2);
+  border-color: rgba(148, 218, 255, 0.55);
+  color: #FFFFFF;
+  transform: translateX(2px);
+}
+
+/* Ultra-Thin Hairline Progress Bar Along Bottom Edge */
+.ai-loader-hairline {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  height: 2px;
+  z-index: 8;
+  background: rgba(148, 163, 184, 0.08);
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.ai-loader-bar {
+  width: 0%;
+  height: 100%;
+  background: linear-gradient(90deg, rgba(14, 116, 204, 0.4) 0%, #38BDF8 72%, #E0F7FF 100%);
+  box-shadow: 0 0 10px rgba(56, 189, 248, 0.65);
+  transition: width 0.08s linear;
+}
+
+@media (max-width: 768px) {
+  .ai-touch-stage {
+    margin-top: -2vh;
+  }
+
+  .ai-hand-left {
+    padding-right: 10px;
+  }
+
+  .ai-hand-right {
+    padding-left: 10px;
+  }
+
+  .ai-glass-core {
+    width: clamp(68px, 18vw, 96px);
+  }
+
+  .ai-glass-panel {
+    border-radius: 10px;
+  }
+
+  .ai-glass-text {
+    font-size: clamp(1.4rem, 5.2vw, 2rem);
+  }
+
+  .ai-loader-skip {
+    top: 14px;
+    right: 14px;
+    width: 34px;
+    height: 34px;
   }
 }
 
@@ -743,7 +1164,9 @@
   .tech-reveal-beam,
   .portrait-frame::after,
   .section-eyebrow-dot::after,
-  .hero-eyebrow-text::after {
+  .hero-eyebrow-text::after,
+  .ai-touch-stage,
+  .ai-space-canvas {
     display: none;
   }
 

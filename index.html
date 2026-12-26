@@ -67,10 +67,75 @@
 
   <a class="skip-link" href="#main-content" data-i18n="a11y.skip">Chuyển đến nội dung chính</a>
 
-  <!-- Loading Overlay -->
-  <div class="page-loader" id="pageLoader" role="status" aria-live="polite">
-    <div class="loader-spinner" aria-hidden="true"></div>
-    <span class="loader-text">Loading...</span>
+  <!-- Cinematic 3D Human-Machine AI Intro Overlay -->
+  <div class="page-loader ai-loader" id="pageLoader" role="status" aria-live="polite" aria-label="Đang khởi chạy giao diện AI">
+    <!-- Cinematic Camera Push-In Container -->
+    <div class="ai-cinema-camera" id="aiCinemaCamera" aria-hidden="true">
+      <!-- Volumetric Blue Beams, Reflective Perspective Grid, Left-to-Right Fiber Optics & Fingertip Energy Pulse -->
+      <canvas class="ai-space-canvas" id="aiLoaderFx"></canvas>
+
+      <!-- Subtle Cinematic Vignette & Depth Atmosphere -->
+      <div class="ai-cinema-vignette"></div>
+
+      <!-- Ultra-Wide 21:9 Stage: Industrial Robotic Hand (Left) <-> Dark Glass "AI" Interface <-> Real Human Hand (Right) -->
+      <div class="ai-touch-stage" id="aiTouchStage">
+        <!-- Left Third: Photorealistic Industrial Robotic Hand -->
+        <div class="ai-hand ai-hand-left" id="aiHandLeft">
+          <img
+            src="assets/images/ai-hand-robot.png"
+            alt=""
+            class="ai-hand-img"
+            width="1197"
+            height="414"
+            decoding="sync"
+            fetchpriority="high"
+          >
+        </div>
+
+        <!-- Center: Refined Dark Transparent Holographic Glass "AI" Interface -->
+        <div class="ai-glass-core" id="aiChipCore">
+          <div class="ai-glass-aura"></div>
+          <div class="ai-glass-beam-h"></div>
+          <div class="ai-glass-panel">
+            <span class="ai-glass-corner ai-gc-tl"></span>
+            <span class="ai-glass-corner ai-gc-tr"></span>
+            <span class="ai-glass-corner ai-gc-bl"></span>
+            <span class="ai-glass-corner ai-gc-br"></span>
+            <span class="ai-glass-sheen"></span>
+            <span class="ai-glass-text">AI</span>
+          </div>
+        </div>
+
+        <!-- Right Third: Photorealistic Real Human Hand -->
+        <div class="ai-hand ai-hand-right" id="aiHandRight">
+          <img
+            src="assets/images/ai-hand-human.png"
+            alt=""
+            class="ai-hand-img"
+            width="1085"
+            height="410"
+            decoding="sync"
+            fetchpriority="high"
+          >
+        </div>
+      </div>
+    </div>
+
+    <!-- Subtle Optical Blue Transition Flash -->
+    <div class="ai-transition-flash" id="aiTransitionFlash" aria-hidden="true"></div>
+
+    <!-- Minimal Icon-Only Skip Control (Preserves Strictly "AI"-Only Scene) -->
+    <button type="button" class="ai-loader-skip" id="skipLoaderBtn" aria-label="Bỏ qua phần mở đầu">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M5 12h14"></path>
+        <path d="m13 5 7 7-7 7"></path>
+      </svg>
+    </button>
+
+    <!-- Ultra-Thin Bottom Progress Hairline -->
+    <div class="ai-loader-hairline" aria-hidden="true">
+      <div class="ai-loader-bar" id="aiLoaderBar"></div>
+    </div>
   </div>
 
   <!-- Reading Progress Bar -->
@@ -439,13 +504,13 @@
               </ul>
             </article>
 
-            <article class="card timeline-card reveal reveal-delay-1">
+            <article class="card timeline-card current reveal reveal-delay-1">
               <div class="timeline-head">
                 <div>
                   <h3 class="card-title" style="margin-bottom:2px;" data-i18n="exp.teachTitle">Giáo viên dạy trẻ tiền tiểu học</h3>
                   <p class="timeline-org" data-i18n="exp.teachOrg">Trung tâm Phát triển &amp; Giáo dục HappyKidsCK</p>
                 </div>
-                <span class="badge badge-blue" data-i18n="exp.teachTime">Giảng dạy</span>
+                <span class="badge badge-solid-blue" data-i18n="exp.teachTime">Hiện tại</span>
               </div>
               <ul class="bullet-list">
                 <li data-i18n="exp.teachB1">Trực tiếp giảng dạy, rèn luyện kỹ năng đọc – viết, tư duy cơ bản và chuẩn bị hành trang vào lớp 1 cho trẻ tiền tiểu học.</li>
@@ -459,7 +524,7 @@
                   <h3 class="card-title" style="margin-bottom:2px;" data-i18n="exp.hkHrTitle">Phần mềm Quản lý Nhân viên HappyKidsCK (2 cơ sở Tân Nhựt &amp; Càng Long)</h3>
                   <p class="timeline-org" data-i18n="exp.hkOrg">Trung tâm Phát triển &amp; Giáo dục HappyKidsCK</p>
                 </div>
-                <span class="badge badge-blue" data-i18n="exp.hkTime">Dự án thực tế</span>
+                <span class="badge badge-blue" data-i18n="exp.hkTime">01/10/2026 – 01/12/2026</span>
               </div>
               <ul class="bullet-list">
                 <li data-i18n="exp.hkSup">Người giám sát: Bà Nguyễn Thị Kiều – Giám đốc Trung tâm Phát triển &amp; Giáo dục HappyKidsCK.</li>
@@ -473,7 +538,7 @@
                   <h3 class="card-title" style="margin-bottom:2px;" data-i18n="exp.hkStdTitle">Phần mềm Quản lý Học viên &amp; Phần mềm Điểm danh HappyKidsCK</h3>
                   <p class="timeline-org" data-i18n="exp.hkOrg">Trung tâm Phát triển &amp; Giáo dục HappyKidsCK</p>
                 </div>
-                <span class="badge badge-blue" data-i18n="exp.hkTime">Dự án thực tế</span>
+                <span class="badge badge-blue" data-i18n="exp.hkTime">01/10/2026 – 01/12/2026</span>
               </div>
               <ul class="bullet-list">
                 <li data-i18n="exp.hkSup">Người giám sát: Bà Nguyễn Thị Kiều – Giám đốc Trung tâm Phát triển &amp; Giáo dục HappyKidsCK.</li>
@@ -501,7 +566,7 @@
                   <h3 class="card-title" style="margin-bottom:2px;" data-i18n="exp.ilingoTitle">Phần mềm App Script Quản lý Học viên</h3>
                   <p class="timeline-org" data-i18n="exp.ilingoOrg">Trung tâm Ngoại ngữ iLINGO</p>
                 </div>
-                <span class="badge badge-blue" data-i18n="exp.ilingoTime">Dự án thực tế</span>
+                <span class="badge badge-blue" data-i18n="exp.ilingoTime">20/12/2026 – 10/01/2027</span>
               </div>
               <ul class="bullet-list">
                 <li data-i18n="exp.ilingoB1">Người giám sát: Ông Huỳnh Văn Diển – Giám đốc Trung tâm Ngoại ngữ iLINGO.</li>
@@ -515,7 +580,7 @@
                   <h3 class="card-title" style="margin-bottom:2px;" data-i18n="exp.thaovyTitle">Website Giới thiệu và Quản lý Nhà xe Thảo Vy</h3>
                   <p class="timeline-org" data-i18n="exp.thaovyOrg">Nhà xe Thảo Vy</p>
                 </div>
-                <span class="badge badge-blue" data-i18n="exp.thaovyTime">Dự án thực tế</span>
+                <span class="badge badge-blue" data-i18n="exp.thaovyTime">03/09/2025 – 25/12/2025</span>
               </div>
               <ul class="bullet-list">
                 <li data-i18n="exp.thaovyB1">Người giám sát: Anh Duy Phong – Chủ Nhà xe Thảo Vy.</li>
