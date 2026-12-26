@@ -101,6 +101,11 @@
   color: #6CC7AC;
 }
 
+[data-theme="dark"] .coursework-item-lecturer {
+  color: #8FB8DE;
+  border-top-color: rgba(143, 184, 222, 0.16);
+}
+
 [data-theme="dark"] .privacy-note {
   background: rgba(27, 138, 107, 0.12);
   border-color: rgba(74, 208, 167, 0.24);

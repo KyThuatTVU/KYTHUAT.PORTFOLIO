@@ -771,6 +771,16 @@
   margin-top: 2px;
 }
 
+.coursework-item-lecturer {
+  font-size: 0.81rem;
+  font-weight: 600;
+  color: var(--blue-700);
+  line-height: 1.48;
+  margin-top: auto;
+  padding-top: 6px;
+  border-top: 1px dashed var(--blue-100);
+}
+
 /* Confidentiality / Privacy Notice Banner (Experience & Projects) */
 .privacy-note {
   display: flex;
