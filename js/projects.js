@@ -230,10 +230,11 @@ window.PortfolioProjects = (() => {
         categoryLabel: 'Dự án khách hàng',
         title: 'Website Nhà xe Thảo Vy',
         summary: 'Website giới thiệu dịch vụ vận tải hành khách, tra cứu tuyến đường, lịch xuất bến và hỗ trợ đặt vé trực tuyến.',
-        role: 'Thiết kế hệ thống & Phát triển ứng dụng web',
+        role: 'Thiết kế hệ thống & Phát triển ứng dụng web (Giám sát: Anh Duy Phong – Chủ Nhà xe Thảo Vy)',
         problem: 'Hành khách cần kênh tra cứu lịch trình minh bạch và đặt chỗ nhanh chóng thay vì chỉ liên hệ qua điện thoại truyền thống.',
         solution: 'Xây dựng ứng dụng web với luồng tìm chuyến, xem lộ trình và gửi yêu cầu đặt vé tinh gọn, thân thiện trên thiết bị di động.',
         highlights: [
+          'Thực hiện dưới sự giám sát trực tiếp của Anh Duy Phong – Chủ Nhà xe Thảo Vy.',
           'Hiển thị rõ ràng danh sách tuyến xe, giờ khởi hành, điểm đón/trả và thông tin liên hệ nhà xe.',
           'Xây dựng luồng tìm chuyến và gửi yêu cầu đặt vé tinh gọn, dễ thao tác trên điện thoại.',
           'Thiết kế giao diện trực quan, tốc độ tải nhanh giúp nâng cao độ tin cậy thương hiệu.'
@@ -243,10 +244,11 @@ window.PortfolioProjects = (() => {
         categoryLabel: 'Client Project',
         title: 'Thao Vy Coach Lines Website',
         summary: 'Passenger transport website for browsing routes, departure times, and submitting online ticket bookings.',
-        role: 'System Design & Web Application Development',
+        role: 'System Design & Web Application Development (Supervisor: Mr. Duy Phong – Owner, Thao Vy Coach Lines)',
         problem: 'Passengers needed a transparent digital channel to check schedules and reserve seats beyond phone calls.',
         solution: 'Built a mobile-friendly booking website with clear route timetables and a streamlined reservation flow.',
         highlights: [
+          'Supervised directly by Mr. Duy Phong – Owner of Thao Vy Coach Lines.',
           'Clear listing of bus routes, departure schedules, pickup/drop-off points, and contact info.',
           'Mobile-first trip lookup and streamlined ticket reservation flow.',
           'Fast, clean interface strengthening brand credibility.'
