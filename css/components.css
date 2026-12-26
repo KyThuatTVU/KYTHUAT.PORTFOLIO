@@ -684,8 +684,9 @@
   line-height: 1.55;
 }
 
-/* Featured Major Coursework Grid inside Education Section */
+/* Featured Major Coursework Grid below Projects */
 .coursework-card {
+  margin-top: 28px;
   border-left: 3px solid var(--accent);
 }
 
