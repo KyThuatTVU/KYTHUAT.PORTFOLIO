@@ -25,7 +25,9 @@ window.SITE_CONFIG = Object.freeze({
     tiktokHandle: '@techcungan',
     tiktokUrl: 'https://www.tiktok.com/@techcungan',
     tiktokStatusVi: '@techcungan',
-    tiktokStatusEn: '@techcungan'
+    tiktokStatusEn: '@techcungan',
+    zaloPhone: '0388853044',
+    zaloUrl: 'https://zalo.me/0388853044'
   },
   cv: {
     // Có thể thay bằng đường dẫn file PDF chính thức: 'assets/documents/cv/Nguyen-Huynh-Ky-Thuat-CV.pdf'

@@ -80,6 +80,26 @@ window.PortfolioContact = (() => {
     );
   }
 
+  function handleZaloAction(event) {
+    const cfg = window.SITE_CONFIG;
+    const isEn = window.PortfolioLanguage.getLang() === 'en';
+    const zaloPhone = (cfg && cfg.contact && cfg.contact.zaloPhone) || '0388853044';
+    const zaloUrl = (cfg && cfg.contact && cfg.contact.zaloUrl) || `https://zalo.me/${zaloPhone}`;
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      navigator.clipboard.writeText(zaloPhone).catch(() => {});
+    }
+    window.PortfolioUtils.showToast(
+      isEn ? `Zalo copied: ${zaloPhone}` : `Đã sao chép số Zalo: ${zaloPhone}`,
+      3200
+    );
+
+    if (event && event.currentTarget && event.currentTarget.tagName === 'A') {
+      return;
+    }
+    window.open(zaloUrl, '_blank', 'noopener,noreferrer');
+  }
+
   function init() {
     const cvBtn = document.getElementById('downloadCvBtn');
     if (cvBtn) cvBtn.addEventListener('click', handleCvDownload);
@@ -89,6 +109,9 @@ window.PortfolioContact = (() => {
 
     const tiktokBtn = document.getElementById('tiktokActionBtn');
     if (tiktokBtn) tiktokBtn.addEventListener('click', handleTiktokAction);
+
+    const zaloBtn = document.getElementById('zaloActionBtn');
+    if (zaloBtn) zaloBtn.addEventListener('click', handleZaloAction);
   }
 
   return { init };
