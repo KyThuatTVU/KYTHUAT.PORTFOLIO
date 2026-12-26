@@ -86,6 +86,8 @@ window.PortfolioLanguage = (() => {
       'edu.badge': 'Học vấn',
       'edu.school': 'Đại học Trà Vinh',
       'edu.degree': 'Kỹ sư Công nghệ thông tin',
+      'edu.gpaLabel': 'GPA tích lũy',
+      'edu.gpaNote': 'Thang điểm 4.0',
       'edu.thesisLabel': 'Đồ án tốt nghiệp',
       'edu.thesisNote': 'Đánh giá xuất sắc',
 
@@ -280,6 +282,8 @@ window.PortfolioLanguage = (() => {
       'edu.badge': 'Education',
       'edu.school': 'Tra Vinh University',
       'edu.degree': 'Bachelor of Engineering in Information Technology',
+      'edu.gpaLabel': 'Cumulative GPA',
+      'edu.gpaNote': '4.0 Scale',
       'edu.thesisLabel': 'Graduation Thesis',
       'edu.thesisNote': 'Distinction evaluation',
 

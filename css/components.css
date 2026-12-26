@@ -536,8 +536,16 @@
   color: #0F6E5B;
 }
 
+.edu-scores {
+  display: flex;
+  align-items: stretch;
+  gap: 12px;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+}
+
 .edu-score-box {
-  padding: 16px 22px;
+  padding: 15px 20px;
   border-radius: 14px;
   background: #FFFFFF;
   border: 1px solid rgba(15, 110, 91, 0.2);
@@ -545,9 +553,9 @@
   display: flex;
   align-items: center;
   justify-content: space-between;
-  gap: 22px;
+  gap: 18px;
   flex-shrink: 0;
-  min-width: 268px;
+  min-width: 228px;
 }
 
 .edu-score-meta {

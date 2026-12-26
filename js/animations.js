@@ -117,8 +117,11 @@ window.PortfolioAnimations = (() => {
     const firstNode = scoreEl.firstChild;
     if (!firstNode || firstNode.nodeType !== Node.TEXT_NODE) return;
 
-    const targetValue = parseFloat((firstNode.textContent || '').trim());
+    const rawText = (firstNode.textContent || '').trim();
+    const targetValue = parseFloat(rawText);
     if (Number.isNaN(targetValue)) return;
+    const decimalPart = rawText.split('.')[1];
+    const decimals = decimalPart ? decimalPart.length : 1;
 
     const duration = 850;
     const startTime = performance.now();
@@ -127,12 +130,12 @@ window.PortfolioAnimations = (() => {
       const progress = Math.min(1, (now - startTime) / duration);
       const eased = 1 - Math.pow(1 - progress, 3);
       const current = targetValue * eased;
-      firstNode.textContent = current.toFixed(1);
+      firstNode.textContent = current.toFixed(decimals);
 
       if (progress < 1) {
         window.requestAnimationFrame(step);
       } else {
-        firstNode.textContent = targetValue.toFixed(1);
+        firstNode.textContent = targetValue.toFixed(decimals);
       }
     }
 
@@ -242,10 +245,12 @@ window.PortfolioAnimations = (() => {
       window.setTimeout(() => scrambleDecode(techTitle, 380), baseDelay + 60);
     }
 
-    // Đếm số kỹ thuật 9.8/10 cho thẻ Học vấn
-    const scoreEl = target.querySelector('.edu-score-num');
-    if (scoreEl) {
-      window.setTimeout(() => animateScoreCounter(scoreEl), 120);
+    // Đếm số kỹ thuật (GPA 3.01/4.0 & Đồ án 9.8/10) cho thẻ Học vấn
+    const scoreEls = target.querySelectorAll('.edu-score-num');
+    if (scoreEls.length) {
+      scoreEls.forEach((scoreEl, idx) => {
+        window.setTimeout(() => animateScoreCounter(scoreEl), 120 + idx * 90);
+      });
     }
   }
 
