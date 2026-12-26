@@ -933,9 +933,19 @@
 }
 
 .tech-card .icon-box {
-  width: 44px;
-  height: 44px;
-  border-radius: 12px;
+  width: 78px;
+  height: 58px;
+  padding: 5px;
+  border-radius: 14px;
+  background: var(--blue-50);
+  border: 1px solid var(--border-on-surface);
+}
+
+.tech-card .icon-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
 }
 
 .tech-card-title {
