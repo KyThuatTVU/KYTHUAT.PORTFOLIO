@@ -188,6 +188,9 @@
 }
 
 [data-theme="dark"] .about-tile-icon {
+  background: #FFFFFF;
+  border-color: rgba(74, 208, 167, 0.28);
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.28);
   color: #5EDAB4;
 }
 

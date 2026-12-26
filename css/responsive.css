@@ -342,6 +342,12 @@
     gap: 8px;
   }
 
+  .about-tile-icon {
+    width: 50px;
+    height: 50px;
+    border-radius: 12px;
+  }
+
   .about-tile-label {
     font-size: 0.84rem;
   }
