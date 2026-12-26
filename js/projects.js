@@ -228,7 +228,7 @@ window.PortfolioProjects = (() => {
       techs: ['React', 'Tailwind CSS', 'JavaScript', 'RESTful API', 'Responsive UI'],
       vi: {
         categoryLabel: 'Dự án khách hàng',
-        title: 'Website Nhà xe Thảo Vy',
+        title: 'Website Giới thiệu và Quản lý Nhà xe Thảo Vy',
         summary: 'Website giới thiệu dịch vụ vận tải hành khách, tra cứu tuyến đường, lịch xuất bến và hỗ trợ đặt vé trực tuyến.',
         role: 'Thiết kế hệ thống & Phát triển ứng dụng web (Giám sát: Anh Duy Phong – Chủ Nhà xe Thảo Vy)',
         problem: 'Hành khách cần kênh tra cứu lịch trình minh bạch và đặt chỗ nhanh chóng thay vì chỉ liên hệ qua điện thoại truyền thống.',
@@ -242,7 +242,7 @@ window.PortfolioProjects = (() => {
       },
       en: {
         categoryLabel: 'Client Project',
-        title: 'Thao Vy Coach Lines Website',
+        title: 'Thao Vy Coach Lines Introduction & Management Website',
         summary: 'Passenger transport website for browsing routes, departure times, and submitting online ticket bookings.',
         role: 'System Design & Web Application Development (Supervisor: Mr. Duy Phong – Owner, Thao Vy Coach Lines)',
         problem: 'Passengers needed a transparent digital channel to check schedules and reserve seats beyond phone calls.',
