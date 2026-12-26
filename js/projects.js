@@ -265,11 +265,11 @@ window.PortfolioProjects = (() => {
         categoryLabel: 'Dự án khách hàng',
         title: 'Phần mềm App Script Quản lý Học viên – Trung tâm Ngoại ngữ iLINGO',
         summary: 'Phần mềm phát triển trên nền tảng Google Apps Script hỗ trợ quản lý hồ sơ học viên, lớp học và tự động hóa quy trình vận hành cho Trung tâm Ngoại ngữ iLINGO.',
-        role: 'Phân tích nghiệp vụ & Phát triển phần mềm (Giám sát: Ông Huỳnh Văn Diễn – Giám đốc Trung tâm Ngoại ngữ iLINGO)',
+        role: 'Phân tích nghiệp vụ & Phát triển phần mềm (Giám sát: Ông Huỳnh Văn Diển – Giám đốc Trung tâm Ngoại ngữ iLINGO)',
         problem: 'Quản lý danh sách học viên, phân lớp và tổng hợp dữ liệu thủ công trên nhiều bảng tính rời rạc dễ phát sinh sai sót và tốn thời gian tra cứu.',
         solution: 'Xây dựng ứng dụng web nội bộ bằng Google Apps Script kết nối trực tiếp Google Sheets giúp nhập liệu chuẩn hóa, tra cứu nhanh và tự động tổng hợp báo cáo.',
         highlights: [
-          'Thực hiện dưới sự giám sát trực tiếp của Giám đốc: Ông Huỳnh Văn Diễn (Trung tâm Ngoại ngữ iLINGO).',
+          'Thực hiện dưới sự giám sát trực tiếp của Giám đốc: Ông Huỳnh Văn Diển (Trung tâm Ngoại ngữ iLINGO).',
           'Số hóa quản lý hồ sơ học viên, xếp lớp, lịch học và theo dõi trạng thái học tập tập trung.',
           'Tự động hóa thao tác xử lý dữ liệu và xuất báo cáo ngay trên hệ sinh thái Google Workspace, tiết kiệm chi phí hạ tầng.'
         ]
