@@ -148,6 +148,10 @@
   color: #6CC7AC;
 }
 
+[data-theme="dark"] .project-card:hover .project-card-title {
+  color: #74E8C5;
+}
+
 [data-theme="dark"] .project-eyebrow {
   color: #6CC7AC;
 }
@@ -222,6 +226,10 @@
 [data-theme="dark"] .edu-degree-text,
 [data-theme="dark"] .edu-score-label {
   color: #5EDAB4;
+}
+
+[data-theme="dark"] .edu-role-text {
+  color: #8FB8DE;
 }
 
 [data-theme="dark"] .edu-score-box {
