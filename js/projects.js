@@ -96,7 +96,7 @@ window.PortfolioProjects = (() => {
       techs: ['PHP', 'MVC', 'MySQL', 'HTML5 / CSS3', 'JavaScript'],
       vi: {
         categoryLabel: 'Dự án khách hàng',
-        title: 'Website Quản lý Khoa CNTT – TVU',
+        title: 'Website Giới thiệu và Quản lý Khoa Công nghệ Thông tin, Đại học Trà Vinh',
         summary: 'Cổng thông tin và quản lý hoạt động học thuật, thông báo, giảng viên và chương trình đào tạo cấp khoa.',
         role: 'Thiết kế kiến trúc thông tin & Phát triển ứng dụng web',
         problem: 'Thông tin học thuật, lịch trình và tài nguyên khoa cần một cổng quản trị thống nhất, dễ tra cứu cho giảng viên và sinh viên.',
@@ -109,7 +109,7 @@ window.PortfolioProjects = (() => {
       },
       en: {
         categoryLabel: 'Client Project',
-        title: 'IT Faculty Management Website – TVU',
+        title: 'IT Faculty Introduction & Management Website – Tra Vinh University',
         summary: 'Departmental web portal managing announcements, faculty profiles, and academic programs.',
         role: 'Information Architecture & Web Application Development',
         problem: 'Academic announcements, schedules, and departmental resources needed a unified, searchable management portal.',
