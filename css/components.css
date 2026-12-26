@@ -771,6 +771,48 @@
   margin-top: 2px;
 }
 
+/* Confidentiality / Privacy Notice Banner (Experience & Projects) */
+.privacy-note {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px 16px;
+  border-radius: 12px;
+  background: var(--green-50);
+  border: 1px solid var(--green-100);
+  border-left: 3px solid var(--accent);
+  font-size: 0.86rem;
+  line-height: 1.58;
+  color: var(--text-on-surface);
+}
+
+.privacy-note-icon {
+  color: var(--accent);
+  flex-shrink: 0;
+  margin-top: 2px;
+  display: grid;
+  place-items: center;
+}
+
+.privacy-note-text {
+  font-weight: 600;
+  color: #16332D;
+}
+
+.privacy-note-link {
+  display: inline-block;
+  margin-left: 4px;
+  font-weight: 800;
+  color: var(--accent-text);
+  text-decoration: underline;
+  text-underline-offset: 2px;
+  white-space: nowrap;
+}
+
+.privacy-note-link:hover {
+  color: var(--blue-800);
+}
+
 /* Skills Grid (Spacious 2x2) */
 .skills-grid {
   display: grid;

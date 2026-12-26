@@ -101,6 +101,28 @@
   color: #6CC7AC;
 }
 
+[data-theme="dark"] .privacy-note {
+  background: rgba(27, 138, 107, 0.12);
+  border-color: rgba(74, 208, 167, 0.24);
+  border-left-color: #4AD0A7;
+}
+
+[data-theme="dark"] .privacy-note-icon {
+  color: #5EDAB4;
+}
+
+[data-theme="dark"] .privacy-note-text {
+  color: #DCEFE9;
+}
+
+[data-theme="dark"] .privacy-note-link {
+  color: #74E8C5;
+}
+
+[data-theme="dark"] .privacy-note-link:hover {
+  color: #A7F3DC;
+}
+
 [data-theme="dark"] .soft-skill-dot,
 [data-theme="dark"] .project-tech-pill {
   background: rgba(27, 138, 107, 0.18);
