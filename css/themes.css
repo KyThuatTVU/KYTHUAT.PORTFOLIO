@@ -106,6 +106,20 @@
   border-top-color: rgba(143, 184, 222, 0.16);
 }
 
+[data-theme="dark"] .coursework-item-top .badge-green {
+  background: rgba(27, 138, 107, 0.28);
+  color: #74E8C5;
+  border-color: rgba(94, 218, 180, 0.45);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.22);
+}
+
+[data-theme="dark"] .coursework-item-top .badge-blue {
+  background: rgba(143, 184, 222, 0.2);
+  color: #E6F0FA;
+  border-color: rgba(143, 184, 222, 0.38);
+  box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
 [data-theme="dark"] .privacy-note {
   background: rgba(27, 138, 107, 0.12);
   border-color: rgba(74, 208, 167, 0.24);
